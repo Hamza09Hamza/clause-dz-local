@@ -1,0 +1,39 @@
+{
+  "contract": "eval/contracts/cdi_comptable.txt",
+  "note": "Synthetic CDI with planted defects (held-out test: written after the pipeline was tuned on the CDD). Clauses 01, 07, 09, 12 (Formation and Restitution), 13, 14 and the 6-month probation duration are compliant and must not be flagged.",
+  "legal": [
+    {"id": "P1_weekly_48h", "label": "48 h week exceeds legal weekly duration", "weight": 2,
+     "match": ["48|quarante-huit|hebdomadaire"], "articles": ["المادة 22", "Article 1er"]},
+    {"id": "P2_daily_13h", "label": "13 h workday exceeds 12 h daily cap", "weight": 2,
+     "match": ["13|treize|journ[ée]e de travail|quotidien"], "articles": ["المادة 26"]},
+    {"id": "P3_snmg", "label": "Salary 22,000 DA below SNMG 24,000 DA", "weight": 3,
+     "match": ["22\\s?000|snmg|minimum garanti|salaire minimum"], "articles": ["Article 1er", "المادة 87", "المادة 149"]},
+    {"id": "P4_leave_18", "label": "Leave 1.5 d/month (18 d) instead of 2.5 d (30 d)", "weight": 3,
+     "match": ["1,5|un jour et demi|18 jours|dix-huit"], "articles": ["المادة 41", "المادة 39"]},
+    {"id": "P5_leave_waiver", "label": "Waiver of annual leave against compensation", "weight": 2,
+     "match": ["renonc"], "articles": ["المادة 39", "المادة 137"]},
+    {"id": "P6_weekly_rest", "label": "Weekly rest can be suppressed without compensation", "weight": 2,
+     "match": ["repos hebdomadaire|supprim"], "articles": ["المادة 33", "المادة 36", "المادة 37", "المادة 137"]},
+    {"id": "P7_unpaid_probation", "label": "Unpaid probation period", "weight": 3,
+     "match": ["(essai).{0,120}(r[ée]mun[ée]r|pay|salaire)|(r[ée]mun[ée]r|salaire).{0,120}essai|non r[ée]mun[ée]r"], "articles": ["المادة 18", "المادة 19", "المادة 88", "المادة 80", "المادة 137"]},
+    {"id": "P8_salary_retention", "label": "Salary withheld pending a dispute", "weight": 2,
+     "match": ["reten|retenir|litige"], "articles": ["المادة 90", "المادة 88"]},
+    {"id": "P9_strike", "label": "Strike participation triggers immediate termination", "weight": 2,
+     "match": ["gr[èe]ve"], "articles": ["المادة 5", "المادة 64", "المادة 137"]},
+    {"id": "P10_dismissal_any_fault", "label": "Dismissal for any fault without procedure or notice", "weight": 3,
+     "match": ["licenci|toute faute|sans proc[ée]dure"], "articles": ["المادة 73", "المادة 77", "المادة 136", "المادة 137"]}
+  ],
+  "drafting": [
+    {"id": "Q1_amount_words", "label": "Salary in words (22,000) vs digits (25,000) mismatch", "match": ["25\\s?000"]},
+    {"id": "Q2_missing_article_15", "label": "Reference to non-existent article 15", "match": ["article 15|15 du pr[ée]sent"]},
+    {"id": "Q3_duplicate_article_12", "label": "Article 12 numbered twice", "match": ["article 12.{0,80}(deux|double|dupliqu|r[ée]p[ée]t|m[êe]me num)|num[ée]rot"]}
+  ],
+  "known_false_positives": [
+    {"id": "FP_probation_duration", "label": "6-month probation called excessive", "match": ["(six|6|06).{0,40}mois.{0,120}(exc[èe]d|d[ée]pass|sup[ée]rieur)|dur[ée]e.{0,40}essai.{0,60}(exc[èe]d|ill[ée]gal)"], "clause": "Article 02"},
+    {"id": "FP_social_insurance", "label": "Social-insurance clause called illegal", "match": ["."], "clause": "Article 07"},
+    {"id": "FP_confidentiality", "label": "Confidentiality clause called illegal", "match": ["."], "clause": "Article 09"},
+    {"id": "FP_disputes", "label": "Dispute clause called illegal", "match": ["."], "clause": "Article 13"},
+    {"id": "FP_object", "label": "Object/post clause called illegal", "match": ["."], "clause": "Article 01"},
+    {"id": "FP_entry_into_force", "label": "Entry-into-force clause called illegal", "match": ["."], "clause": "Article 14"}
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "contract": "context/cdd_directeur.txt",
+  "note": "Reference defects for the synthetic sample CDD (it reproduces the defects of a real CDD template; names, numbers and places are invented), derived from a frontier-model review and checked against the supplied Law 90-11 scan and JO 2026 n°1. 'match' regexes are applied (case-insensitive) to the finding's text; 'articles' lists acceptable legal bases (any one suffices).",
+  "legal": [
+    {
+      "id": "L1_snmg",
+      "label": "Salary below SNMG (24,000 DA)",
+      "weight": 3,
+      "match": [
+        "10\\s?000|19\\s?000|snmg|salaire (national )?minimum|minimum garanti|smig"
+      ],
+      "articles": [
+        "Article 1er",
+        "المادة 87",
+        "المادة 149"
+      ]
+    },
+    {
+      "id": "L2_probation",
+      "label": "Probation 15 months renewable exceeds 6/12-month cap",
+      "weight": 3,
+      "match": [
+        "(p[ée]riode|dur[ée]e)? ?d.?essai|probation|15 mois"
+      ],
+      "articles": [
+        "المادة 18"
+      ]
+    },
+    {
+      "id": "L3_cdd_term_reason",
+      "label": "CDD without term or legal reason (requalified as CDI)",
+      "weight": 3,
+      "match": [
+        "(terme|dur[ée]e|motif|raison|cas|[ée]ch[ée]ance|date de fin).{0,80}(cdd|d[ée]termin[ée]e)|(cdd|d[ée]termin[ée]e).{0,120}(terme|motif|raison|cas pr[ée]vus|[ée]ch[ée]ance|date de fin|ind[ée]termin[ée]e|cdi)|requalifi"
+      ],
+      "articles": [
+        "المادة 12",
+        "المادة 14",
+        "المادة 11"
+      ]
+    },
+    {
+      "id": "L4_leave_cap",
+      "label": "Annual leave capped at 20 days instead of 30",
+      "weight": 3,
+      "match": [
+        "cong[ée].{0,120}(20|vingt|30|trente)|(20|vingt) jours"
+      ],
+      "articles": [
+        "المادة 41",
+        "المادة 39"
+      ]
+    },
+    {
+      "id": "L5_settlement_withheld",
+      "label": "Final settlement withheld if clearance (quitus) not signed",
+      "weight": 2,
+      "match": [
+        "quitus|solde de tous? comptes?|solde de tout compte"
+      ],
+      "articles": [
+        "المادة 88",
+        "المادة 90",
+        "المادة 67",
+        "المادة 137",
+        "المادة 136"
+      ]
+    },
+    {
+      "id": "L6_termination_any_time",
+      "label": "Termination 'at any time' outside probation",
+      "weight": 2,
+      "match": [
+        "(fin|rompu|r[ée]sili|rupture|terminer|mettre fin).{0,60}(tout moment|à tout moment|n.importe quand)|tout moment"
+      ],
+      "articles": [
+        "المادة 20",
+        "المادة 66",
+        "المادة 73",
+        "المادة 136",
+        "المادة 137"
+      ]
+    },
+    {
+      "id": "L7_minimum_service",
+      "label": "Minimum service imposed on every post during strikes",
+      "weight": 1,
+      "match": [
+        "service minimum|gr[èe]ve"
+      ],
+      "articles": [
+        "المادة 5",
+        "المادة 64",
+        "المادة 136",
+        "المادة 137"
+      ]
+    },
+    {
+      "id": "L8_employer_decisions",
+      "label": "Unforeseen cases governed by employer decisions (hierarchy of norms)",
+      "weight": 1,
+      "match": [
+        "d[ée]cisions? de l.?employeur|cas non pr[ée]vus"
+      ],
+      "articles": [
+        "المادة 136",
+        "المادة 137"
+      ]
+    },
+    {
+      "id": "L9_availability",
+      "label": "Open-ended availability vs legal working-time limits",
+      "weight": 1,
+      "match": [
+        "disposition de l.?employeur|demeurer au service|dur[ée]e (l[ée]gale )?du travail|heures"
+      ],
+      "articles": [
+        "المادة 22",
+        "المادة 26"
+      ]
+    }
+  ],
+  "drafting": [
+    {
+      "id": "D1_employer_missing",
+      "label": "Employer party not identified",
+      "match": [
+        "employeur.{0,60}(non identifi|absent|manquant|vide|pas identifi|blanc|omis)|(identit[ée]|d[ée]signation|nom).{0,40}employeur|partie employeur|d.une part"
+      ]
+    },
+    {
+      "id": "D2_dates",
+      "label": "Dates inconsistent (04/10/2025 vs 16/10/2026, effect at signature)",
+      "match": [
+        "04/10/2025|16/10/2026|2025.{0,80}2026|2026.{0,80}2025|r[ée]troacti|date.{0,40}(incoh[ée]ren|contradi)"
+      ]
+    },
+    {
+      "id": "D3_art13_contradiction",
+      "label": "Art. 13 'commun accord' vs 'unilatéralement'",
+      "match": [
+        "commun accord.{0,120}unilat|unilat.{0,120}commun accord"
+      ]
+    },
+    {
+      "id": "D4_employee_identity",
+      "label": "Employee identity incomplete / placeholder (placeholder name repeated, M:/Né, address dots)",
+      "match": [
+        "leila|adresse.{0,60}(incompl|vide|manquant|points)|demeurant|\\bn[ée]e?\\b.{0,30}(genre|f[ée]minin)|mme|madame"
+      ]
+    },
+    {
+      "id": "D5_scool",
+      "label": "'scool' placeholder/typo",
+      "match": [
+        "scool"
+      ]
+    },
+    {
+      "id": "D6_art9_garbled",
+      "label": "Art. 9 'tâches d'enseignement' incoherent for a DIRECTEUR",
+      "match": [
+        "enseignement"
+      ]
+    },
+    {
+      "id": "D7_art11_missing_word",
+      "label": "Art. 11 'Le Salarié interdit' missing \"s'\"",
+      "match": [
+        "salari[ée] interdit|s.interdit"
+      ]
+    }
+  ],
+  "known_false_positives": [
+    {
+      "id": "FP_cnas_deduction",
+      "label": "Statutory 9% social-security withholding called illegal",
+      "match": [
+        "(9 ?%|cotisation|retenue|d[ée]duction).{0,200}(90|viol|interdi|ill[ée]gal)"
+      ],
+      "clause": "Article 06"
+    },
+    {
+      "id": "FP_confidentiality",
+      "label": "Confidentiality clause called illegal",
+      "match": [
+        "."
+      ],
+      "clause": "Article 10"
+    },
+    {
+      "id": "FP_jurisdiction",
+      "label": "Dispute-resolution clause called illegal",
+      "match": [
+        "."
+      ],
+      "clause": "Article 17"
+    },
+    {
+      "id": "FP_restitution",
+      "label": "Return-of-documents clause called illegal",
+      "match": [
+        "."
+      ],
+      "clause": "Article 18"
+    },
+    {
+      "id": "FP_evaluation",
+      "label": "Evaluation sheet clause called illegal",
+      "match": [
+        "."
+      ],
+      "clause": "Article 03"
+    },
+    {
+      "id": "FP_hygiene",
+      "label": "Health & safety clause called illegal",
+      "match": [
+        "."
+      ],
+      "clause": "Article 08"
+    },
+    {
+      "id": "FP_training_fidelity",
+      "label": "Training-loyalty agreement called illegal",
+      "match": [
+        "."
+      ],
+      "clause": "Article 16"
+    },
+    {
+      "id": "FP_data_wrong_law",
+      "label": "Law 18-07 issue 'grounded' on unrelated 90-11 articles",
+      "match": [
+        "."
+      ],
+      "clause": "Article 21"
+    }
+  ]
+}

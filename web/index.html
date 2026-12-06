@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Contrôle contrat — analyse locale</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#workspace">Aller à l’analyse</a>
+  <header class="masthead">
+    <a class="wordmark" href="/" aria-label="Contrôle contrat, accueil">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 4.5h14l4 4V27.5H7z"/><path d="M21 4.5v4h4M11 14h10M11 18h10M11 22h6"/></svg>
+      <span>Contrôle contrat</span>
+    </a>
+    <div class="privacy-mark">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span id="model-status">Vérification du modèle…</span>
+    </div>
+  </header>
+
+  <main id="workspace" class="shell">
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">Revue juridique assistée · Algérie</p>
+      <h1 id="page-title">Déposez les textes.<br>Voyez les défauts.</h1>
+      <p class="lede">Le contrat est comparé uniquement aux lois que vous fournissez. Les fichiers et le modèle restent sur ce Mac.</p>
+    </section>
+
+    <form id="audit-form" class="workspace" novalidate>
+      <section class="intake" aria-label="Documents à analyser">
+        <div class="section-heading">
+          <div>
+            <span class="step">Dossier A</span>
+            <h2>Textes de loi</h2>
+          </div>
+          <span class="file-count" id="law-count">0 fichier</span>
+        </div>
+
+        <label class="dropzone" id="law-zone" for="law-files">
+          <input id="law-files" name="laws" type="file" multiple accept=".pdf,.docx,.txt,.md">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5M5 14v4.5A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5V14"/></svg>
+          <strong>Glissez les lois ici</strong>
+          <span>ou cliquez pour choisir plusieurs fichiers</span>
+          <small>PDF, DOCX ou texte · 120 Mo au total</small>
+        </label>
+        <ul class="file-list" id="law-list" aria-live="polite"></ul>
+
+        <div class="section-heading contract-heading">
+          <div>
+            <span class="step">Dossier B</span>
+            <h2>Contrat à contrôler</h2>
+          </div>
+          <span class="file-count" id="contract-count">0 fichier</span>
+        </div>
+
+        <label class="dropzone compact" id="contract-zone" for="contract-file">
+          <input id="contract-file" name="contract" type="file" accept=".pdf,.docx,.txt,.md">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5h7l4 4V20.5H7zM14 3.5v4h4M10 12h5M10 15h5"/></svg>
+          <strong>Déposez le contrat</strong>
+          <span>un seul fichier</span>
+        </label>
+        <ul class="file-list" id="contract-list" aria-live="polite"></ul>
+
+        <div id="form-error" class="form-error" role="alert" tabindex="-1" hidden></div>
+        <button id="analyze-button" class="primary-action" type="submit">
+          <span>Analyser le contrat</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+        </button>
+        <button id="demo-button" class="text-action" type="button">Essayer les 3 fichiers du dossier context</button>
+      </section>
+
+      <section class="answer-panel" aria-labelledby="answer-title">
+        <div class="answer-topline">
+          <div>
+            <span class="step">Résultat</span>
+            <h2 id="answer-title">Défauts détectés</h2>
+          </div>
+          <button id="download-button" class="download-action" type="button" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4-4m-4 4-4-4M5 19.5h14"/></svg>
+            JSON
+          </button>
+        </div>
+
+        <div id="empty-state" class="empty-state">
+          <div class="margin-mark" aria-hidden="true"><span></span><span></span><span></span></div>
+          <p>Le résultat apparaîtra ici.</p>
+          <span>Chaque défaut indiquera la clause, la raison et sa base légale.</span>
+        </div>
+
+        <div id="loading-state" class="loading-state" hidden aria-live="polite">
+          <div class="scan-sheet" aria-hidden="true"><i></i><span></span><span></span><span></span><span></span></div>
+          <p id="loading-title">Lecture du contrat…</p>
+          <span id="loading-detail">Préparation des clauses et des articles applicables.</span>
+          <strong id="elapsed">00:00</strong>
+        </div>
+
+        <div id="result-state" hidden>
+          <div class="result-summary" id="result-summary"></div>
+          <div class="result-tabs" role="tablist" aria-label="Catégories de résultats">
+            <button type="button" role="tab" aria-selected="true" data-tab="legal">Juridique <span id="legal-badge">0</span></button>
+            <button type="button" role="tab" aria-selected="false" data-tab="drafting">Rédaction <span id="drafting-badge">0</span></button>
+            <button type="button" role="tab" aria-selected="false" data-tab="limits">Non contrôlé <span id="limits-badge">0</span></button>
+          </div>
+          <div id="findings" class="findings"></div>
+        </div>
+      </section>
+    </form>
+  </main>
+
+  <footer>
+    <span>Prototype local · les fichiers ne quittent pas la machine</span>
+    <span>Aide à la revue — pas un avis juridique définitif</span>
+  </footer>
+  <script src="/app.js?v=2" defer></script>
+</body>
+</html>

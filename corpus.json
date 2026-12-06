@@ -1,0 +1,29 @@
+{
+  "sources": [
+    {
+      "path": "context/90-11.pdf",
+      "title": "Loi n° 90-11 du 21 avril 1990 relative aux relations de travail",
+      "document_type": "law",
+      "jurisdiction": "DZ",
+      "language": "ar",
+      "authority": "Journal officiel de la République algérienne",
+      "publication_date": "1990-04-25",
+      "effective_from": null,
+      "effective_to": null,
+      "ocr_languages": "ara+fra",
+      "temporal_note": "Effective date must be confirmed from the instrument and amendments."
+    },
+    {
+      "path": "context/F2026001.pdf",
+      "title": "Journal officiel n° 1 du 8 janvier 2026",
+      "document_type": "official_gazette",
+      "jurisdiction": "DZ",
+      "language": "fr",
+      "authority": "Secrétariat général du Gouvernement",
+      "publication_date": "2026-01-08",
+      "effective_from": null,
+      "effective_to": null,
+      "temporal_note": "This issue contains multiple instruments; instrument-level dates must be extracted before production use."
+    }
+  ]
+}

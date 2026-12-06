@@ -1,0 +1,27 @@
+.legal-rag/
+models/
+output/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.coverage
+uploads/
+*.log
+*.pid
+
+# SQLite side files and local backups of the index
+*.db-shm
+*.db-wal
+legal-rag/*.before-*.db
+legal-rag/*.backup.json
+legal-rag/*-partial.json
+legal-rag/clef_decisions.json

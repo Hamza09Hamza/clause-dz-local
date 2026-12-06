@@ -1,0 +1,18 @@
+{
+  "version": "dz-employment-prototype-1",
+  "description": "Article-specific review patterns supplied to the decision gate. These are legal interpretation metadata, not verdicts about any contract.",
+  "by_label": {
+    "المادة 22": {
+      "fr": "Vérifier si l'obligation de rester à la disposition de l'employeur est ouverte ou permanente : elle peut constituer du temps de travail ou d'astreinte dépassant la limite légale. Ne pas confondre avec une simple obligation de loyauté ou de confidentialité.",
+      "en": "Check whether a duty to remain at the employer's disposal is open-ended or permanent: it may constitute work or on-call time beyond the statutory limit. Do not confuse it with ordinary loyalty or confidentiality."
+    },
+    "المادة 88": {
+      "fr": "Vérifier si la clause retarde ou conditionne l'établissement ou le paiement d'une rémunération exigible à un quitus, une restitution ou une autre formalité administrative.",
+      "en": "Check whether the clause delays or conditions establishing or paying compensation already due on a clearance form, return of property, handover, or another administrative formality."
+    },
+    "المادة 136": {
+      "fr": "Vérifier si la clause place le règlement intérieur ou les décisions unilatérales de l'employeur au même rang que la loi pour régir les lacunes ; ces décisions restent subordonnées aux règles impératives et ne peuvent créer un régime moins favorable.",
+      "en": "Check whether the clause places internal rules or unilateral employer decisions alongside legislation to govern gaps. Such decisions remain subordinate to mandatory law and cannot create less-favorable terms."
+    }
+  }
+}

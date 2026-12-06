@@ -1,0 +1,216 @@
+{
+  "name": "Playbook généré — contrat de travail (CDD ou CDI) du secteur privé",
+  "generated_by": "qwen3-32b",
+  "positions": [
+    {
+      "issue": "Durée du contrat",
+      "standard_language": "Le contrat à durée indéterminée (CDI) est le type par défaut sauf stipulation écrite contraire. Les contrats à durée déterminée (CDD) doivent préciser la durée et les motifs légaux (travaux non renouvelables, remplacement temporaire, etc.).",
+      "detection_keywords": [
+        "durée indéterminée",
+        "CDD",
+        "motifs légaux"
+      ],
+      "law_articles": [
+        "المادة 11",
+        "المادة 12"
+      ],
+      "fallback_tiers": []
+    },
+    {
+      "issue": "Période d'essai",
+      "standard_language": "La période d'essai ne peut dépasser 6 mois (12 mois pour les postes à haut niveau de qualification). Elle peut être résiliée sans compensation ou avertissement.",
+      "detection_keywords": [
+        "période d'essai",
+        "résiliation",
+        "compensation"
+      ],
+      "law_articles": [
+        "المادة 18",
+        "المادة 20"
+      ],
+      "fallback_tiers": []
+    },
+    {
+      "issue": "Salaire minimum garanti",
+      "standard_language": "Le salaire ne peut être inférieur à 24.000 DA par mois pour une durée hebdomadaire de 40 heures. Ce montant abroge les dispositions antérieures.",
+      "detection_keywords": [
+        "salaire minimum",
+        "24.000 DA",
+        "abrogation"
+      ],
+      "law_articles": [
+        "Article 1er",
+        "Article 1er"
+      ],
+      "fallback_tiers": []
+    },
+    {
+      "issue": "Heures de travail",
+      "standard_language": "La durée légale du travail est de 40 heures par semaine (ou 44 heures si dérogation). Les heures supplémentaires ne peuvent dépasser 20 % de la durée légale et doivent être majorées de 50 %.",
+      "detection_keywords": [
+        "heures supplémentaires",
+        "majoration",
+        "40 heures"
+      ],
+      "law_articles": [
+        "المادة 22",
+        "المادة 31",
+        "المادة 32"
+      ],
+      "fallback_tiers": []
+    },
+    {
+      "issue": "Congés annuels",
+      "standard_language": "Le travailleur a droit à 2,5 jours de congés annuels rémunérés par mois de travail, avec un plafond de 30 jours calendaires. Les congés ne peuvent être suspendus ou rompus pendant la période.",
+      "detection_keywords": [
+        "congés annuels",
+        "2,5 jours",
+        "plafond"
+      ],
+      "law_articles": [
+        "المادة 41",
+        "المادة 49"
+      ],
+      "fallback_tiers": []
+    },
+    {
+      "issue": "Interdiction des clauses discriminatoires",
+      "standard_language": "Toute clause discriminatoire (base, religion, genre, etc.) est nulle et sans effet.",
+      "detection_keywords": [
+        "discrimination",
+        "nulle",
+        "clauses"
+      ],
+      "law_articles": [
+        "المادة 17"
+      ],
+      "fallback_tiers": []
+    },
+    {
+      "issue": "Rémunération des heures supplémentaires",
+      "standard_language": "Les heures supplémentaires doivent être rémunérées à un taux majoré d'au moins 50 % du salaire horaire normal.",
+      "detection_keywords": [
+        "majoration",
+        "heures supplémentaires",
+        "rémunération"
+      ],
+      "law_articles": [
+        "المادة 32"
+      ],
+      "fallback_tiers": []
+    },
+    {
+      "issue": "Travail nocturne",
+      "standard_language": "Les travailleurs de moins de 19 ans et les femmes ne peuvent pas être employés dans un travail nocturne (21h à 5h du matin).",
+      "detection_keywords": [
+        "travail nocturne",
+        "mineurs",
+        "femmes"
+      ],
+      "law_articles": [
+        "المادة 28",
+        "المادة 29"
+      ],
+      "fallback_tiers": []
+    },
+    {
+      "issue": "Licenciement pour motif économique",
+      "standard_language": "L'employeur doit explorer des alternatives (réduction d'heures, retraite) avant de licencier. Le dédommagement est de 1 mois par année de travail, jusqu'à 15 mois.",
+      "detection_keywords": [
+        "licenciement",
+        "alternatives",
+        "dédommagement"
+      ],
+      "law_articles": [
+        "المادة 70",
+        "المادة 72"
+      ],
+      "fallback_tiers": []
+    },
+    {
+      "issue": "Nullité des clauses contraires",
+      "standard_language": "Les clauses du contrat contraires aux lois en vigueur (ex. salaire inférieur au minimum légal) sont nulles et remplacées par les dispositions légales.",
+      "detection_keywords": [
+        "nullité",
+        "clauses contraires",
+        "législation"
+      ],
+      "law_articles": [
+        "المادة 136",
+        "المادة 137"
+      ],
+      "fallback_tiers": []
+    },
+    {
+      "issue": "Règlement intérieur",
+      "standard_language": "L'employeur doit établir un règlement intérieur définissant les règles de discipline, de sécurité et de santé. Les dispositions contraires aux lois sont nulles.",
+      "detection_keywords": [
+        "règlement intérieur",
+        "sanctions",
+        "nulles"
+      ],
+      "law_articles": [
+        "المادة 75",
+        "المادة 77",
+        "المادة 78"
+      ],
+      "fallback_tiers": []
+    },
+    {
+      "issue": "Versement des salaires",
+      "standard_language": "Les salaires doivent être versés régulièrement à l'échéance prévue, en espèces ou par virement, avec une fiche de paie détaillée.",
+      "detection_keywords": [
+        "versement",
+        "fiche de paie",
+        "échéance"
+      ],
+      "law_articles": [
+        "المادة 85",
+        "المادة 88",
+        "المادة 86"
+      ],
+      "fallback_tiers": []
+    },
+    {
+      "issue": "Congés de maternité",
+      "standard_language": "Les travailleuses ont droit à un congé de maternité conformément à la législation en vigueur, avec des facilités selon le règlement intérieur.",
+      "detection_keywords": [
+        "maternité",
+        "congés",
+        "facilités"
+      ],
+      "law_articles": [
+        "المادة 55"
+      ],
+      "fallback_tiers": []
+    },
+    {
+      "issue": "Formation professionnelle",
+      "standard_language": "L'employeur doit organiser des formations pour les travailleurs et les jeunes. Les travailleurs peuvent adapter leur temps de travail pour suivre une formation.",
+      "detection_keywords": [
+        "formation",
+        "professionnelle",
+        "adaptation"
+      ],
+      "law_articles": [
+        "المادة 57",
+        "المادة 60"
+      ],
+      "fallback_tiers": []
+    },
+    {
+      "issue": "Participation des travailleurs",
+      "standard_language": "Les entreprises employant 20 travailleurs ou plus doivent établir une commission de participation pour représenter les travailleurs.",
+      "detection_keywords": [
+        "commission",
+        "participation",
+        "20 travailleurs"
+      ],
+      "law_articles": [
+        "المادة 91",
+        "المادة 93"
+      ],
+      "fallback_tiers": []
+    }
+  ]
+}

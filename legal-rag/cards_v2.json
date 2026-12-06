@@ -1,0 +1,1094 @@
+{
+ "4bdde832bc0cff55e0f7379c": {
+  "rule": "",
+  "violating": "",
+  "compliant": "",
+  "unrelated": "Le salarié s’engage à ne pas divulguer, pendant la durée du contrat et après son terme, les informations confidentielles relatives aux activités, aux clients et aux projets de l’entreprise, sous peine de sanctions disciplinaires et de dommages-intérêts.",
+  "model": "gpt-oss"
+ },
+ "36b4a8da13d228df5dbccccb": {
+  "rule": "Le décret doit être publié au Journal officiel de la République algérienne démocratique et populaire.",
+  "violating": "Le présent décret ne sera pas publié au Journal officiel, mais uniquement disponible sur le site web de l’administration.",
+  "compliant": "Le présent décret sera publié au Journal officiel de la République algérienne démocratique et populaire, et une copie papier sera distribuée aux parties concernées.",
+  "unrelated": "Le salarié s’engage à ne divulguer aucune information confidentielle relative à l’entreprise et à ses clients.",
+  "model": "gpt-oss"
+ },
+ "005d1ef8d8588dc102fcd177": {
+  "rule": "Le salaire national minimum garanti est fixé à 24 000 DA par mois pour une durée légale hebdomadaire de 40 h, soit un taux horaire de 138,46 DA, correspondant à 173,33 h mensuels.",
+  "violating": "Le salaire mensuel sera de 20 000 DA, même si le salarié travaille 40 h hebdomadaires.",
+  "compliant": "Le salaire mensuel sera d'au moins 24 000 DA, avec un taux horaire de 138,46 DA, et si le salarié travaille plus de 40 h hebdomadaires, il recevra un taux horaire majoré de 1,5 x.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les secrets d'entreprise.",
+  "model": "gpt-oss"
+ },
+ "68981253c64f9c5b8ad5c2d1": {
+  "rule": "Toute disposition contraire à ce décret est abrogée, notamment le décret présidentiel n° 21‑137 du 24 Chaâbane 1442 fixant le salaire national minimum garanti.",
+  "violating": "Le salaire mensuel brut de l’employé sera de 1 200 000 DZD, inférieur au salaire national minimum garanti de 1 500 000 DZD.",
+  "compliant": "Le salaire mensuel brut de l’employé sera de 2 000 000 DZD, supérieur au salaire national minimum garanti.",
+  "unrelated": "L’employé s’engage à ne divulguer aucune information confidentielle relative aux activités de l’entreprise.",
+  "model": "gpt-oss"
+ },
+ "5fe06f5331fef2ac9a530d66": {
+  "rule": "La direction doit définir et mettre en œuvre une politique de recrutement, de promotion et de gestion des carrières, ainsi que d’assurer la formation continue du personnel.",
+  "violating": "Le personnel ne bénéficiera pas de formation continue et l’employeur s’engage à ne pas élaborer de plan de promotion ni de politique de gestion des carrières.",
+  "compliant": "Le personnel bénéficiera d’un plan de formation continue de 50 heures par an, et l’employeur s’engage à élaborer un plan de promotion transparent et à gérer les carrières de façon équitable.",
+  "unrelated": "Le personnel s’engage à ne pas divulguer les informations confidentielles relatives aux clients de l’entreprise.",
+  "model": "gpt-oss"
+ },
+ "154991f4b481e269eb3bcffe": {
+  "rule": "Un agent de la Haute autorité ne peut auditer un organisme où il a exercé auparavant qu’après un délai d’au moins trois ans suivant la fin de son contrat de travail.",
+  "violating": "Un agent de la Haute autorité peut auditer un organisme où il a exercé auparavant dès la fin de son contrat de travail, sans délai de trois ans.",
+  "compliant": "Un agent de la Haute autorité ne peut auditer un organisme où il a exercé auparavant que dans le délai de trois ans minimum suivant la fin de son contrat de travail, et ce délai ne peut être réduit par aucune autorisation.",
+  "unrelated": "Le salarié s’engage à ne pas divulguer les informations confidentielles de l’entreprise pendant une période de deux ans après la fin de son contrat.",
+  "model": "gpt-oss"
+ },
+ "25e7f167ed9ae310d9bea595": {
+  "rule": "",
+  "violating": "",
+  "compliant": "",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les informations confidentielles de l'entreprise, sauf autorisation écrite du dirigeant.",
+  "model": "gpt-oss"
+ },
+ "e6901709fab3008878ea3f39": {
+  "rule": "",
+  "violating": "",
+  "compliant": "",
+  "unrelated": "La présente convention de travail prévoit que le salarié s'engage à ne divulguer aucune information confidentielle relative aux activités de l'entreprise, sous réserve des obligations légales en matière de transparence et de conformité fiscale.",
+  "model": "gpt-oss"
+ },
+ "282187778731e3df9e4c5641": {
+  "rule": "Tout individu exerçant un travail manuel ou intellectuel contre rémunération au sein d'un organisme pour le compte d'un employeur est considéré comme un travailleur salarié.",
+  "violating": "Les travailleurs à temps partiel ne sont pas considérés comme salariés et ne bénéficient pas des droits liés au statut d'employé.",
+  "compliant": "Tous les travailleurs, y compris ceux à temps partiel, sont considérés comme salariés et bénéficient des droits prévus par la loi.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les secrets commerciaux de l'entreprise pendant la durée de son contrat et après son départ.",
+  "model": "gpt-oss"
+ },
+ "3fdba83b0833829c89d11a5b": {
+  "rule": "Les employés civils et militaires relevant de la défense nationale, ainsi que les fonctionnaires, agents contractuels et utilisateurs d’entreprises publiques à caractère administratif, doivent se conformer aux dispositions législatives et réglementaires particulières qui leur sont applicables.",
+  "violating": "L’employé s’engage à ne pas se soumettre aux directives spécifiques de la défense nationale et à ne pas respecter les procédures administratives en vigueur.",
+  "compliant": "L’employé s’engage à se conformer aux dispositions législatives et réglementaires particulières applicables à son poste, et l’employeur s’engage à lui fournir la formation nécessaire pour assurer cette conformité.",
+  "unrelated": "L’employé doit garder confidentielles toutes les informations sensibles de l’entreprise et s’interdire de les divulguer à des tiers non autorisés.",
+  "model": "gpt-oss"
+ },
+ "d5463c2241e88f739a5eb9c4": {
+  "rule": "La loi autorise, par règlement, la mise en place d'un régime spécial des relations de travail pour les dirigeants d'entreprise, marins, marins marchands, pêcheurs, travailleurs sportifs d'élite et domestiques, indépendamment des dispositions de la présente loi et conformément à la législation en vigueur.",
+  "violating": "En tant que dirigeant d'entreprise, vous devez vous soumettre aux dispositions générales de la présente loi, sans possibilité d'un régime spécial, même si un règlement le prévoit.",
+  "compliant": "En tant que dirigeant d'entreprise, vous bénéficierez d'un régime spécial des relations de travail, établi par règlement, exempté des dispositions générales de la présente loi, conformément à la législation en vigueur.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les secrets d'affaires de l'entreprise pendant la durée de son contrat.",
+  "model": "gpt-oss"
+ },
+ "9d5dc547e5068f68b2782af5": {
+  "rule": "Les travailleurs bénéficient du droit d'exercer l'activité syndicale, de participer à la négociation collective, de s'engager dans la vie de l'entreprise, de bénéficier de la sécurité sociale et de la retraite, de participer à la prévention sanitaire, à la sécurité et à la médecine du travail, de contribuer à la prévention et à la résolution des conflits de travail, ainsi que de recourir à la grève.",
+  "violating": "Le présent contrat interdit au salarié de rejoindre ou de collaborer avec toute organisation syndicale et s'engage à ne pas reconnaître les négociations collectives.",
+  "compliant": "Le salarié est libre de rejoindre un syndicat et l'employeur s'engage à soutenir son droit d'exercer le syndical sans discrimination ni répression.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les secrets d'affaires de l'entreprise et à respecter les obligations de confidentialité prévues par la loi.",
+  "model": "gpt-oss"
+ },
+ "041349e5832be584c4f7bb17": {
+  "rule": "Le salaire dû au salarié doit être versé mensuellement, à la date convenue, sans retard, et inclure tous les avantages liés au contrat de travail.",
+  "violating": "Le salaire sera versé une fois tous les deux mois, sans tenir compte des avantages contractuels, et pourra être différé selon les besoins de l'employeur.",
+  "compliant": "Le salaire sera versé chaque mois, à la date convenue, sans retard, et inclura tous les avantages liés au contrat de travail, conformément à la législation.",
+  "unrelated": "Le salarié s'engage à respecter la politique de confidentialité de l'entreprise et à ne pas divulguer d'informations sensibles.",
+  "model": "gpt-oss"
+ },
+ "39cde35c06db6dd2ce93fac5": {
+  "rule": "Les travailleurs doivent respecter les mesures de prévention en matière de santé et de sécurité établies par l'employeur conformément à la législation et au règlement.",
+  "violating": "Le salarié s'engage à ne pas respecter les mesures de prévention en santé et sécurité mises en place par l'employeur, et à ignorer les consignes de sécurité.",
+  "compliant": "Le salarié s'engage à respecter et à appliquer toutes les mesures de prévention en matière de santé et de sécurité mises en place par l'employeur, et à participer aux formations de sécurité proposées.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer d'informations confidentielles relatives aux clients de l'entreprise, sauf si la loi l'exige.",
+  "model": "gpt-oss"
+ },
+ "708a0f1c2492f46538492ba9": {
+  "rule": "La relation de travail est établie dès que le salarié effectue son travail, qu’il s’agisse d’un contrat écrit ou non écrit.",
+  "violating": "Le contrat de travail ne prendra effet qu’après la signature d’un contrat écrit signé par les deux parties.",
+  "compliant": "Le contrat de travail prend effet dès que le salarié effectue son premier jour de travail, même sans signature préalable, conformément à la législation.",
+  "unrelated": "Le salarié s’engage à ne pas divulguer les informations confidentielles de l’entreprise à des tiers.",
+  "model": "gpt-oss"
+ },
+ "624d783c055aa43409c16e9e": {
+  "rule": "Le contrat de travail doit être rédigé dans la forme que les parties ont convenue.",
+  "violating": "Le présent contrat est établi uniquement sous forme verbale, sans écrit, alors que les parties n'ont pas expressément accepté cette forme.",
+  "compliant": "Le présent contrat est rédigé en format écrit, signé par les deux parties, conformément à la forme convenue par elles.",
+  "unrelated": "Les parties conviennent que toute information confidentielle obtenue dans le cadre de l'emploi sera gardée secrète et ne sera pas divulguée à des tiers.",
+  "model": "gpt-oss"
+ },
+ "0e19e50e70b60ef911f6b5d9": {
+  "rule": "La preuve de l'existence du contrat de travail ou de la relation de travail peut être établie par tout moyen.",
+  "violating": "Le présent contrat ne sera reconnu comme existant que si un écrit signé par les deux parties est présenté, excluant toute autre forme de preuve.",
+  "compliant": "La preuve de l'existence du contrat de travail peut être apportée par tout moyen, y compris par témoignage, documents écrits ou électroniques, correspondances, etc.",
+  "unrelated": "Le salarié s'engage à respecter la confidentialité des informations commerciales de l'employeur.",
+  "model": "gpt-oss"
+ },
+ "f3026ca0f1ef2bd40f6761bb": {
+  "rule": "Le contrat est considéré comme conclu à durée indéterminée, sauf stipulation écrite contraire; en l'absence de contrat écrit, la relation de travail est présumée à durée indéterminée.",
+  "violating": "Le présent contrat est conclu pour une durée de trois ans, renouvelable uniquement par accord écrit annuel.",
+  "compliant": "Le présent contrat est conclu à durée indéterminée, sans limitation de durée, et peut être résilié par l'une ou l'autre partie conformément aux dispositions légales.",
+  "unrelated": "Le salarié s'engage à ne divulguer aucune information confidentielle relative aux activités de l'entreprise.",
+  "model": "gpt-oss"
+ },
+ "2de962de8c84a073bb75c50e": {
+  "rule": "Un contrat de travail à durée déterminée ne peut être conclu que dans les cas expressément mentionnés et doit préciser la durée exacte ainsi que les motifs de cette durée.",
+  "violating": "Le contrat est conclu pour une durée de six (6) mois sans préciser les motifs de cette durée ni les circonstances justifiant le contrat à durée déterminée.",
+  "compliant": "Le contrat est conclu pour une durée de douze (12) mois afin de couvrir la période de forte demande saisonnière ; la durée et les motifs sont clairement indiqués dans le contrat.",
+  "unrelated": "L'employé s'engage à ne pas divulguer les secrets d'affaires et à respecter les dispositions de confidentialité prévues par la loi.",
+  "model": "gpt-oss"
+ },
+ "f6f232999f34da78c17efec9": {
+  "rule": "Un contrat à durée indéterminée à temps partiel est autorisé uniquement si le volume de travail disponible ne permet pas d'utiliser l'ouvrier à temps plein, ou si l'ouvrier l'exige pour des raisons familiales ou personnelles, et que l'employeur y consente ; le temps partiel ne peut être inférieur à la moitié de la durée légale du travail.",
+  "violating": "Le contrat prévoit un temps partiel de 12 heures par semaine, soit 30 % de la durée légale, sans consentement explicite de l'employeur, malgré un volume de travail suffisant pour un poste à temps plein.",
+  "compliant": "Le contrat prévoit un temps partiel de 20 heures par semaine, soit 50 % de la durée légale, suite à la demande de l'ouvrier pour des raisons familiales, et l'employeur a donné son consentement écrit.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les secrets commerciaux de l'entreprise, sous réserve d'une clause de confidentialité.",
+  "model": "gpt-oss"
+ },
+ "d25d430f10b23c0ed11c0937": {
+  "rule": "Tout contrat de travail conclu pour une durée déterminée est réputé être un contrat à durée indéterminée, sauf disposition contraire prévue par la loi.",
+  "violating": "Le présent contrat est conclu pour une durée déterminée de 12 mois, après quoi il prendra fin sans autre formalité.",
+  "compliant": "Le présent contrat est conclu à durée indéterminée, avec une période d’essai de 3 mois.",
+  "unrelated": "Le salarié s’engage à ne divulguer aucune information confidentielle relative aux activités de l’entreprise.",
+  "model": "gpt-oss"
+ },
+ "bb6662324c51f9d399bb5031": {
+  "rule": "L'âge minimum d'embauche est de seize (16) ans, sauf pour les contrats de formation, et l'embauche d'un mineur requiert le consentement d'un tuteur légal, sans autorisation de travail dans des tâches pénibles ou insalubres.",
+  "violating": "Le salarié, âgé de 15 ans, est embauché sans l'accord écrit du tuteur légal et affecté à des travaux de manutention lourde dans un atelier insalubre.",
+  "compliant": "Le salarié, âgé de 16 ans, est embauché avec le consentement écrit du tuteur légal et affecté à des tâches non pénibles et non insalubres, conformément aux dispositions légales.",
+  "unrelated": "Le salarié s'engage à garder confidentielles toutes les informations commerciales de l'entreprise et à ne pas divulguer ces informations à des tiers sans autorisation préalable.",
+  "model": "gpt-oss"
+ },
+ "450cf64f45629b8830be7a1c": {
+  "rule": "Il est interdit de prévoir une discrimination entre travailleurs sur la base de l'âge, du sexe, de la situation sociale, de l'origine, de la parenté, des convictions politiques ou de l'appartenance à un syndicat.",
+  "violating": "Le salaire mensuel sera réduit de 10 % pour les salariés de plus de 50 ans, tandis qu’il restera inchangé pour les salariés de moins de 50 ans.",
+  "compliant": "Le salaire de chaque salarié sera déterminé en fonction de son expérience, de ses compétences et de ses performances, sans aucune référence à son âge, sexe, origine ou affiliation syndicale.",
+  "unrelated": "Les salariés s'engagent à ne divulguer aucune information confidentielle relative aux activités de l'entreprise à des tiers non autorisés.",
+  "model": "gpt-oss"
+ },
+ "e76ae31ad6a8a80a7a563c37": {
+  "rule": "La période d’essai ne peut excéder six mois, ou douze mois pour les emplois de haut niveau de qualification, et elle doit être définie par le dialogue social ; elle compte dans l’ancienneté une fois confirmée.",
+  "violating": "Le contrat stipule que le salarié sera soumis à une période d’essai de 18 mois, sans justification de qualification ni référence au dialogue social.",
+  "compliant": "Le contrat prévoit une période d’essai de six mois pour les postes de niveau intermédiaire, renouvelable une fois, conformément au dialogue social, et cette période est prise en compte dans l’ancienneté après confirmation du poste.",
+  "unrelated": "Le salarié s’engage à ne pas divulguer les secrets d’affaires de l’entreprise pendant et après son emploi, et à respecter les dispositions de confidentialité prévues par la législation.",
+  "model": "gpt-oss"
+ },
+ "7b1930096b3438282484e429": {
+  "rule": "Pendant la période d'essai, chaque partie peut mettre fin au contrat de travail à tout moment, sans préavis ni indemnité.",
+  "violating": "Pendant la période d'essai, aucune des parties ne peut résilier le contrat sans l'accord écrit préalable et sans indemnité de 30 jours.",
+  "compliant": "Pendant la période d'essai, chaque partie peut résilier le contrat de travail à tout moment, sans préavis ni indemnité, et l'employeur s'engage à verser au salarié le salaire des jours effectivement travaillés jusqu'au jour de la résiliation.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les secrets d’affaires de l’employeur et à respecter la confidentialité des informations auxquelles il a accès pendant son emploi.",
+  "model": "gpt-oss"
+ },
+ "e6af1d4902e7a72cfd351b88": {
+  "rule": "L'employeur ne peut embaucher de travailleurs étrangers que si le nombre de travailleurs qualifiés nationaux est insuffisant, et doit respecter les conditions fixées par la législation et le règlement en vigueur.",
+  "violating": "Le présent contrat autorise l'employeur à embaucher un travailleur étranger sans vérifier l'insuffisance de main-d’œuvre nationale qualifiée et sans respecter les conditions légales.",
+  "compliant": "L'employeur s'engage à n'employer un travailleur étranger que si le nombre de travailleurs qualifiés nationaux est insuffisant, conformément aux dispositions légales, et à fournir au travailleur étranger tous les documents nécessaires à l'obtention du permis de travail.",
+  "unrelated": "Le salarié s'engage à ne divulguer aucune information confidentielle relative aux clients de l'entreprise pendant et après la durée du contrat.",
+  "model": "gpt-oss"
+ },
+ "b2abc5167a03debd56390ba3": {
+  "rule": "La durée légale du travail est de 44 heures par semaine, réparties sur au moins cinq jours complets.",
+  "violating": "Le salarié travaillera 50 heures par semaine, réparties sur quatre jours complets, sans compensation supplémentaire ni jours de repos additionnels.",
+  "compliant": "Le salarié travaillera 40 heures par semaine, réparties sur cinq jours complets, avec un jour de repos hebdomadaire supplémentaire et un salaire majoré de 10 % pour les heures supplémentaires effectuées.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les secrets d'affaires de l'entreprise, sous peine de sanctions disciplinaires conformément aux dispositions du Code du travail.",
+  "model": "gpt-oss"
+ },
+ "bc41556fbff091a686b296c9": {
+  "rule": "La durée hebdomadaire du travail peut être réduite ou augmentée pour certains postes, et le montant de la réduction ou de l’augmentation doit être précisé dans la convention ou l’accord collectif.",
+  "violating": "Le salarié s’engage à travailler 50 heures par semaine, sans possibilité de réduction, même s’il exerce un travail pénible ou dangereux.",
+  "compliant": "Le salarié travaillera 35 heures par semaine, conformément à la convention collective qui prévoit une réduction de 10 heures pour les postes pénibles.",
+  "unrelated": "Le salarié s’engage à ne pas divulguer les secrets d’affaires de l’entreprise.",
+  "model": "gpt-oss"
+ },
+ "76b7421f1d63b1e3f9970f72": {
+  "rule": "La durée légale du travail de référence dans les entreprises agricoles est de 2000 heures par an, réparties sur des périodes et selon les nécessités de la région ou de l'activité.",
+  "violating": "Le salarié travaillera 2500 heures par an, sans tenir compte des nécessités régionales.",
+  "compliant": "Le salarié effectuera un total de 2000 heures de travail par an, réparties en périodes variables selon les besoins de l'entreprise et de la région, avec un temps de repos minimum de 48 heures consécutives toutes les deux semaines.",
+  "unrelated": "Le salarié s'engage à ne divulguer aucune information confidentielle concernant les clients de l'entreprise.",
+  "model": "gpt-oss"
+ },
+ "de7adc7602c72573297d56e7": {
+  "rule": "Lorsque le travail se fait en permanence continue, l'employeur doit accorder une pause d'une durée maximale d'une heure, dont la moitié est considérée comme du temps de travail.",
+  "violating": "Le salarié travaillera en permanence continue sans pause, et toute interruption ne sera pas rémunérée.",
+  "compliant": "Le salarié travaillera en permanence continue, avec une pause d'une heure, dont 30 minutes seront considérées comme temps de travail.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les secrets d'affaires de l'employeur.",
+  "model": "gpt-oss"
+ },
+ "9f80a6d391bb0624be4ef066": {
+  "rule": "Il n'est pas permis, sous quelque forme que ce soit, que la durée du travail dépasse douze (12) heures par jour.",
+  "violating": "Le salarié pourra effectuer jusqu'à quatorze (14) heures de travail par jour, y compris les heures supplémentaires, sans limitation de durée quotidienne.",
+  "compliant": "La durée quotidienne du travail ne dépassera pas dix (10) heures, les heures supplémentaires pouvant atteindre deux (2) heures maximum par jour, conformément à la législation.",
+  "unrelated": "Le salarié s'engage à respecter la politique de confidentialité de l'entreprise et à ne divulguer aucune information confidentielle relative aux clients ou aux projets en cours.",
+  "model": "gpt-oss"
+ },
+ "744535a1559bc5e5c3007f14": {
+  "rule": "Tout travail effectué entre 21h et 5h du matin est considéré comme travail de nuit ; les conditions et droits y afférents sont déterminés par les conventions ou accords collectifs.",
+  "violating": "Le travail effectué entre 21h et 5h ne sera pas considéré comme travail de nuit et aucune majoration spéciale ne sera versée au salarié pour ces heures.",
+  "compliant": "Le salarié travaillera de 21h à 5h, et recevra une majoration de 30 % sur son salaire horaire, conformément aux dispositions de la convention collective applicable, garantissant ainsi le droit au travail de nuit.",
+  "unrelated": "Le salarié s'engage à ne divulguer aucune information confidentielle relative aux clients de l'entreprise.",
+  "model": "gpt-oss"
+ },
+ "6ea04bd59e553bea4dd30f54": {
+  "rule": "Il est interdit d’employer un travailleur de moins de 19 ans complets pour des tâches nocturnes, quelle que soit son sexe.",
+  "violating": "Le salarié, âgé de 17 ans, sera affecté à des postes de nuit de 22h à 6h du matin, conformément aux besoins de production.",
+  "compliant": "Le salarié, âgé de 17 ans, travaillera uniquement entre 7h et 19h, sans aucune tâche nocturne, et pourra bénéficier d’une prime de fin de semaine.",
+  "unrelated": "Le salarié s’engage à ne pas divulguer les informations confidentielles relatives aux clients, sauf autorisation écrite du directeur.",
+  "model": "gpt-oss"
+ },
+ "2b02be082b2ff7235c81cc50": {
+  "rule": "Il est interdit d'employer des femmes dans des travaux nocturnes, sauf si l'inspecteur du travail régional accorde une licence spéciale justifiant la nature de l'activité et les particularités du poste.",
+  "violating": "Les femmes seront affectées aux postes de nuit sans aucune licence spéciale ni justification préalable.",
+  "compliant": "Les femmes ne seront affectées aux travaux nocturnes que si l'inspecteur du travail régional délivre une licence spéciale après évaluation des conditions de sécurité et de santé.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les informations confidentielles de l'entreprise à des tiers sans l'autorisation écrite de l'employeur.",
+  "model": "gpt-oss"
+ },
+ "2d9bbf968ce5540d6d43e961": {
+  "rule": "L'employeur peut organiser le travail en tranches successives ou en travail rotatif si nécessaire aux besoins de la production ou du service, et le travail rotatif doit donner droit à un dédommagement.",
+  "violating": "Le travail rotatif ne donnera aucune compensation supplémentaire, même si les horaires varient.",
+  "compliant": "En cas de travail rotatif, l'employé bénéficiera d'un complément de salaire équivalent à 15 % de son salaire horaire pour chaque heure supplémentaire effectuée.",
+  "unrelated": "Les parties conviennent que toute information confidentielle relative aux activités de l'entreprise restera confidentielle et ne pourra être divulguée sans l'autorisation écrite préalable de l'employeur.",
+  "model": "gpt-oss"
+ },
+ "29a84961714dd8ccaae5cf6e": {
+  "rule": "Le recours aux heures supplémentaires doit être motivé par une nécessité absolue, exceptionnel, et ne peut excéder 20 % de la durée légale de travail, sous réserve des dispositions de l’article 26.",
+  "violating": "Le présent contrat autorise l’employeur à demander à l’ouvrier de travailler jusqu’à 35 % de la durée légale de travail en heures supplémentaires, sans justification préalable et sans majoration salariale supplémentaire.",
+  "compliant": "L’employeur ne pourra demander des heures supplémentaires que dans un cadre de nécessité absolue, le total d’heures supplémentaires ne dépassant pas 20 % de la durée légale, et ces heures seront rémunérées avec un majoré de 30 %.",
+  "unrelated": "L’ouvrier s’engage à ne pas divulguer les secrets commerciaux de l’entreprise à des tiers, sauf autorisation écrite de l’employeur.",
+  "model": "gpt-oss"
+ },
+ "e2f689e1bcbf290848c854be": {
+  "rule": "La majoration des heures supplémentaires ne peut être inférieure à 50 % du salaire horaire normal.",
+  "violating": "Les heures supplémentaires seront rémunérées à hauteur de 30 % du salaire horaire normal.",
+  "compliant": "Les heures supplémentaires seront rémunérées à hauteur de 75 % du salaire horaire normal.",
+  "unrelated": "Le salarié s'engage à ne divulguer aucune information confidentielle relative aux activités de l'entreprise.",
+  "model": "gpt-oss"
+ },
+ "af0d6f44e7afc33a581c67ac": {
+  "rule": "Le travailleur a droit à un repos complet d'une journée par semaine, le vendredi étant le jour de repos hebdomadaire ordinaire.",
+  "violating": "Le salarié travaillera chaque jour de la semaine, y compris le vendredi, sans jour de repos.",
+  "compliant": "Le salarié bénéficiera d'un jour de repos complet chaque semaine, le vendredi, et pourra choisir un jour supplémentaire de repos si nécessaire après accord écrit.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les secrets d'affaires de l'entreprise à des tiers.",
+  "model": "gpt-oss"
+ },
+ "a2e6ecbc3be9c31627564ce9": {
+  "rule": "Le contrat doit accorder aux salariés les jours de fêtes et de congés rémunérés définis par le Code du travail algérien.",
+  "violating": "Le salarié ne bénéficiera pas de congés rémunérés lors des jours de fêtes fixés par la loi.",
+  "compliant": "Le salarié bénéficiera d'un congé payé pour chaque jour de fête reconnu par le Code du travail.",
+  "unrelated": "Le salarié s'engage à ne divulguer aucune information confidentielle relative aux activités de l'entreprise à des tiers non autorisés.",
+  "model": "gpt-oss"
+ },
+ "d958af258d49fa3c40c08df8": {
+  "rule": "Les jours de repos hebdomadaire, les jours de fêtes et les jours de vacances sont considérés comme des jours de repos légaux.",
+  "violating": "Le salarié doit effectuer ses heures de travail le jour de repos hebdomadaire ainsi que les jours de fêtes et de vacances, sans aucune rémunération supplémentaire.",
+  "compliant": "Le salarié ne sera pas sollicité pour travailler le jour de repos hebdomadaire, les jours de fêtes et les jours de vacances, sauf en cas d'urgence justifiée et avec une rémunération majorée de 150 % de son salaire horaire.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les secrets d'affaires de l'entreprise, même après la fin de son contrat.",
+  "model": "gpt-oss"
+ },
+ "fc5929d9fa2da2fe787fe4e3": {
+  "rule": "Le travailleur qui travaille un jour de repos légal doit recevoir une compensation équivalente à ce jour de repos et a droit à une majoration des heures supplémentaires conformément à la loi.",
+  "violating": "Le salarié travaillant un jour de repos légal ne recevra aucune compensation supplémentaire et ses heures supplémentaires seront payées au même taux que les heures normales.",
+  "compliant": "Le salarié travaillant un jour de repos légal bénéficiera d’une compensation équivalente à 150 % de son salaire horaire pour ce jour, ainsi qu’une majoration de 25 % sur les heures supplémentaires effectuées.",
+  "unrelated": "Le salarié s’engage à ne pas divulguer les informations confidentielles de l’entreprise à des tiers.",
+  "model": "gpt-oss"
+ },
+ "d5a1a544c43148b903e405e9": {
+  "rule": "La pause hebdomadaire peut être différée, déplacée ou rendue tournante si l'arrêt de l'activité le jour prévu est nécessaire pour des impératifs économiques ou de gestion de production, ou si l'arrêt nuit à l'intérêt général.",
+  "violating": "La pause hebdomadaire sera réduite à 30 minutes et pourra être reportée à tout moment sans justification ni préavis, même en cas d'impératifs économiques.",
+  "compliant": "La pause hebdomadaire sera maintenue chaque semaine, mais pourra être reportée à un autre jour ou rendue tournante uniquement en cas d'impératifs économiques ou de gestion de production, avec un préavis d'au moins 48 heures.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les informations confidentielles de l'entreprise à des tiers.",
+  "model": "gpt-oss"
+ },
+ "857bba02f0e4fc3277442576": {
+  "rule": "Le wali doit, par arrêté, fixer le jour de repos hebdomadaire pour tous les travailleurs ou certains d'entre eux, en tenant compte des besoins d'approvisionnement et en assurant la rotation des établissements.",
+  "violating": "Le jour de repos hebdomadaire sera choisi par l'employeur chaque mois, sans référence à l'arrêté du wali, et pourra varier d'une semaine à l'autre.",
+  "compliant": "Le jour de repos hebdomadaire sera le samedi, conformément à l'arrêté du wali du 12 mars 2025, et sera appliqué uniformément à tous les salariés, assurant la rotation des établissements.",
+  "unrelated": "Les salariés doivent signer un accord de confidentialité sur les informations commerciales de l'entreprise.",
+  "model": "gpt-oss"
+ },
+ "ef45f5a389dd8d5dd8161d38": {
+  "rule": "Tout ouvrier a le droit à une pause annuelle rémunérée accordée par l'employeur, et toute renonciation de l'ouvrier à ce congé est nulle et sans effet.",
+  "violating": "L'employeur se réserve le droit de limiter ou d'annuler la pause annuelle de l'ouvrier, et l'ouvrier accepte de renoncer à tout droit de congé annuel rémunéré.",
+  "compliant": "L'employeur s'engage à accorder à l'ouvrier un congé annuel payé d'une durée de 30 jours, et l'ouvrier ne peut pas renoncer à ce congé.",
+  "unrelated": "L'ouvrier s'engage à respecter la confidentialité des informations relatives aux activités de l'entreprise et à ne pas les divulguer à des tiers.",
+  "model": "gpt-oss"
+ },
+ "bb36c60f213893c4bdb406ef": {
+  "rule": "Le droit aux congés annuels est fondé sur le travail accompli durant la période de référence s'étendant du 1er juillet de l'année précédant le congé jusqu'au 30 juin de l'année du congé ; pour les salariés nouvellement embauchés, la période de référence commence à la date d'embauche.",
+  "violating": "Le salarié aura droit à 15 jours de congé annuel, calculés sur une période de référence du 1er janvier au 31 décembre, sans tenir compte de la date d'embauche.",
+  "compliant": "Le salarié bénéficiera de 15 jours de congé annuel, calculés sur la période de référence du 1er juillet de l'année précédente au 30 juin de l'année en cours ; pour les salariés embauchés après le 1er juillet, le calcul débutera à la date d'embauche, assurant un prorata équitable.",
+  "unrelated": "Le salarié s'engage à maintenir la confidentialité de toutes les informations commerciales de l'entreprise, conformément aux dispositions légales en vigueur.",
+  "model": "gpt-oss"
+ },
+ "a2e6ffa65d7abe8177aba801": {
+  "rule": "Les congés payés sont calculés à raison de deux jours et demi par mois de travail, et la durée totale ne peut excéder trente jours calendaires par année de travail.",
+  "violating": "Le salarié bénéficiera de 45 jours de congés payés par an, calculés à raison de trois jours par mois.",
+  "compliant": "Le salarié bénéficiera de 2,5 jours de congés payés par mois travaillé, pour un total annuel maximum de 30 jours calendaires.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les secrets d'affaires de l'entreprise.",
+  "model": "gpt-oss"
+ },
+ "7093eee9a98cf6d75a893d3a": {
+  "rule": "Une période de congés supplémentaires ne peut être inférieure à dix (10) jours par année de travail, dans les zones du sud, telles que définies par le règlement. Les conventions ou accords collectifs déterminent les modalités d'application de la présente disposition.",
+  "violating": "Le salarié bénéficiera de cinq (5) jours de congés supplémentaires par année de travail dans la zone sud.",
+  "compliant": "Le salarié bénéficiera de douze (12) jours de congés supplémentaires par année de travail dans la zone sud, conformément aux dispositions de la convention collective applicable.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les secrets d'affaires de l'entreprise à des tiers sans l'autorisation écrite préalable de l'employeur.",
+  "model": "gpt-oss"
+ },
+ "f7a7142011954440a964bf35": {
+  "rule": "La durée des congés annuels rémunérés est déterminée sur la base d'une période de 24 jours de travail complets ou de quatre semaines de travail équivalent à un mois de travail effectif, soit 180 heures pour les salariés à temps partiel.",
+  "violating": "L'employé bénéficiera de congés annuels rémunérés calculés sur la base d'une période de 30 jours de travail complet, sans tenir compte de la période de 24 jours ou de 180 heures prévue par la loi.",
+  "compliant": "L'employé bénéficiera de congés annuels rémunérés calculés sur la base d'une période de 24 jours de travail complet ou de quatre semaines de travail équivalent à un mois de travail effectif, soit 180 heures pour les salariés à temps partiel; en outre, l'employeur accordera un supplément de 5 jours de congé payé.",
+  "unrelated": "L'employé s'engage à préserver la confidentialité de toutes les informations confidentielles de l'entreprise pendant la durée de son contrat et après sa cessation.",
+  "model": "gpt-oss"
+ },
+ "15c6d13066c2e23eaad371bd": {
+  "rule": "Pour les ouvriers nouvellement recrutés, toute période de travail qui dépasse quinze jours est comptée comme un mois complet de travail.",
+  "violating": "Pour tout ouvrier nouvellement recruté, toute période de travail de plus de quinze jours sera comptée comme seulement un demi-mois de travail, et aucun avantage supplémentaire ne sera accordé.",
+  "compliant": "Pour tout ouvrier nouvellement recruté, toute période de travail de plus de quinze jours sera comptée comme un mois complet de travail, et en plus, le salarié recevra un bonus de 5 % de son salaire mensuel pour chaque mois ainsi comptabilisé.",
+  "unrelated": "Le salarié s'engage à garder confidentielles toutes les informations commerciales de l'entreprise et à ne pas les divulguer à des tiers sans l'autorisation écrite de l'employeur.",
+  "model": "gpt-oss"
+ },
+ "906e54a0dec633f60e2979d0": {
+  "rule": "Le congé principal peut être prolongé au profit des travailleurs effectuant des travaux pénibles, dangereux ou entraînant des souffrances physiques ou nerveuses ; les modalités d'application sont déterminées par les conventions ou accords collectifs.",
+  "violating": "Le congé principal ne pourra pas être prolongé, même pour les travailleurs effectuant des travaux pénibles, dangereux ou entraînant des souffrances physiques ou nerveuses.",
+  "compliant": "Le congé principal sera prolongé de 30 jours supplémentaires pour tout salarié effectuant des travaux pénibles, dangereux ou entraînant des souffrances physiques ou nerveuses, conformément aux dispositions de la convention collective applicable.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les secrets d'entreprise, sauf autorisation écrite de l'employeur.",
+  "model": "gpt-oss"
+ },
+ "6be44d4ba7fbf1011875de74": {
+  "rule": "Les périodes servant à déterminer la durée des congés annuels sont les périodes de travail effectif, de congés annuels, d'absences particulières rémunérées ou autorisées par l'employeur, de repos légal, d'absences dues à la maternité, à la maladie et aux accidents du travail, ainsi que de séjour dans l'armée ou de reconduite au service militaire.",
+  "violating": "Les congés annuels seront calculés uniquement sur la base des périodes de travail effectif et des périodes de repos légal, excluant les périodes de maternité, de maladie, d'accidents du travail et d'absences rémunérées.",
+  "compliant": "Le congé annuel sera calculé sur l’ensemble des périodes mentionnées à l’article 46, incluant les périodes de maternité, de maladie, d’accidents du travail, d’absences rémunérées, de repos légal et d’absences militaires, afin de garantir un droit complet au salarié.",
+  "unrelated": "Le salarié s’engage à ne divulguer aucune information confidentielle relative aux activités de l’entreprise, conformément à la politique interne de confidentialité.",
+  "model": "gpt-oss"
+ },
+ "c20f3378b00e98eb80ce0b67": {
+  "rule": "En aucun cas, l'absence prolongée pour motif de maladie ne peut conférer le droit de percevoir plus d'un mois de salaire correspondant à des congés annuels, quelle que soit la durée de l'absence.",
+  "violating": "En cas d'absence pour maladie de plus de 60 jours, l'employé percevra deux mois de salaire correspondant à ses congés annuels.",
+  "compliant": "En cas d'absence prolongée pour maladie, l'employé percevra un mois de salaire correspondant à ses congés annuels, sans excéder ce montant, même si l'absence dépasse 30 jours.",
+  "unrelated": "L'employé s'engage à ne divulguer aucune information confidentielle relative aux activités de l'entreprise.",
+  "model": "gpt-oss"
+ },
+ "0c2ee92568d464e352923131": {
+  "rule": "Un employé en congé peut être rappelé en cas d'urgence imposée par le service.",
+  "violating": "Un employé en congé ne peut pas être rappelé, même en cas d'urgence.",
+  "compliant": "Un employé en congé peut être rappelé en cas d'urgence imposée par le service, et l'employeur doit fournir un préavis d'au moins 24 heures.",
+  "unrelated": "L'employé doit signer un accord de confidentialité concernant les informations sensibles.",
+  "model": "gpt-oss"
+ },
+ "50a31b9b5ff775c5837a6707": {
+  "rule": "Il est interdit de suspendre ou de rompre la relation de travail durant la période de congé annuel du salarié.",
+  "violating": "Le salarié pourra mettre fin à son contrat de travail à tout moment, y compris pendant son congé annuel, si l'employeur le souhaite.",
+  "compliant": "Le contrat ne peut être suspendu ni rompu pendant la période de congé annuel du salarié, sauf accord écrit des deux parties.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les secrets d'affaires de l'entreprise.",
+  "model": "gpt-oss"
+ },
+ "876575f905d92853ed52b10d": {
+  "rule": "L'employé a la faculté de suspendre son congé annuel lorsqu'il est malade afin de bénéficier du congé de maladie et de ses droits afférents.",
+  "violating": "En cas de maladie, l'employé doit obligatoirement prendre son congé annuel et ne peut pas suspendre ce congé.",
+  "compliant": "En cas de maladie, l'employé a la possibilité de suspendre son congé annuel afin de bénéficier du congé de maladie, sans perte de jours de congé annuel ni réduction de son salaire.",
+  "unrelated": "L'employé s'engage à préserver la confidentialité des informations commerciales de l'entreprise, même après la cessation de son contrat.",
+  "model": "gpt-oss"
+ },
+ "e7a289ab9c0147397d5157db": {
+  "rule": "L'employeur doit établir le programme de congés annuels et leur répartition, après consultation de la commission de participation si elle existe.",
+  "violating": "Le programme de congés annuels sera fixé unilatéralement par l'employeur sans consultation préalable de la commission de participation, même si celle-ci existe.",
+  "compliant": "Le programme de congés annuels et leur répartition seront établis conjointement par l'employeur et la commission de participation, si elle existe, dans un délai de deux semaines suivant la demande du salarié.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les informations confidentielles de l'entreprise à des tiers.",
+  "model": "gpt-oss"
+ },
+ "accaf1b60c6bae6e9d60cf6a": {
+  "rule": "Le montant de l'indemnisation des congés annuels doit être exactement le douzième (1/12) du salaire total perçu par le salarié au cours de l'année de référence du congé, ou, à défaut, de l'année précédente.",
+  "violating": "Le montant de l'indemnisation des congés annuels sera de 10 % du salaire annuel total perçu par le salarié.",
+  "compliant": "Le montant de l'indemnisation des congés annuels sera calculé comme le douzième du salaire total perçu par le salarié au cours de l'année de référence du congé, ou, à défaut, de l'année précédente, et sera versé en deux fois, la première moitié à la prise de congé et la seconde à la fin du congé.",
+  "unrelated": "Le salarié s'engage à ne divulguer aucune information confidentielle relative aux activités de l'entreprise, sauf autorisation écrite préalable du dirigeant.",
+  "model": "gpt-oss"
+ },
+ "fe9d87e9d416f50f334101fe": {
+  "rule": "Un salarié ne peut recevoir un salaire pour une période durant laquelle il n'a pas travaillé, sauf si la loi ou le règlement l'autorise, sous peine de mesures disciplinaires.",
+  "violating": "Le salarié percevra son salaire mensuel complet même s'il ne travaille pas pendant une partie de la période, sauf en cas de maladie justifiée.",
+  "compliant": "Le salarié sera rémunéré uniquement pour les jours effectivement travaillés, sauf si le règlement intérieur prévoit des dispositions spécifiques, conformément à l'article 53.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les secrets d'entreprise, conformément à la clause de confidentialité.",
+  "model": "gpt-oss"
+ },
+ "7baa677c46ab100438f9c629": {
+  "rule": "Le travailleur peut s'absenter sans perte de salaire, à condition d'informer l'employeur à l'avance et de fournir des justificatifs, pour des missions syndicales, formations, certains événements familiaux (mariage, naissance, décès) pour un maximum de trois jours rémunérés, ou un pèlerinage hajj une fois dans sa carrière.",
+  "violating": "Le salarié s'absente sans préavis ni justificatif pour assister à un congrès professionnel externe, sans aucune mention de perte de salaire, et l'employeur ne sera pas tenu de le rémunérer.",
+  "compliant": "Le salarié informe l'employeur par écrit deux jours avant son absence prévue pour participer à un examen professionnel, et présente un certificat d'inscription, conformément à la législation.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les secrets commerciaux de l'entreprise pendant la durée de son contrat et pendant deux ans après son départ.",
+  "model": "gpt-oss"
+ },
+ "e613a7260e172d17acf85612": {
+  "rule": "Les femmes salariées bénéficient, pendant les périodes avant et après l'accouchement, d'un congé maternité conformément à la législation en vigueur.",
+  "violating": "Le congé maternité ne pourra être pris qu'après la première semaine post‑accouchement et sera limité à quatre (4) semaines.",
+  "compliant": "La salariée bénéficiera d'un congé maternité conforme aux dispositions légales, incluant une période de pré‑accouchement de six (6) semaines et une période post‑accouchement de douze (12) semaines, sans restriction supplémentaire.",
+  "unrelated": "Les parties conviennent que toute information confidentielle obtenue dans le cadre du présent contrat restera confidentielle pendant une période de deux (2) ans après la fin du contrat.",
+  "model": "gpt-oss"
+ },
+ "b799b5b9aa5b4c8571a12dfb": {
+  "rule": "L'employeur peut accorder des autorisations de congés particuliers non rémunérés aux travailleurs ayant un besoin urgent d'absence, conformément aux conditions définies dans le règlement intérieur.",
+  "violating": "L'employeur accorde des congés particuliers rémunérés aux salariés sans exigence d'urgence, sans se référer aux dispositions du règlement intérieur.",
+  "compliant": "L'employeur s'engage à accorder aux salariés un congé particulier non rémunéré lorsqu'ils présentent un besoin urgent d'absence, conformément aux conditions précisées dans le règlement intérieur, et à notifier l'acceptation par écrit dans les 3 jours ouvrés suivant la demande.",
+  "unrelated": "Les parties conviennent que toute information confidentielle obtenue dans le cadre du présent contrat sera gardée confidentielle pendant une période de deux ans après la fin du contrat.",
+  "model": "gpt-oss"
+ },
+ "d2625eed27b5e128bb197fbf": {
+  "rule": "L'employeur doit organiser des formations et des activités de professionnalisation, soumettre le programme à la commission de participation pour avis, et garantir l'accès à ces programmes aux travailleurs et aux jeunes.",
+  "violating": "L'employeur ne prévoit aucune formation pour les salariés et ne soumet pas le programme à la commission de participation, refusant ainsi l'accès aux jeunes à toute activité de professionnalisation.",
+  "compliant": "L'employeur propose un plan de formation annuel pour les salariés, soumis à la commission de participation pour avis, et organise des ateliers de professionnalisation pour les jeunes employés, garantissant l'accès gratuit à ces programmes.",
+  "unrelated": "Les parties conviennent que toute information confidentielle obtenue dans le cadre du présent contrat restera confidentielle pendant une période de deux ans après la cessation du contrat.",
+  "model": "gpt-oss"
+ },
+ "e95f1e582027135c191eaa04": {
+  "rule": "Chaque ouvrier doit suivre les cours ou formations organisées par l'employeur afin de renouveler ses connaissances générales, professionnelles et techniques.",
+  "violating": "Le salarié est exempté de toute obligation de participer aux formations organisées par l'employeur.",
+  "compliant": "Le salarié doit suivre les cours ou formations organisées par l'employeur, dont la durée totale ne dépassera pas 20 heures par an, et l'employeur couvrira intégralement les frais de déplacement et de repas.",
+  "unrelated": "Le salarié s'engage à respecter la confidentialité des informations commerciales de l'entreprise.",
+  "model": "gpt-oss"
+ },
+ "48d034c0d0b53c0eb237b31c": {
+  "rule": "L'employeur peut demander aux ouvriers qualifiés de contribuer activement aux travaux de formation et d'amélioration organisés par l'employeur.",
+  "violating": "Les ouvriers ne sont pas tenus de participer aux formations organisées par l'employeur, même s'ils possèdent les compétences requises.",
+  "compliant": "Les ouvriers qualifiés participeront activement aux formations organisées par l'employeur, et l'employeur s'engage à rémunérer les heures consacrées à ces formations à un taux majoré de 20 %.",
+  "unrelated": "Les parties conviennent que toute information confidentielle relative aux activités commerciales sera protégée et ne sera pas divulguée.",
+  "model": "gpt-oss"
+ },
+ "5f9d737e514d55eefe4853ac": {
+  "rule": "Un ouvrier inscrit à un cours de formation ou d'amélioration du niveau professionnel peut demander une adaptation de son temps de travail ou une permission spéciale, tout en conservant son poste, sous réserve de l'accord de l'employeur.",
+  "violating": "L'employeur refuse de permettre à l'ouvrier de modifier son temps de travail pendant la formation et suspend son poste pendant toute la durée de la formation, sans demander son accord.",
+  "compliant": "Pendant la période de formation, l'ouvrier bénéficiera d'un temps de travail réduit de 20 % et d'une permission spéciale pour assister aux cours, tout en conservant son poste et en étant rémunéré à 80 % de son salaire horaire habituel, avec l'accord écrit de l'employeur.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les secrets d'affaires de l'entreprise.",
+  "model": "gpt-oss"
+ },
+ "225c435d86c89cce711b6095": {
+  "rule": "Le contrat de travail doit être modifié en faveur du salarié lorsqu’une loi, un règlement, une convention ou un accord collectif impose des dispositions plus avantageuses que celles prévues par le contrat.",
+  "violating": "Le contrat stipule un salaire mensuel de 5 000 DA, alors que la convention collective applicable fixe un salaire minimum de 6 000 DA.",
+  "compliant": "Le contrat prévoit un salaire mensuel de 6 500 DA, soit supérieur au salaire minimum de 6 000 DA fixé par la convention collective.",
+  "unrelated": "Le salarié s’engage à ne pas divulguer les secrets d’affaires de l’entreprise.",
+  "model": "gpt-oss"
+ },
+ "e7001a57f95b893204695815": {
+  "rule": "Les conditions du contrat de travail peuvent être modifiées par accord mutuel entre l’employeur et le salarié, sous réserve de conformité aux dispositions légales.",
+  "violating": "Le présent contrat pourra être modifié unilatéralement par l’employeur sans l’accord préalable du salarié, et ce, même si la modification porte sur la rémunération ou la durée du travail.",
+  "compliant": "Toute modification des conditions du contrat de travail, y compris la rémunération, la durée et les fonctions, sera effectuée par écrit et requiert l’accord écrit des deux parties, conformément aux dispositions légales.",
+  "unrelated": "Le salarié s’engage à ne pas divulguer d’informations confidentielles relatives aux clients de l’entreprise, sauf autorisation expresse de l’employeur.",
+  "model": "gpt-oss"
+ },
+ "f1e0727dacd44b091dfb9f6a": {
+  "rule": "La relation de travail peut être légalement suspendue lorsqu’il y a accord mutuel, absence pour maladie ou maladie semblable, service national, mission électorale, liberté de travail sauf condamnation, décision disciplinaire suspendant l’exercice, grève ou absence sans salaire.",
+  "violating": "La suspension de la relation de travail est autorisée uniquement pour les absences pour maladie, sans tenir compte des autres motifs.",
+  "compliant": "La suspension de la relation de travail est autorisée pour tout motif prévu par la loi, y compris l’accord mutuel, les absences pour maladie, le service national, les missions électorales, la liberté de travail (sauf condamnation), la décision disciplinaire suspendant l’exercice, le droit de grève, et l’absence sans salaire ; le salarié bénéficiera d’un maintien de salaire pendant la suspension, sauf si la suspension est motivée par l’absence sans salaire.",
+  "unrelated": "Le salarié s’engage à ne divulguer aucune information confidentielle concernant les clients de l’entreprise pendant et après la durée de son contrat.",
+  "model": "gpt-oss"
+ },
+ "6ea4f75daecbea1c07829599": {
+  "rule": "Après l'expiration de la période de suspension, les travailleurs mentionnés à l'article 64 doivent être réintégrés dans leur poste de travail ou dans un poste à rémunération équivalente.",
+  "violating": "Le salarié suspendu sera licencié après la suspension et ne bénéficiera d'aucune réintégration, même si son poste d'origine reste disponible.",
+  "compliant": "Suite à l'expiration de la période de suspension, le salarié sera réintégré à son poste initial avec le même niveau de rémunération, ou à un poste équivalent si l'ancien poste n'est plus disponible.",
+  "unrelated": "Le salarié s'engage à maintenir la confidentialité de toutes les informations sensibles de l'entreprise pendant et après la durée de son contrat.",
+  "model": "gpt-oss"
+ },
+ "aea7697e487b96f81bb5f7ef": {
+  "rule": "La relation de travail se termine lorsqu’une des causes prévues par la loi survient : nullité ou annulation légale, expiration d’un contrat à durée déterminée, démission, révocation, incapacité totale de travail, licenciement pour réduction du nombre de travailleurs, cessation d’activité légale de l’employeur, retraite ou décès.",
+  "violating": "Le présent contrat stipule que la relation de travail ne pourra se terminer que par démission ou par licenciement pour motif économique, excluant ainsi toute autre cause de fin de contrat prévue par la loi.",
+  "compliant": "Le présent contrat reconnaît que la relation de travail prendra fin lorsqu’une des causes légales suivantes se matérialise : nullité ou annulation légale, expiration d’un contrat à durée déterminée, démission, révocation, incapacité totale de travail, licenciement pour réduction du nombre de travailleurs, cessation d’activité légale de l’employeur, retraite ou décès, et l’employeur s’engage à respecter les procédures légales correspondantes.",
+  "unrelated": "Le salarié s’engage à ne pas divulguer les secrets d’entreprise pendant la durée du contrat et pendant deux ans après son terme, sauf autorisation écrite de l’employeur.",
+  "model": "gpt-oss"
+ },
+ "4d2454b0110019d41e47c9ff": {
+  "rule": "L'employeur doit remettre au travailleur, à la fin de la relation de travail, un certificat de travail détaillant la date d'embauche, la date de fin, les postes occupés et les périodes correspondantes ; ce certificat ne modifie pas les droits et obligations des parties, sauf accord écrit contraire.",
+  "violating": "Le présent contrat ne prévoit pas la délivrance d'un certificat de travail à la fin de la relation de travail, et l'employeur s'engage à ne pas en fournir.",
+  "compliant": "À la fin de la relation de travail, l'employeur remettra au salarié un certificat de travail détaillé, incluant la date d'embauche, la date de fin, les postes occupés et les périodes correspondantes, et ce certificat ne modifiera pas les droits et obligations des parties, sauf accord écrit des deux parties.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les secrets d'affaires de l'entreprise pendant une période de deux ans après la fin de son contrat.",
+  "model": "gpt-oss"
+ },
+ "6dc77e2491ae3ee88e8d8f72": {
+  "rule": "Le travailleur doit soumettre sa démission par écrit et respecter un préavis conformément aux conventions ou accords collectifs.",
+  "violating": "Le salarié peut démissionner sans préavis écrit et l'employeur n'est pas tenu de respecter le préavis.",
+  "compliant": "Le salarié démissionne par écrit et bénéficie d'un préavis de deux mois, conformément à la convention collective, sans pénalité supplémentaire.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les informations confidentielles de l'entreprise pendant et après la durée de son contrat.",
+  "model": "gpt-oss"
+ },
+ "76f7a1f02c4cb1d0e493953d": {
+  "rule": "L'employeur peut réduire le nombre d'employés pour raisons économiques, sous réserve d'une procédure de licenciement collectif avec licenciements individuels simultanés, décision prise après accord collectif, et il est interdit de recruter de nouveaux travailleurs dans les mêmes lieux de travail et catégories professionnelles après la réduction.",
+  "violating": "L'employeur peut embaucher immédiatement de nouveaux salariés dans les mêmes lieux de travail et dans les mêmes catégories professionnelles après un licenciement collectif.",
+  "compliant": "Après un licenciement collectif, aucune embauche ne sera effectuée dans les mêmes lieux de travail et catégories professionnelles pendant une période de 12 mois, afin de respecter la décision collective.",
+  "unrelated": "Les salariés s'engagent à ne pas divulguer les informations confidentielles de l'entreprise à des tiers non autorisés.",
+  "model": "gpt-oss"
+ },
+ "8e746dbdd5cfe14a0ae164bb": {
+  "rule": "Avant tout licenciement, l'employeur doit envisager la réduction d'heures, le travail partiel, la retraite, le transfert interne ou externe ; en l'absence d'acceptation, l'indemnité de licenciement liée à la réduction d'effectif s'applique.",
+  "violating": "L'employeur pourra procéder à un licenciement immédiat sans examiner les possibilités de réduction d'heures, de travail partiel, de retraite ou de transfert, et ne versera aucune indemnité de licenciement liée à la réduction du nombre d'employés.",
+  "compliant": "Avant toute décision de licenciement, l'employeur s'engage à mettre en œuvre, dans l'ordre, la réduction d'heures, le travail partiel, la retraite, et à étudier les possibilités de transfert interne ou externe ; si aucune option n'est acceptée, l'employé bénéficiera d'une indemnité de licenciement équivalente à 15 jours de salaire par année de service.",
+  "unrelated": "Les parties conviennent que toute information confidentielle échangée sera gardée secrète pendant 5 ans après la fin du contrat.",
+  "model": "gpt-oss"
+ },
+ "3c4f0b9f5eb8cd9b2d0b38df": {
+  "rule": "La réduction du nombre de travailleurs ne peut intervenir qu’après l’épuisement de toutes les mesures visant à éviter ce recours, et doit se baser sur l’ancienneté, l’expérience et la qualification, conformément aux modalités précisées dans la convention ou l’accord collectif.",
+  "violating": "En cas de surcroît d’activité, l’entreprise décidera de supprimer le poste de vendeur sans avoir évalué l’ancienneté, l’expérience ni la qualification, et sans consulter la convention collective.",
+  "compliant": "En cas de nécessité de réduire le nombre de travailleurs, la société procédera d’abord à l’évaluation de toutes les mesures d’éviction, puis appliquera les critères d’ancienneté, d’expérience et de qualification, conformément aux modalités définies dans la convention collective, et informera les salariés concernés au moins 30 jours à l’avance.",
+  "unrelated": "Les salariés s’engagent à ne pas divulguer les secrets commerciaux de l’entreprise.",
+  "model": "gpt-oss"
+ },
+ "c577b16b5af57fc7f3e1c8d8": {
+  "rule": "L'employé à durée indéterminée a droit à une indemnité de licenciement équivalente à un mois de salaire par année de service, plafonnée à quinze mois, après épuisement des congés annuels, calculée sur le salaire moyen mensuel le plus élevé des trois dernières années.",
+  "violating": "En cas de licenciement, l'employeur versera à l'employé une indemnité de 0,5 mois de salaire par année de service, sans limitation de plafond et sans tenir compte du salaire moyen des trois dernières années.",
+  "compliant": "En cas de licenciement, l'employeur versera à l'employé une indemnité de licenciement égale à un mois de salaire par année de service, plafonnée à quinze mois, calculée sur le salaire moyen mensuel le plus élevé perçu au cours des trois dernières années, après épuisement des congés annuels.",
+  "unrelated": "L'employé s'engage à ne pas divulguer les secrets d'affaires de l'entreprise, conformément aux dispositions de la loi sur la confidentialité des informations.",
+  "model": "gpt-oss"
+ },
+ "25e3eed50ae8f15d0f287873": {
+  "rule": "Un employé est licencié en cas de faute grave, conformément aux conditions précisées dans le règlement intérieur, lequel définit également les conditions d'indemnisation du licenciement.",
+  "violating": "L’employé peut être licencié sans justification pour toute infraction, sans indemnité, et aucune référence n’est faite aux conditions du règlement intérieur.",
+  "compliant": "L’employé ne peut être licencié que pour faute grave définie dans le règlement intérieur, et il bénéficiera d’une indemnité égale à trois mois de salaire, conformément aux dispositions de l’article 73.",
+  "unrelated": "Les parties conviennent que toutes les informations confidentielles demeurent la propriété exclusive de l’employeur et ne seront divulguées à aucun tiers sans autorisation écrite préalable.",
+  "model": "gpt-oss"
+ },
+ "43773d6e07e33d3655162ad6": {
+  "rule": "Toutes les relations de travail existantes à la date du changement de situation juridique de l’employeur demeurent valides entre le nouvel employeur et les salariés ; aucun changement de ces relations ne peut intervenir sans respecter les formes prévues par la loi et sans négociation collective.",
+  "violating": "Le nouvel employeur peut modifier unilatéralement le salaire mensuel de tout salarié à partir du 1er janvier suivant la fusion, sans respecter les procédures de négociation collective.",
+  "compliant": "Le nouvel employeur s’engage à maintenir les conditions de travail, y compris le salaire et les avantages, identiques à celles en vigueur avant la fusion, et toute modification sera soumise à la négociation collective conformément à l’article 74.",
+  "unrelated": "Le salarié s’engage à ne pas divulguer les secrets d’affaires de l’entreprise pendant une période de deux ans après la fin de son contrat.",
+  "model": "gpt-oss"
+ },
+ "8957e4f324431c38fa670704": {
+  "rule": "Dans toute entreprise employant 20 salariés ou plus, l'employeur est tenu d'établir un règlement intérieur et de le soumettre aux instances de participation ou aux représentants du personnel, en l'absence de ces instances, afin d'obtenir leur avis avant son entrée en vigueur.",
+  "violating": "L'employeur ne prévoit pas de règlement intérieur et ne le soumettra pas aux représentants du personnel, même si l'entreprise compte plus de 20 salariés, et mettra immédiatement en application toute mesure disciplinaire sans consultation préalable.",
+  "compliant": "Dans l'entreprise de 25 salariés, l'employeur établira un règlement intérieur et le soumettra aux instances de participation et aux représentants du personnel pour avis, avant toute mise en œuvre, afin de garantir la participation effective du personnel et la conformité aux exigences légales.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les secrets d'affaires de l'entreprise et à respecter la confidentialité des informations internes.",
+  "model": "gpt-oss"
+ },
+ "28a83f5a03d2aadf367dfff9": {
+  "rule": "L'employeur d'une entreprise employant moins de 20 % des salariés peut établir un règlement intérieur définissant la nature des activités exercées.",
+  "violating": "L'entreprise, qui emploie 25 % des salariés, doit établir un règlement intérieur.",
+  "compliant": "L'entreprise, employant 18 % des salariés, établira un règlement intérieur détaillant les activités spécifiques de l'entreprise.",
+  "unrelated": "Les salariés s'engagent à garder confidentielles toutes les informations relatives aux clients de l'entreprise.",
+  "model": "gpt-oss"
+ },
+ "a3c567791c49604c5c600ed0": {
+  "rule": "Le règlement intérieur doit être un document écrit qui fixe obligatoirement les règles relatives à l'organisation technique du travail, à la prévention sanitaire, à la sécurité et à la discipline, et, dans son volet disciplinaire, précise la nature des fautes professionnelles, les degrés de sanctions correspondantes et les procédures d'exécution.",
+  "violating": "Le règlement intérieur est un document oral, et ne précise pas les règles relatives à la prévention sanitaire ni les sanctions disciplinaires applicables.",
+  "compliant": "Le règlement intérieur, rédigé par écrit, définit les règles d'organisation du travail, de prévention sanitaire, de sécurité et de discipline, et, dans son volet disciplinaire, précise les types de fautes professionnelles, les degrés de sanctions proportionnels, ainsi que les procédures d'exécution, incluant un délai maximum de 48 heures pour notifier l'employé.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les secrets d'affaires de l'entreprise.",
+  "model": "gpt-oss"
+ },
+ "928d7ec17148692543bdc306": {
+  "rule": "Toute disposition du règlement intérieur qui annule ou restreint les droits du travailleur tels que définis par les lois ou conventions collectives est nulle et sans effet.",
+  "violating": "L'employeur se réserve le droit de modifier unilatéralement les conditions de travail, y compris la rémunération, sans l'accord du salarié.",
+  "compliant": "Le règlement intérieur ne pourra contenir aucune disposition qui annule ou restreint les droits du salarié tel que défini par la loi et les conventions collectives.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les informations confidentielles de l'entreprise à des tiers non autorisés.",
+  "model": "gpt-oss"
+ },
+ "f4b74b183f3d5c9a11d3fcca": {
+  "rule": "L'employeur doit soumettre le contrat à la direction du travail compétente dans un délai de 8 jours pour approbation, et doit effectuer une large publicité auprès des travailleurs concernés.",
+  "violating": "L'employeur ne soumettra pas le contrat à la direction du travail et ne fera aucune publicité auprès des salariés.",
+  "compliant": "L'employeur soumettra le contrat à la direction du travail dans un délai de 5 jours et communiquera son contenu à tous les salariés par affichage et courriel.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les informations confidentielles de l'entreprise à des tiers non autorisés.",
+  "model": "gpt-oss"
+ },
+ "ecaf643b849104cf78ee59cd": {
+  "rule": "Le travailleur doit recevoir un salaire proportionné aux résultats du travail accompli, sans discrimination.",
+  "violating": "Le salarié sera rémunéré uniquement sur la base d'un pourcentage fixe de 5 % du chiffre d'affaires généré, sans garantie de salaire minimum.",
+  "compliant": "Le salarié percevra un salaire mensuel équivalent à 100 % du montant de ses résultats nets, avec un minimum garanti de 500 DH.",
+  "unrelated": "Les parties conviennent que toute information confidentielle relative aux clients de l'entreprise doit rester confidentielle et ne sera pas divulguée sans autorisation écrite préalable.",
+  "model": "gpt-oss"
+ },
+ "9e084e528c8b1b4b2d812086": {
+  "rule": "Le salaire d'un travailleur comprend le salaire de base, les indemnités d'ancienneté ou d'heures supplémentaires (y compris travail de nuit, pénible, alternance, zone), ainsi que les primes liées à la productivité.",
+  "violating": "Le salaire du salarié sera composé uniquement du salaire de base, sans aucune indemnité d'ancienneté, ni heures supplémentaires, ni prime de productivité.",
+  "compliant": "Le salaire du salarié sera composé du salaire de base, des indemnités d'ancienneté, des heures supplémentaires (y compris travail de nuit, pénible, alternance, zone), ainsi que des primes de productivité, plus une prime supplémentaire de 10 % sur les heures supplémentaires.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les secrets d'affaires de l'employeur.",
+  "model": "gpt-oss"
+ },
+ "6c16c793a5a02416cb9ccd81": {
+  "rule": "Le salaire doit être calculé proportionnellement à la productivité, par exemple à raison de 10 € par pièce produite, et ne peut pas être fixé à un montant fixe sans référence aux résultats.",
+  "violating": "Le salarié percevra un salaire mensuel fixe de 2000 € indépendamment de la production, sans possibilité de bonus lié à la quantité de travail réalisée.",
+  "compliant": "Le salarié recevra un salaire de base mensuel de 1500 € plus un complément de 5 € par pièce produite, assurant ainsi un salaire proportionné aux résultats.",
+  "unrelated": "Le salarié s'engage à ne divulguer aucune information confidentielle relative aux activités de l'entreprise.",
+  "model": "gpt-oss"
+ },
+ "b7f3f0c8887f1dbef4c734e2": {
+  "rule": "Les frais engagés par le travailleur pour les missions confiées, notamment l'utilisation de sa voiture personnelle, sont remboursés par l'employeur, à condition qu'ils soient spécifiquement imposés et justifiés.",
+  "violating": "L'employeur n'est pas tenu de rembourser les frais de déplacement du travailleur, même s'ils sont engagés pour une mission confiée, à l'exception des frais de carburant.",
+  "compliant": "L'employeur s'engage à rembourser intégralement les frais engagés par le travailleur pour les missions confiées, y compris l'utilisation de sa voiture personnelle, dès réception de justificatifs détaillés et acceptés par l'employeur.",
+  "unrelated": "Le travailleur s'engage à respecter la confidentialité des informations sensibles de l'entreprise, même après la cessation de son contrat.",
+  "model": "gpt-oss"
+ },
+ "b52aa81ed5ca1a818b68d375": {
+  "rule": "L'employeur doit garantir l'égalité des salaires entre les travailleurs effectuant un travail d'égal valeur, sans aucune forme de discrimination.",
+  "violating": "Le salaire mensuel de M. A. sera de 1 500 DA, tandis que celui de Mme B., effectuant le même poste, sera de 2 000 DA, sans justification ni évaluation.",
+  "compliant": "Tous les salariés occupant le même poste recevront un salaire identique, déterminé par une grille salariale interne, et tout ajustement sera communiqué par écrit à l'avance, garantissant l'égalité de traitement.",
+  "unrelated": "L'employé s'engage à ne pas divulguer les secrets d'affaires de l'entreprise, sous peine de sanctions prévues par la loi.",
+  "model": "gpt-oss"
+ },
+ "fc992e5fc15c32d0b7e2365d": {
+  "rule": "Les salaires doivent être fixés en valeur monétaire et versés exclusivement par moyens monétaires (virement bancaire, chèque ou espèces), sans aucune forme de paiement en nature ou d’avantage non monétaire.",
+  "violating": "Le salaire annuel de l’employé sera déterminé par un système de points d’expérience, et l’employeur versera les rémunérations sous forme de bons d’achat et de matériel informatique, sans paiement en espèces ni virement bancaire.",
+  "compliant": "Le salaire mensuel de l’employé sera de 200 000 DZD, versé par virement bancaire sur son compte personnel, avec la possibilité d’un complément de salaire annuel en espèces, conformément à la loi.",
+  "unrelated": "L’employé s’engage à ne pas divulguer les informations confidentielles de l’entreprise et à respecter les procédures de sécurité en vigueur.",
+  "model": "gpt-oss"
+ },
+ "88b2d85d26a269246332e164": {
+  "rule": "Le salaire et tous ses éléments doivent être détaillés par leur dénomination sur la fiche de paie, sans que les remboursements de frais ne soient soumis à cette obligation.",
+  "violating": "La fiche de paie indiquera uniquement le montant brut sans détailler les éléments constitutifs du salaire, y compris les primes et heures supplémentaires.",
+  "compliant": "La fiche de paie détaillera chaque composante du salaire (salaire de base, primes, heures supplémentaires) avec leur désignation respective, conformément à l'article 86.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les informations confidentielles de l'entreprise.",
+  "model": "gpt-oss"
+ },
+ "6cfb79c7f4edf96ea20b96a2": {
+  "rule": "Le salaire national minimum garanti doit être fixé par l'autorité compétente, après consultation des syndicats, en tenant compte de la productivité nationale moyenne, des indices des prix à la consommation et des conditions économiques générales.",
+  "violating": "Le salaire minimum garanti sera fixé par l'employeur, sans consultation des syndicats, et ne tiendra pas compte de la productivité nationale moyenne ni des indices des prix à la consommation.",
+  "compliant": "Le salaire minimum garanti sera fixé par l'autorité compétente, après consultation des syndicats et des employeurs, et sera révisé chaque année en fonction de la productivité nationale moyenne, des indices des prix à la consommation et des conditions économiques générales, avec un ajustement annuel de 5 %.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les informations confidentielles relatives aux opérations de l'entreprise.",
+  "model": "gpt-oss"
+ },
+ "e79583a2de5973eb6eff30ab": {
+  "rule": "L'employeur doit verser les salaires de chaque ouvrier de façon régulière, à l'échéance de leur droit.",
+  "violating": "Le salaire de chaque ouvrier sera versé uniquement une fois par an, à la fin de l'année fiscale, après l'approbation du comité de direction.",
+  "compliant": "Le salaire de chaque ouvrier sera versé mensuellement, le dernier jour ouvrable de chaque mois, afin de garantir un paiement régulier avant l'échéance de leur droit.",
+  "unrelated": "Toute information concernant le travail de l'employé doit rester confidentielle et ne peut être divulguée à des tiers sans l'accord écrit préalable de l'employeur.",
+  "model": "gpt-oss"
+ },
+ "9fe91c40b41b03e80a0a41b2": {
+  "rule": "Les salaires et leurs accessoires sont prioritaires sur toutes les autres dettes, y compris celles de la trésorerie et de la sécurité sociale, sans distinction de nature, de validité ou de forme du contrat de travail.",
+  "violating": "Le salaire du salarié sera versé après le règlement des dettes fiscales et sociales de l’entreprise, conformément aux modalités de paiement prévues par la direction.",
+  "compliant": "Le salaire, ainsi que ses accessoires, sera versé en priorité, avant tout paiement de dettes de l’entreprise, y compris celles de la trésorerie et de la sécurité sociale, conformément à la législation en vigueur.",
+  "unrelated": "Le salarié s’engage à ne pas divulguer les informations confidentielles de l’entreprise à des tiers non autorisés.",
+  "model": "gpt-oss"
+ },
+ "6c82b3f64664d94abda41971": {
+  "rule": "Les salaires dus au salarié ne peuvent être contestés, ni saisis ou déduits pour quelque motif que ce soit.",
+  "violating": "Le présent contrat autorise l'employeur à retenir 5 % du salaire brut du salarié pour financer un fonds de formation obligatoire, ainsi qu'à saisir tout solde de salaire en cas de retard de paiement.",
+  "compliant": "Le salaire du salarié sera versé intégralement, sans aucune déduction, et aucune contestation ni saisie ne pourra être effectuée sur ce montant.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer, sans l'accord écrit préalable de l'employeur, toute information confidentielle relative aux activités, aux clients ou aux secrets commerciaux de l'entreprise.",
+  "model": "gpt-oss"
+ },
+ "69107f8aa09ded8834094f7d": {
+  "rule": "Les travailleurs doivent être représentés par des délégués dans chaque lieu de travail comptant au moins vingt (20) salariés, et par un comité de participation au siège de l’entité employeur composé des délégués.",
+  "violating": "Les employés ne seront pas représentés par des délégués, même si le lieu de travail compte plus de 20 salariés ; un comité de participation ne sera constitué qu’à la demande de l’employeur.",
+  "compliant": "Chaque lieu de travail de plus de vingt (20) salariés désignera deux délégués élus par les salariés pour représenter leurs intérêts ; un comité de participation, composé de ces délégués, se réunira au siège de l’entité employeur au moins une fois par mois pour discuter des questions de santé, de sécurité et de conditions de travail.",
+  "unrelated": "Les salariés s’engagent à ne divulguer aucune information confidentielle relative aux activités commerciales de l’employeur sans autorisation préalable, sous peine de sanctions disciplinaires.",
+  "model": "gpt-oss"
+ },
+ "ebc92aac2065b8cc1a5e714c": {
+  "rule": "Les travailleurs d’une même entité employeur disposant de plusieurs sites, chacun employant moins de 20 salariés, mais totalisant au moins 20 salariés, peuvent s’inscrire dans le site le plus proche ou se regrouper pour élire leurs délégués.",
+  "violating": "Les salariés ne sont autorisés à s’inscrire qu’au site où ils travaillent actuellement, et ne peuvent pas se regrouper dans un autre lieu pour élire leurs délégués.",
+  "compliant": "Les salariés, qu’ils travaillent dans l’un des sites de l’employeur, peuvent s’inscrire dans le site le plus proche ou se regrouper dans un lieu commun pour élire leurs délégués, même si chaque site emploie moins de 20 salariés, à condition que le total des salariés de l’employeur soit d’au moins 20. L’employeur s’engage également à fournir un transport gratuit pour faciliter la participation.",
+  "unrelated": "Les salariés s’engagent à ne pas divulguer les secrets d’affaires de l’entreprise à des tiers non autorisés.",
+  "model": "gpt-oss"
+ },
+ "35f1e896946a01ac8a6ea6f5": {
+  "rule": "Il est obligatoire d'établir une commission de participation au sein de l'entité employeur, composée d'un certain nombre de représentants élus du personnel conformément aux articles 91, 92 et 99.",
+  "violating": "Le présent contrat ne prévoit pas la création d'une commission de participation et ne désigne aucun représentant du personnel.",
+  "compliant": "Le présent contrat prévoit la mise en place d'une commission de participation composée de six représentants élus du personnel, conformément aux articles 91, 92 et 99.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les informations confidentielles de l'entreprise.",
+  "model": "gpt-oss"
+ },
+ "c14795d722494cd78e307e0a": {
+  "rule": "La commission de participation doit recevoir les informations transmises par l’employeur au moins une fois tous les trois mois concernant la production, les ventes, la productivité, l’évolution du nombre d’employés, l’absentéisme, les accidents et la santé, et doit donner son avis dans les 15 jours suivant la présentation des motifs.",
+  "violating": "L’employeur s’engage à transmettre les informations demandées par la commission de participation une seule fois par an et à ne pas fournir d’avis sur les projets de restructuration.",
+  "compliant": "L’employeur s’engage à transmettre les informations demandées par la commission de participation au moins une fois tous les deux mois et à fournir son avis dans les 10 jours suivant la présentation des motifs, conformément aux exigences légales.",
+  "unrelated": "Le salarié s’engage à respecter la politique de confidentialité de l’entreprise et à ne pas divulguer d’informations confidentielles concernant les clients.",
+  "model": "gpt-oss"
+ },
+ "be63f9fed11954950dba246f": {
+  "rule": "L'entreprise employant plus de 150 travailleurs et disposant d'un conseil d'administration ou de surveillance doit désigner un comité de participation parmi ses membres ou parmi des non-membres, composé de personnes chargées de la gestion, qui représentent les travailleurs dans ce conseil, conformément à la législation en vigueur.",
+  "violating": "L'entreprise, bien qu'employant 200 salariés et disposant d'un conseil d'administration, ne désignera pas de comité de participation, se contentant de déclarer que les travailleurs seront consultés uniquement lors des réunions extraordinaires.",
+  "compliant": "L'entreprise, employant 200 salariés et disposant d'un conseil d'administration, nommera un comité de participation composé de trois membres, dont deux seront des cadres de direction et un représentant syndical, afin de garantir la représentation des travailleurs dans le conseil, conformément à la législation.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les secrets d'affaires de l'entreprise pendant la durée de son contrat et pendant une période de deux ans après la cessation de son emploi.",
+  "model": "gpt-oss"
+ },
+ "e19fac78bec9a0f4812c3243": {
+  "rule": "Dans le cas où l'employeur dispose de plusieurs lieux de travail distincts, les mandataires des travailleurs doivent exercer, dans chaque lieu, sous la surveillance de la commission de participation, les pouvoirs de cette commission tels que définis aux paragraphes 1 et 3 de l’article 94, relatifs à ce lieu de travail.",
+  "violating": "Les mandataires des travailleurs exerceront leurs fonctions uniquement dans le siège de l’entreprise, sans être soumis à la supervision de la commission de participation, même s’il existe plusieurs lieux de travail distincts.",
+  "compliant": "Dans le cadre de l’exercice de leurs fonctions, les mandataires des travailleurs seront présents dans chaque lieu de travail distinct, et chaque fois qu’ils exercent leurs pouvoirs, la commission de participation assurera une supervision active et la participation sera renforcée par la mise à disposition d’un rapport mensuel détaillé.",
+  "unrelated": "Les salariés s’engagent à ne pas divulguer les informations confidentielles relatives aux activités de l’entreprise.",
+  "model": "gpt-oss"
+ },
+ "0e9bbf6dca58dda1a62591e0": {
+  "rule": "Les travailleurs éligibles, à savoir les salariés âgés de 21 ans ou plus, confirmés depuis au moins un an, excluant cadres dirigeants, actionnaires, proches parents du premier degré, responsables disciplinaires et salariés privés de droits civils, sont élus par scrutin individuel libre, secret et direct pour désigner les représentants des employeurs, conformément aux articles 91 et 92.",
+  "violating": "Les représentants des employeurs seront désignés par l’employeur parmi les cadres dirigeants et actionnaires, sans tenir compte de l’élection individuelle libre et secrète, et sans respecter l’exclusion des proches parents du premier degré.",
+  "compliant": "Les représentants des travailleurs seront élus par scrutin individuel libre, secret et direct parmi les salariés âgés de 21 ans ou plus, confirmés depuis au moins un an, à l’exception des cadres dirigeants, actionnaires, proches parents du premier degré, responsables disciplinaires et salariés privés de droits civils, conformément aux articles 91 et 92.",
+  "unrelated": "Le salarié s’engage à ne pas divulguer les informations confidentielles de l’entreprise à des tiers, conformément à la convention de confidentialité signée.",
+  "model": "gpt-oss"
+ },
+ "1687706059a462c704671fa8": {
+  "rule": "La méthode d'élection doit garantir une représentation équitable des différentes catégories sociales et professionnelles au sein du lieu de travail et de l'entité utilisatrice, et les modalités d'organisation des élections doivent être déterminées après consultation des organisations syndicales les plus représentatives.",
+  "violating": "L'entreprise décide d'unilatéralement le mode de vote, n'informant pas les syndicats, et ne permet la participation qu'aux cadres supérieurs, excluant ainsi les ouvriers et les techniciens.",
+  "compliant": "Avant chaque élection, l'entreprise consulte les syndicats représentatifs, élabore une méthode de vote inclusive et assure la participation de toutes les catégories sociales, garantissant ainsi une représentation équilibrée.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les informations confidentielles de l'entreprise, sauf autorisation écrite.",
+  "model": "gpt-oss"
+ },
+ "7b0e64c6fe7adb98fc02ad0a": {
+  "rule": "Le nombre de délégués doit être proportionnel au nombre de travailleurs : 1 délégué pour 20 à 50 salariés, 2 pour 51 à 150, 4 pour 161 à 400, 6 pour 401 à 1000, et un délégué supplémentaire pour chaque tranche de 500 salariés au-delà de 1000.",
+  "violating": "L’entreprise désignera un seul délégué, quel que soit le nombre de salariés, même si l’effectif dépasse 1000.",
+  "compliant": "En fonction du nombre de salariés, l’entreprise désignera le nombre de délégués conformément aux dispositions légales, et dans le cas d’un effectif supérieur à 1000, un délégué supplémentaire sera nommé pour chaque tranche de 500 salariés, afin de garantir une représentation adéquate.",
+  "unrelated": "Les salariés s’engagent à ne pas divulguer les secrets d’affaires de l’entreprise.",
+  "model": "gpt-oss"
+ },
+ "d25e66e40d694fdf4063b374": {
+  "rule": "La durée du mandat des mandataires des travailleurs est de trois (3) ans, et peut être retirée par la majorité des travailleurs qui les ont élus lors d'une assemblée générale convoquée par le président du bureau de la commission de participation, ou sur demande d'au moins un tiers des travailleurs concernés.",
+  "violating": "Le mandat du mandataire des travailleurs est d'une durée de cinq (5) ans, et ne peut être retiré qu'après l'approbation d'une majorité simple des travailleurs, sans possibilité de convocation d'assemblée générale par le président du bureau de la commission de participation.",
+  "compliant": "Le mandat du mandataire des travailleurs est fixé à trois (3) ans, renouvelable uniquement après une nouvelle élection. Il peut être retiré par la majorité des travailleurs qui les ont élus lors d'une assemblée générale convoquée par le président du bureau de la commission de participation, ou sur demande d'au moins un tiers des travailleurs concernés. En cas de vacance, le remplaçant sera le travailleur ayant obtenu le plus grand nombre de voix lors des dernières élections.",
+  "unrelated": "Le mandataire des travailleurs s'engage à ne pas divulguer les informations confidentielles relatives aux opérations commerciales de l'entreprise.",
+  "model": "gpt-oss"
+ },
+ "5adeb42d8a900f76a4ad220f": {
+  "rule": "La commission de participation doit se réunir au moins une fois tous les trois mois, et l'employeur doit être informé de l'ordre du jour au moins quinze jours avant chaque réunion.",
+  "violating": "La commission de participation se réunira uniquement une fois par an, sans préavis à l'employeur.",
+  "compliant": "La commission de participation se réunira au moins deux fois par trimestre, et l'employeur recevra l'ordre du jour au moins vingt jours avant chaque réunion.",
+  "unrelated": "Les parties conviennent que toute information confidentielle échangée dans le cadre du présent contrat restera confidentielle et ne pourra être divulguée sans le consentement écrit préalable de la partie divulgatrice.",
+  "model": "gpt-oss"
+ },
+ "14f0ff02cd24be1cc2975ba4": {
+  "rule": "Le représentant doit organiser une réunion au moins une fois tous les trois mois avec les représentants des travailleurs, avec ordre du jour communiqué au moins 7 jours à l'avance.",
+  "violating": "Le représentant organisera la réunion une fois tous les six mois, sans communiquer l'ordre du jour à l'avance.",
+  "compliant": "Le représentant organisera une réunion au moins une fois tous les trois mois, communiquant l'ordre du jour au moins 10 jours à l'avance, et pourra organiser des réunions supplémentaires sur demande des travailleurs.",
+  "unrelated": "Le salarié doit signer une déclaration de confidentialité concernant les informations commerciales de l'entreprise.",
+  "model": "gpt-oss"
+ },
+ "59c947a6974bcac2a83c68c1": {
+  "rule": "Les mandataires des travailleurs bénéficient d'un compte de dix (10) heures de travail par mois, rémunérées par l'employeur, comme temps de travail, afin d'exercer leur mandat, en dehors de leurs congés annuels.",
+  "violating": "Le mandataire ne pourra bénéficier que de cinq (5) heures de travail par mois, non rémunérées, et ces heures seront considérées comme non travaillées.",
+  "compliant": "Le mandataire bénéficiera d'un compte de dix (10) heures de travail par mois, rémunérées par l'employeur, comme temps de travail, et pourra, sur accord écrit, obtenir un compte supplémentaire de cinq (5) heures de travail par mois, également rémunérées, pour exercer son mandat.",
+  "unrelated": "Le mandataire s'engage à respecter la confidentialité des informations sensibles de l'entreprise et à ne pas les divulguer à des tiers sans autorisation écrite.",
+  "model": "gpt-oss"
+ },
+ "9044b852431038e4c444ec1d": {
+  "rule": "Les délégués des travailleurs peuvent échanger les heures allouées entre eux, après accord écrit de l’employeur, et l’échange ne doit pas diminuer la rémunération totale ni dépasser 100 % des heures allouées initialement.",
+  "violating": "Les délégués ne sont pas autorisés à échanger les heures allouées entre eux, même avec l’accord de l’employeur.",
+  "compliant": "Les délégués des travailleurs peuvent échanger les heures allouées entre eux, après accord écrit de l’employeur, et l’échange ne doit pas réduire la rémunération totale ni diminuer le nombre d’heures de travail initiales ; l’employeur s’engage à rembourser tout frais supplémentaire occasionné par l’échange.",
+  "unrelated": "Le salarié s’engage à ne pas divulguer les secrets d’entreprise pendant la durée du contrat.",
+  "model": "gpt-oss"
+ },
+ "e172473e5dc910c47c1e0e0a": {
+  "rule": "Le temps consacré par les représentants du personnel aux réunions convoquées par l'employeur ou acceptées sur leur demande ne doit pas être pris en compte dans le calcul des heures mensuelles.",
+  "violating": "Les heures de réunion du représentant du personnel seront incluses dans le calcul de ses heures mensuelles, même si ces réunions sont organisées par l'employeur.",
+  "compliant": "Les heures de réunion du représentant du personnel ne seront pas comptées dans le total mensuel, même si ces réunions sont organisées par l'employeur.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les informations confidentielles de l'entreprise, sauf autorisation écrite de la direction.",
+  "model": "gpt-oss"
+ },
+ "daabf103fa5b431ba8ef97a3": {
+  "rule": "L'employeur doit mettre à disposition de la commission de participation et des mandataires de l'employeur les moyens nécessaires pour tenir leurs réunions et accomplir leurs travaux de secrétariat.",
+  "violating": "L'employeur ne fournit pas de salle ni d'équipements pour les réunions de la commission de participation, et n'offre aucun support de secrétariat à ses mandataires.",
+  "compliant": "L'employeur s'engage à fournir à la commission de participation et à ses mandataires un espace de réunion équipé, des supports de communication et l'accès aux dossiers nécessaires pour leurs travaux de secrétariat.",
+  "unrelated": "Les parties conviennent que toute information confidentielle obtenue pendant la durée du contrat restera strictement confidentielle.",
+  "model": "gpt-oss"
+ },
+ "0b94b803501a6e45ad4c96ad": {
+  "rule": "La commission de participation doit organiser ses activités de façon indépendante des employeurs, sans subir d’influence ou de directives de la part de ces derniers.",
+  "violating": "La commission de participation doit consulter l’employeur concerné avant chaque décision et obtenir son accord préalable pour toute mesure prise.",
+  "compliant": "La commission de participation doit veiller à ce que ses décisions soient prises sans aucune influence des employeurs, en garantissant la transparence et en refusant toute forme de contrepartie ou d’avantage de leur part.",
+  "unrelated": "Les parties conviennent que toute information confidentielle relative aux employés doit être protégée conformément à la législation en vigueur.",
+  "model": "gpt-oss"
+ },
+ "10d872dfd053609a13843c87": {
+  "rule": "L'employeur doit allouer des budgets conformément aux modalités déterminées par voie réglementaire.",
+  "violating": "L'employeur s'engage à ne pas allouer de budget pour le développement professionnel du salarié, même si la réglementation l'exige.",
+  "compliant": "L'employeur s'engage à allouer un budget annuel de 5 000 DZD pour la formation professionnelle du salarié, conformément aux modalités réglementaires.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les secrets commerciaux de l'entreprise pendant et après la durée de son contrat.",
+  "model": "gpt-oss"
+ },
+ "e98eca43c09056a4e5845079": {
+  "rule": "Les délégués des employeurs doivent respecter les droits des travailleurs et leurs obligations légales, réglementaires et contractuelles.",
+  "violating": "Les délégués des employeurs sont exemptés de toute obligation relative aux droits des travailleurs.",
+  "compliant": "Les délégués des employeurs s'engagent à respecter les dispositions législatives, réglementaires et contractuelles relatives aux droits des travailleurs et à leurs obligations, et à participer à une formation annuelle sur ces droits.",
+  "unrelated": "Les parties conviennent que toute information confidentielle relative à l'entreprise doit être protégée conformément aux dispositions de la loi sur la protection des données.",
+  "model": "gpt-oss"
+ },
+ "c779aa6adc3264e00fd508cf": {
+  "rule": "Un délégué ne peut être licencié, transféré ou sanctionné pour les activités de ses fonctions représentatives.",
+  "violating": "En cas de désaccord avec la direction, le délégué peut être licencié après 30 jours de préavis, ou transféré à un autre service si la direction le juge nécessaire.",
+  "compliant": "Le délégué ne peut être licencié, transféré ou sanctionné pour l'exercice de ses fonctions représentatives, conformément à l'article 113.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les secrets d'affaires de l'entreprise et à respecter la confidentialité des informations internes.",
+  "model": "gpt-oss"
+ },
+ "5f8470501eb67d14ea0eaabd": {
+  "rule": "La convention collective doit être un accord écrit conclu entre l'employeur et les représentants syndicaux des travailleurs, ou entre un groupe d'employeurs et les représentants syndicaux des travailleurs.",
+  "violating": "La convention collective sera signée uniquement par l'employeur et un employé, sans la présence des représentants syndicaux, et ne sera pas mise par écrit.",
+  "compliant": "La convention collective, rédigée par écrit, sera négociée entre l'employeur et les représentants syndicaux des travailleurs, garantissant que chaque catégorie professionnelle bénéficie d'un traitement équitable conformément aux dispositions légales.",
+  "unrelated": "Les parties conviennent de maintenir la confidentialité des informations commerciales et techniques de l'entreprise, sauf autorisation écrite préalable.",
+  "model": "gpt-oss"
+ },
+ "292ac5f44d8bb9564fda021d": {
+  "rule": "La convention collective doit préciser son champ d'application professionnel et régional, en indiquant les catégories professionnelles concernées et les employeurs, et peut être de portée locale, régionale ou nationale.",
+  "violating": "La convention collective ne précise pas les catégories professionnelles concernées ni la portée géographique, laissant ambiguë la zone d'application.",
+  "compliant": "La convention collective s'applique aux salariés des services de maintenance et de nettoyage, couvrant les établissements de l'entreprise X et Y dans la région de Oran, et est de portée régionale.",
+  "unrelated": "Les parties conviennent que toute information confidentielle échangée dans le cadre de ce contrat sera gardée secrète et ne pourra être divulguée à des tiers sans l'accord écrit préalable de l'autre partie.",
+  "model": "gpt-oss"
+ },
+ "40f2983fd22555efe5aecd90": {
+  "rule": "Les entreprises employeurs concernées par une convention collective sont tenues de l'appliquer uniquement si les représentants des travailleurs et des employeurs de ces entreprises sont parties à la convention ou y adhèrent par un accord commun.",
+  "violating": "Les entreprises A et B, bien qu'elles ne soient pas parties à la convention collective, s'engagent à appliquer ses dispositions.",
+  "compliant": "Les entreprises A et B, parties à la convention collective, s'engagent à respecter toutes ses dispositions et les représentants des travailleurs et des employeurs de chaque entreprise ont signé la convention.",
+  "unrelated": "Les parties conviennent que toute information confidentielle échangée sera protégée conformément aux dispositions de la loi sur la confidentialité.",
+  "model": "gpt-oss"
+ },
+ "e77b16b2d0295458517a3cd1": {
+  "rule": "La convention collective doit être conclue pour une durée déterminée ou indéterminée ; en l'absence de dispositions contraires, une convention à durée déterminée reste en vigueur jusqu'à la conclusion d'une nouvelle convention.",
+  "violating": "La convention collective est conclue pour une durée déterminée de trois (3) ans et se termine automatiquement à l'issue de cette période, sans nécessité de conclure une nouvelle convention.",
+  "compliant": "La convention collective est conclue pour une durée déterminée de trois (3) ans et peut être renouvelée tacitement chaque année, sauf dénonciation par l'une ou l'autre des parties avec un préavis de trois (3) mois, ou résiliée avant son terme par accord écrit des deux parties.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les secrets d'affaires de l'entreprise et à respecter la confidentialité des informations commerciales de l'employeur.",
+  "model": "gpt-oss"
+ },
+ "4bb450480ce672c8d707881d": {
+  "rule": "L'employeur doit appliquer les dispositions les plus avantageuses des conventions collectives applicables à ses ouvriers, sauf si le contrat de travail prévoit des dispositions plus favorables.",
+  "violating": "L'employeur est libre d'appliquer les dispositions de la convention collective qui lui conviennent le mieux, même si elles sont moins favorables que celles prévues dans le contrat de travail.",
+  "compliant": "L'employeur s'engage à appliquer, pour chaque salarié, les dispositions les plus avantageuses de la convention collective applicable, et, si le contrat de travail prévoit des dispositions encore plus favorables, celles-ci seront appliquées.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les informations confidentielles de l'entreprise à des tiers sans l'autorisation écrite de l'employeur.",
+  "model": "gpt-oss"
+ },
+ "1934f6ee14f27a8622a5f932": {
+  "rule": "Les employeurs doivent informer tous les salariés de tout accord collectif auquel ils sont parties et mettre à disposition une copie visible dans chaque lieu de travail.",
+  "violating": "Le présent contrat ne prévoit pas de copie des accords collectifs et l'employeur ne les affichera pas dans les locaux de l'entreprise, sauf sur demande écrite du salarié.",
+  "compliant": "En complément de la présente convention, l'employeur s'engage à mettre à disposition des salariés une copie des accords collectifs signés et à les afficher dans un endroit visible et accessible à tous les travailleurs, avec mise à jour annuelle.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les informations confidentielles de l'entreprise, y compris les secrets commerciaux et les données clients.",
+  "model": "gpt-oss"
+ },
+ "ea492b06952eac61b5546289": {
+  "rule": "Les conventions collectives, conformément à la loi, doivent régir les conditions d’emploi et de travail et inclure, entre autres, la classification professionnelle, les normes de travail, les salaires minimums, les indemnisations, les primes, la rémunération, la période d’essai, la durée de travail effectif, les absences particulières, les procédures de conciliation, la durée minimale de service en cas de grève, le droit syndical, ainsi que la durée de la convention et ses modalités de prolongement, révision ou annulation.",
+  "violating": "La présente convention collective ne prévoit pas de dispositions relatives aux normes de travail, aux heures supplémentaires, aux primes de performance, ni aux indemnisations liées à l’ancienneté, et fixe un salaire minimum de 50 000 DZD mensuel, en dehors des exigences légales.",
+  "compliant": "La convention collective fixe un salaire minimum de 120 000 DZD mensuel, prévoit une indemnité d’ancienneté de 2 % par année de service, des primes de productivité de 5 % du chiffre d’affaires, et définit les heures supplémentaires à 1,5 fois le taux horaire, conformément aux normes de travail et aux dispositions légales.",
+  "unrelated": "Le salarié s’engage à ne pas divulguer les informations confidentielles de l’entreprise, sauf autorisation écrite du patron.",
+  "model": "gpt-oss"
+ },
+ "2e5a68f1f005a4b1431c68d8": {
+  "rule": "L'employeur est libre de conclure une convention collective d'entreprise ou d'être partie à une convention collective de niveau supérieur.",
+  "violating": "L'employeur s'engage à ne pas conclure de convention collective d'entreprise et ne sera pas partie à aucune convention collective de niveau supérieur.",
+  "compliant": "L'employeur s'engage à conclure une convention collective d'entreprise ou à être partie à une convention collective de niveau supérieur, et à informer l'employé de ses dispositions.",
+  "unrelated": "L'employé s'engage à ne pas divulguer les secrets d'affaires de l'entreprise.",
+  "model": "gpt-oss"
+ },
+ "a8d78851150bde0547e82e79": {
+  "rule": "Une convention collective qui dépasse le cadre de l'entité employeuse de degré supérieur est valable uniquement si elle est négociée et signée par les organisations syndicales des travailleurs et des employeurs reconnues représentatives dans le domaine d'application sectoriel, professionnel ou régional.",
+  "violating": "La présente convention collective s'applique même sans négociation ni signature des organisations syndicales des travailleurs ou des employeurs, quel que soit son étendue par rapport à l'entité employeuse.",
+  "compliant": "La présente convention collective, bien qu'étendant son champ d'application au-delà de l'entité employeuse, est négociée et signée par les organisations syndicales des travailleurs et des employeurs reconnues représentatives dans le domaine d'application sectoriel, professionnel ou régional.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les informations confidentielles concernant les clients de l'entreprise, sauf autorisation écrite de la direction.",
+  "model": "gpt-oss"
+ },
+ "77526ff2f990d0376f63dcea": {
+  "rule": "La négociation des conventions collectives doit être initiée par l’une des deux parties et être menée par une commission composée d’un nombre égal de représentants syndicaux et de salariés, chaque partie ayant l’exclusivité de désigner ses propres représentants.",
+  "violating": "La commission de négociation sera constituée de trois représentants syndicaux et de deux salariés, tous désignés par l’employeur, sans tenir compte de l’égalité des membres ni du droit de désignation des deux parties.",
+  "compliant": "La commission de négociation sera constituée de deux représentants syndicaux et deux salariés, désignés respectivement par le syndicat et l’employeur, conformément à l’article 123 et garantissant l’égalité des membres.",
+  "unrelated": "Toutes les informations confidentielles échangées dans le cadre de ce contrat seront soumises à une clause de confidentialité, prohibant toute divulgation non autorisée aux tiers.",
+  "model": "gpt-oss"
+ },
+ "43da44316edd7dbdcc4f2ae2": {
+  "rule": "Chaque partie doit être représentée par un nombre d’agents variant de trois (03) à sept (07) dans les conventions collectives d’entreprise, et ne peut dépasser onze (11) membres dans les conventions de niveau supérieur.",
+  "violating": "Le comité de direction désignera un seul représentant pour chaque partie dans le cadre de la convention collective d’entreprise.",
+  "compliant": "Le comité de direction désignera six représentants pour chaque partie, conformément aux dispositions de l’article 124, garantissant ainsi la représentation adéquate dans la convention collective d’entreprise.",
+  "unrelated": "Les employés devront porter des uniformes de couleur bleue pendant les heures de travail.",
+  "model": "gpt-oss"
+ },
+ "658a28d6695ceb8db783be65": {
+  "rule": "Chaque partie doit désigner un président représentant la majorité des membres de sa délégation et devenir son représentant officiel.",
+  "violating": "Le salarié ne désigne pas de président de délégation et l’employeur ne nomme pas de représentant officiel, ce qui est contraire à la réglementation.",
+  "compliant": "Le salarié désigne M. Karim Benyahia comme président de sa délégation, représentant la majorité des membres, et l’employeur désigne Mme. Leila Haddad comme représentant officiel.",
+  "unrelated": "Toutes les informations échangées dans le cadre de ce contrat seront soumises à une clause de confidentialité stricte, prévoyant la non-divulgation des données sensibles à des tiers.",
+  "model": "gpt-oss"
+ },
+ "f81b3028ee61209b93f4c186": {
+  "rule": "Le présent accord collectif doit être déposé auprès de l'inspection du travail et du greffe du tribunal compétent, à l'adresse correspondant à son champ d'application : siège de l'employeur pour les conventions d'entreprise, siège de la commune si limitée à celle-ci, siège de la wilaya si couvrant la wilaya ou plusieurs communes de celle-ci, et la ville d'Alger pour les conventions nationales ou inter‑wilaya.",
+  "violating": "L'accord collectif ne sera pas déposé auprès de l'inspection du travail ni du greffe du tribunal, même si son champ d'application est national.",
+  "compliant": "Conformément à l'article 126, l'accord collectif sera déposé auprès de l'inspection du travail et du greffe du tribunal à l'adresse appropriée, et une copie sera conservée dans le registre du personnel.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les informations confidentielles relatives aux opérations de l'entreprise.",
+  "model": "gpt-oss"
+ },
+ "33d5f562138a20ab3a4a139a": {
+  "rule": "Les conventions collectives lient toutes les parties qui y ont souscrit ou y ont adhéré dès que les formalités prévues à l'article précédent sont accomplies.",
+  "violating": "Le présent contrat ne sera pas soumis aux dispositions de la convention collective de la branche, même si l'entreprise est signataire de celle-ci.",
+  "compliant": "Le présent contrat est soumis aux dispositions de la convention collective de la branche, conformément aux formalités d'adhésion déjà accomplies.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les secrets d'affaires de l'entreprise pendant la durée de son contrat.",
+  "model": "gpt-oss"
+ },
+ "42af40a734337a6969f90580": {
+  "rule": "Les salariés liés par une convention collective peuvent engager une action en exécution des obligations contractuelles, sans que cela préjuge de la réclamation de dommages-intérêts pour violation de la convention.",
+  "violating": "Le salarié s'engage à ne pas intenter de poursuites pour exécution des obligations contractuelles découlant de la convention collective.",
+  "compliant": "Le salarié peut, à tout moment, saisir le tribunal pour faire exécuter les obligations contractuelles prévues par la convention collective et réclamer les dommages-intérêts correspondants en cas de violation.",
+  "unrelated": "Le salarié s’engage à ne pas divulguer les informations confidentielles de l’entreprise.",
+  "model": "gpt-oss"
+ },
+ "ed04926e6bcc6e5e878088c1": {
+  "rule": "Les organisations syndicales liées par une convention collective ont le droit d'agir devant la justice au profit de leurs membres pour toutes actions découlant de cette convention et de demander l'exécution des obligations contractuelles.",
+  "violating": "Le présent contrat stipule que l'employeur ne pourra pas être représenté par l'organisation syndicale de son choix dans les procédures judiciaires, même si la convention collective l'autorise.",
+  "compliant": "En cas de litige relatif à l'application de la convention collective, le salarié pourra être représenté par l'organisation syndicale de son choix, conformément à l'article 129.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les informations confidentielles de l'entreprise à des tiers non autorisés.",
+  "model": "gpt-oss"
+ },
+ "1e626b1301b6fade8453b33b": {
+  "rule": "Les inspecteurs du travail veillent à l'exécution des conventions collectives et signalent tout différend relatif à leur application.",
+  "violating": "",
+  "compliant": "",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les informations confidentielles relatives aux activités de l'entreprise, sauf autorisation écrite de l'employeur.",
+  "model": "gpt-oss"
+ },
+ "10275b949fc05f2b5c12091a": {
+  "rule": "Les parties contractantes peuvent dénoncer le contrat collectif partiellement ou totalement, mais la dénonciation ne peut intervenir avant 12 mois suivant son enregistrement.",
+  "violating": "Le présent contrat peut être résilié à tout moment par l'employeur, sans délai ni préavis, dès la signature.",
+  "compliant": "Les parties conviennent que la dénonciation du contrat collectif ne sera effective que 12 mois après son enregistrement, et que toute résiliation anticipée devra être notifiée par écrit au moins 3 mois à l'avance.",
+  "unrelated": "Le salarié s'engage à ne divulguer aucune information confidentielle concernant les activités de l'entreprise à des tiers.",
+  "model": "gpt-oss"
+ },
+ "bf409bd46233f7f13416ce3a": {
+  "rule": "La résiliation du contrat doit être notifiée par lettre recommandée à l'autre partie, avec copie à l'inspection du travail, qui l'enregistre et la transmet au greffe de la cour.",
+  "violating": "Le contrat prévoit que la résiliation peut être faite par simple courrier non recommandé, sans mention de l'inspection du travail.",
+  "compliant": "En cas de résiliation, la partie initiatrice doit expédier une lettre recommandée à l'autre partie, envoyer une copie à l'inspection du travail, laquelle doit l'enregistrer et la transmettre au greffe de la cour dans un délai raisonnable.",
+  "unrelated": "Les parties conviennent de maintenir la confidentialité de toutes les informations techniques et commerciales échangées durant la durée du contrat.",
+  "model": "gpt-oss"
+ },
+ "c8aca9ea73d65a99efbf9461": {
+  "rule": "Le dépôt de l'annulation doit être notifié aux parties pour entamer des négociations dans un délai de trente (30) jours afin de conclure un nouveau accord collectif, et l'annulation ne peut pas affecter les contrats de travail antérieurement conclus, lesquels restent soumis aux dispositions applicables jusqu'à la conclusion d'un nouveau contrat collectif.",
+  "violating": "En cas d'annulation de l'accord collectif, les contrats de travail des salariés seront résiliés immédiatement, sans délai de négociation, et la notification ne sera pas faite aux parties.",
+  "compliant": "En cas d'annulation de l'accord collectif, la notification sera faite immédiatement, et un délai de trente (30) jours sera respecté pour entamer des négociations; les contrats de travail existants resteront en vigueur jusqu'à la conclusion d'un nouvel accord collectif, avec maintien des conditions de travail actuelles.",
+  "unrelated": "Les salariés s'engagent à ne pas divulguer les informations confidentielles concernant les opérations de l'entreprise.",
+  "model": "gpt-oss"
+ },
+ "afe3a391ae2919c6b8321a0a": {
+  "rule": "Si l'inspecteur du travail juge qu’une convention collective est contraire au législatif ou au règlement en vigueur, ou qu’elle cause un préjudice grave aux intérêts des tiers, elle doit être immédiatement soumise à la juridiction compétente.",
+  "violating": "Dans le cas où l'inspecteur du travail signale une convention collective comme contraire au législatif, l'employeur est autorisé à poursuivre son application sans recourir à la juridiction compétente.",
+  "compliant": "En cas de constatation par l'inspecteur du travail d’une convention collective contraire au législatif ou de préjudice grave aux tiers, l'employeur s’engage à la soumettre sans délai à la juridiction compétente conformément à l'article 134.",
+  "unrelated": "Le salarié s’engage à maintenir la confidentialité de toute information relative à l’entreprise, y compris les documents commerciaux et les secrets industriels.",
+  "model": "gpt-oss"
+ },
+ "8b6ef60b6f00fd91219f091f": {
+  "rule": "Toute relation de travail non conforme aux dispositions légales en vigueur est nulle, mais la nullité ne peut entraîner la perte de la rémunération due pour le travail effectué.",
+  "violating": "En cas de rupture du contrat, aucune rémunération ne sera versée pour les heures effectuées avant la date de fin.",
+  "compliant": "En cas de rupture du contrat, la rémunération due pour le travail effectué sera versée intégralement, conformément aux dispositions légales.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les informations confidentielles de l'entreprise, sous réserve des obligations légales.",
+  "model": "gpt-oss"
+ },
+ "0a756f9a90fe5dd723704dec": {
+  "rule": "Tout article du contrat de travail contraire aux dispositions législatives et réglementaires en vigueur est nul et sans effet; il est remplacé par les dispositions de la présente loi par la force de la loi.",
+  "violating": "Le salarié s'engage à ne pas exercer d'activité parallèle, même si la loi autorise les activités parallèles.",
+  "compliant": "Le salarié travaillera jusqu’à 48 heures par semaine, conformément aux dispositions légales en vigueur.",
+  "unrelated": "Le salarié s’engage à ne pas divulguer les secrets d’affaires de l’entreprise.",
+  "model": "gpt-oss"
+ },
+ "881f0b1d961577e06e8dd47f": {
+  "rule": "Tout article du contrat de travail qui viole ou réduit les droits accordés aux travailleurs par la législation, les conventions ou les accords collectifs est nul et sans effet.",
+  "violating": "Le salarié doit effectuer 60 heures de travail hebdomadaires sans rémunération supplémentaire.",
+  "compliant": "Le salarié ne peut pas être tenu de travailler plus de 48 heures par semaine sans paiement d'heures supplémentaires au taux de 150 %.",
+  "unrelated": "Le salarié s'engage à ne divulguer aucune information confidentielle relative aux activités de l'entreprise.",
+  "model": "gpt-oss"
+ },
+ "518b5c4366f10f06c65e4020": {
+  "rule": "Les inspecteurs du travail doivent constater et enregistrer toute infraction aux dispositions de la présente loi conformément aux dispositions du code du travail.",
+  "violating": "",
+  "compliant": "",
+  "unrelated": "La présente convention impose au salarié de ne pas divulguer les informations confidentielles relatives aux projets de l'entreprise.",
+  "model": "gpt-oss"
+ },
+ "b9b74e56272f1a6d3f5e1f6a": {
+  "rule": "La pénalité est doublée en cas de récidive, définie par une condamnation pour une infraction similaire au cours des 12 mois précédant l'infraction poursuivie.",
+  "violating": "En cas de récidive, la pénalité sera triplemente augmentée, même si la condamnation a eu lieu il y a plus de 12 mois.",
+  "compliant": "En cas de récidive, définie par une condamnation pour une infraction similaire dans les 12 mois précédant l'infraction poursuivie, la pénalité sera doublée. Si le salarié n'a pas été condamné dans ce délai, la pénalité restera inchangée.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les secrets d'affaires de l'entreprise, sous peine de sanctions disciplinaires.",
+  "model": "gpt-oss"
+ },
+ "97727b1b93d597db3d39ff77": {
+  "rule": "Toute embauche d’un travailleur mineur non majeur est interdite, sauf si un contrat de formation conforme à la législation est établi ; l’employeur s’expose alors à une amende de 1 000 à 2 000 DA, et en cas de récidive, à une peine d’emprisonnement de 15 jours à 2 mois, avec l’amende doublée.",
+  "violating": "Le présent contrat autorise l’employeur à engager un salarié âgé de 16 ans sans contrat de formation, et prévoit une pénalité de 500 DA en cas de non-conformité.",
+  "compliant": "Le présent contrat stipule que l’employeur ne pourra pas embaucher de travailleurs mineurs non majeurs, sauf s’il dispose d’un contrat de formation dûment signé; en cas de non-respect, l’employeur s’engage à verser une amende de 2 000 DA et à se soumettre à une procédure disciplinaire.",
+  "unrelated": "Le salarié s’engage à ne pas divulguer d’informations confidentielles relatives à l’entreprise, sauf autorisation écrite préalable de l’employeur.",
+  "model": "gpt-oss"
+ },
+ "ce349e660a3be72f3df1becf": {
+  "rule": "Toute violation des conditions d'emploi des jeunes et des femmes entraîne une amende de 2000 à 4000 DA, appliquée à chaque infraction constatée.",
+  "violating": "En cas de non-respect des conditions d'emploi des jeunes et des femmes, l'employeur versera une pénalité de 5000 DA.",
+  "compliant": "En cas de non-respect des conditions d'emploi des jeunes et des femmes, l'employeur versera une amende de 3000 DA, conformément à l'article 141.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les informations confidentielles de l'entreprise.",
+  "model": "gpt-oss"
+ },
+ "9a2cf096f6ebcbf91e4e5ebd": {
+  "rule": "Il est interdit de conclure un accord collectif qui introduit une discrimination entre travailleurs en matière d'emploi, de salaire ou de conditions de travail ; en cas de violation, l'individu est passible d'une amende de 2 000 à 5 000 DA, ou, en cas de récidive, d'une amende de 2 000 à 10 000 DA ou d'un emprisonnement de trois jours.",
+  "violating": "Le présent accord collectif prévoit que les salariés de la catégorie A recevront un salaire 10 % supérieur à celui des salariés de la catégorie B, sans justification objective, créant ainsi une discrimination salariale.",
+  "compliant": "Le présent accord collectif stipule que tous les salariés, quelle que soit leur catégorie, bénéficieront d'un salaire égal pour un travail équivalent, garantissant l'égalité de traitement.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les informations confidentielles de l'entreprise, y compris les secrets commerciaux, pendant et après la durée de son contrat.",
+  "model": "gpt-oss"
+ },
+ "bf990f131b3043c3f3a93eef": {
+  "rule": "Toute violation des dispositions relatives à la durée légale hebdomadaire du travail, à la durée quotidienne, aux heures supplémentaires et au travail nocturne, notamment pour les jeunes et les femmes, entraîne une amende de 500 à 1000 DA par infraction et par salarié concerné.",
+  "violating": "Le salarié effectuera une semaine de travail de 48 heures, incluant 12 heures supplémentaires par jour et 8 heures de travail nocturne, sans rémunération supplémentaire ni limitation.",
+  "compliant": "Le salarié travaillera au maximum 40 heures par semaine, avec un maximum de 8 heures supplémentaires par semaine, rémunérées à un taux majoré, et aucune heure de travail nocturne ne dépassera 2 heures par jour.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les secrets d'affaires de l'entreprise sans autorisation écrite préalable.",
+  "model": "gpt-oss"
+ },
+ "ff460e58c4c69814e7356689": {
+  "rule": "Un employeur qui ne respecte pas les dispositions relatives au repos légal est passible d’une amende de 1000 à 2000 DA par travailleur concerné.",
+  "violating": "L'employeur ne prévoit pas de repos hebdomadaire obligatoire pour les salariés, et ne s'engage pas à payer les indemnités correspondantes, afin de réduire les coûts.",
+  "compliant": "Le salarié bénéficiera d’un repos hebdomadaire de 48 heures consécutives, et l’employeur s’engage à respecter intégralement les dispositions relatives au repos légal afin d’éviter toute amende.",
+  "unrelated": "Le salarié s’engage à ne pas divulguer les secrets d’entreprise et à respecter la confidentialité des informations sensibles.",
+  "model": "gpt-oss"
+ },
+ "2e8cad9ebdd4104aa05db4ae": {
+  "rule": "Tout employeur qui enfreint les dispositions des articles 38 à 52 s'expose à une amende forfaitaire de 1 000 à 2 000 dinars par infraction constatée, proportionnelle au nombre de salariés concernés.",
+  "violating": "Le contrat prévoit qu'en cas de non-respect des articles 38 à 52, l'employeur sera sanctionné par une amende de 500 dinars par infraction, indépendamment du nombre de salariés touchés.",
+  "compliant": "En cas de violation des articles 38 à 52, l'employeur s'engage à verser une amende forfaitaire de 1 500 dinars par infraction constatée, proportionnelle au nombre de salariés concernés, conformément à la législation.",
+  "unrelated": "Les parties conviennent que tout document confidentiel fourni par le salarié restera la propriété exclusive de l'employeur et ne pourra être divulgué sans son consentement écrit.",
+  "model": "gpt-oss"
+ },
+ "1f90d82476c7969b9a43d9e7": {
+  "rule": "Il est interdit de réduire le nombre d'employés en violation des dispositions de la loi ; une amende de 2000 à 5000 DA, majorée par le nombre de travailleurs concernés, est imposée, sans préjudice des droits à réintégration.",
+  "violating": "L'employeur décide de supprimer 7 postes sans respecter les procédures légales, réduisant ainsi le personnel de 7 salariés.",
+  "compliant": "L'employeur s'engage à ne pas procéder à des réductions de personnel sans respecter les procédures prévues par la loi et à garantir la réintégration des salariés concernés.",
+  "unrelated": "Le salarié s'engage à ne pas divulguer les secrets d'affaires de l'entreprise.",
+  "model": "gpt-oss"
+ },
+ "2a7f9c28395fa045aa82e3a5": {
+  "rule": "L’employeur doit remettre au travailleur, chaque période de paie, un bulletin détaillant l’ensemble des éléments de salaire, sous peine d’une amende de 500 à 1000 DA, augmentée par le nombre d’infractions.",
+  "violating": "Le présent contrat ne prévoit pas la remise d’un bulletin de paie mensuel au salarié, et aucune mention n’est faite des éléments de salaire perçus.",
+  "compliant": "Chaque mois, l’employeur remet au salarié un bulletin de paie détaillé, incluant salaire de base, primes, heures supplémentaires et tout autre élément de rémunération, conformément aux dispositions légales.",
+  "unrelated": "Le salarié s’engage à ne divulguer aucune information confidentielle relative aux clients de l’entreprise, sauf autorisation écrite préalable de l’employeur.",
+  "model": "gpt-oss"
+ },
+ "c2f027d60c3d3c11852e1af8": {
+  "rule": "Employeur doit verser aux ouvriers un salaire au moins égal au salaire national garanti ou au salaire minimum fixé par une convention collective; en cas de non-respect, il s'expose à une amende de 1000 DA à 2000 DA par infraction, multipliée par le nombre d'infractions, et, en cas de récidive, à une amende de 2000 DA à 5000 DA par infraction, également multipliée.",
+  "violating": "Le salaire mensuel de l’ouvrier sera fixé à 4 000 DA, bien inférieur au salaire minimum de 5 000 DA prévu par la convention collective, et l’employeur s’engage à ne pas verser d’amende en cas de non-conformité.",
+  "compliant": "Le salaire mensuel de l’ouvrier sera d’au moins 6 000 DA, supérieur au salaire minimum national garanti de 5 000 DA, et l’employeur versera un bonus annuel de 10 % du salaire en cas de performance exceptionnelle.",
+  "unrelated": "Le salarié s’engage à signer un accord de confidentialité concernant toutes les informations commerciales et techniques de l’entreprise.",
+  "model": "gpt-oss"
+ },
+ "9153e87595babc2b4a562587": {
+  "rule": "Le salaire doit être versé à chaque échéance ; tout retard entraîne une amende de 1 000 à 2 000 DA, multipliée par le nombre de retards, et en cas de récidive l’amende varie de 2 000 à 4 000 DA, avec possibilité d’une peine d’emprisonnement de trois mois, ou l’une de ces deux peines seulement.",
+  "violating": "En cas de retard de paiement, aucune pénalité ne sera appliquée et le salarié pourra recevoir son salaire à tout moment sans restriction.",
+  "compliant": "En cas de retard, une amende de 1 500 DA sera appliquée, multipliée par le nombre de retards ; en cas de récidive, l’amende sera de 3 000 DA, avec la possibilité d’une peine d’emprisonnement de trois mois, ou l’une de ces deux peines seulement.",
+  "unrelated": "Le salarié s’engage à ne divulguer aucune information confidentielle relative à l’entreprise.",
+  "model": "gpt-oss"
+ },
+ "053e9f0660c23411ad0dcf91": {
+  "rule": "Toute personne qui entrave la formation ou le fonctionnement d’une commission de participation, ou l’exercice de ses pouvoirs, ou refuse de fournir les facilités et moyens prévus par la loi, est passible d’une amende de 5 000 à 20 000 DA, ou d’une peine d’emprisonnement d’un à trois mois, ou d’une de ces deux peines seulement.",
+  "violating": "L’employeur s’engage à ne pas autoriser la création d’une commission de participation et à ne pas mettre à disposition les moyens et facilités nécessaires à son fonctionnement.",
+  "compliant": "L’employeur s’engage à mettre à disposition, dans les 30 jours suivant la demande, tous les moyens et facilités nécessaires à la formation et au fonctionnement d’une commission de participation, conformément aux dispositions légales.",
+  "unrelated": "Les salariés s’engagent à ne pas divulguer, pendant et après leur contrat, toute information confidentielle relative aux activités de l’entreprise.",
+  "model": "gpt-oss"
+ },
+ "bc823abb7d8b466ccaa2c96f": {
+  "rule": "Il est obligatoire de déposer, enregistrer et publier les conventions ou accords collectifs auprès des travailleurs concernés, ainsi que de négocier dans les délais légaux; tout manquement est passible d'une amende de 1 000 à 4 000 DA.",
+  "violating": "Le présent contrat ne prévoit pas la publication des accords collectifs auprès des salariés et ne respecte pas les délais légaux de négociation, constituant ainsi un manquement aux dispositions légales.",
+  "compliant": "Le présent contrat prévoit le dépôt et l'enregistrement de la convention collective, sa publication auprès de tous les salariés dans les 30 jours suivant la signature, et la négociation dans les délais légaux, assurant le respect complet de la loi.",
+  "unrelated": "Le présent contrat prévoit que le salarié doit porter des vêtements de sécurité sur le lieu de travail.",
+  "model": "gpt-oss"
+ },
+ "2650623940e3a082cb2f1010": {
+  "rule": "Il est interdit de violer les dispositions des conventions ou accords collectifs ; toute violation constitue une infraction au Code du travail et est sanctionnée conformément à la loi.",
+  "violating": "Le salarié s'engage à ne pas se conformer aux dispositions de la convention collective applicable à son poste et l'employeur accepte cette non-conformité.",
+  "compliant": "Le salarié s'engage à respecter toutes les dispositions de la convention collective applicable à son poste, et l'employeur s'engage à respecter les mêmes obligations, garantissant ainsi le respect du Code du travail.",
+  "unrelated": "Le salarié s'engage à garder confidentielles toutes les informations commerciales de l'entreprise et à ne pas les divulguer à des tiers sans autorisation préalable.",
+  "model": "gpt-oss"
+ },
+ "36e8d04e40d71e93e6be6780": {
+  "rule": "Il est obligatoire de tenir les livres et registres prévus à l'article 156 et de les soumettre à l'inspecteur du travail; en cas de manquement, l'employeur est passible d'une amende administrative de 2000 à 4000 DA, qui s'élève à 4000 à 8000 DA en cas de récidive.",
+  "violating": "L'employeur s'engage à ne pas tenir les livres et registres requis par la loi et à ne pas les soumettre à l'inspecteur du travail, acceptant une amende de 1000 DA.",
+  "compliant": "L'employeur s'engage à tenir les livres et registres conformément à l'article 156 et à les soumettre à l'inspecteur du travail dans les 30 jours suivant la demande, sous peine d'une amende administrative de 2000 à 4000 DA, et en cas de récidive, d'une amende de 4000 à 8000 DA.",
+  "unrelated": "L'employé s'engage à ne pas divulguer les informations confidentielles de l'entreprise à des tiers.",
+  "model": "gpt-oss"
+ },
+ "5feaba47bb65057a0247780e": {
+  "rule": "L'employeur doit tenir les livres et registres définis par le règlement et les remettre aux inspecteurs du travail lorsqu'ils le demandent.",
+  "violating": "L'employeur s'engage à ne pas tenir les registres obligatoires et à ne pas les soumettre aux inspecteurs du travail.",
+  "compliant": "L'employeur s'engage à tenir à jour les livres et registres exigés par le règlement et à les remettre aux inspecteurs du travail dès que ces derniers le demandent, y compris des copies supplémentaires si nécessaire.",
+  "unrelated": "L'employeur s'engage à respecter la confidentialité des informations personnelles des salariés et à ne pas les divulguer sans consentement.",
+  "model": "gpt-oss"
+ },
+ "6ce366e1edb4af5bee21a444": {
+  "rule": "Toute disposition contraire à la présente loi est abrogée et le présent contrat doit être conforme aux dispositions de la nouvelle loi.",
+  "violating": "",
+  "compliant": "",
+  "unrelated": "Le salarié s'engage à ne divulguer aucune information confidentielle relative aux clients de l'entreprise.",
+  "model": "gpt-oss"
+ }
+}

@@ -1,0 +1,1645 @@
+{
+ "dev_count": 118,
+ "items": [
+  {
+   "kind": "violation",
+   "id": "L1_snmg",
+   "clause_ref": "Article 05",
+   "clause": "Article 05 : Salaire\n5.1 Le Salarié reçoit chaque mois un salaire de base de 10000 Dinars ; le net qui lui est versé s'élève à 19000 dinars.",
+   "article": "Article 1er (Décret 26-01)\nArticle 1er. — Le salaire national minimum garanti, correspondant à une durée légale hebdomadaire de travail de quarante (40) heures, équivalant à 173,33 heures par mois, est fixé à vingt-quatre mille dinars (24.000 DA) par mois, soit un taux horaire de 138,46 dinars.\nRègle : Le salaire national minimum garanti est fixé à 24.000 DA par mois pour une durée hebdomadaire de travail de 40 heures.",
+   "article_label": "Article 1er",
+   "chunk_id": "005d1ef8d8588dc102fcd177",
+   "expected": true
+  },
+  {
+   "kind": "violation",
+   "id": "L1_snmg",
+   "clause_ref": "Article 05",
+   "clause": "Article 05 : Salaire\n5.1 Le Salarié reçoit chaque mois un salaire de base de 10000 Dinars ; le net qui lui est versé s'élève à 19000 dinars.",
+   "article": "المادة 87 (Loi 90-11)\nArticle 87 : L'autorité compétente détermine, par arrêté, après consultation des syndicats des travailleurs et des employeurs ainsi que des organisations syndicales les plus représentatives, le salaire national minimum garanti applicable dans les différents secteurs d'activité.\n\nLors de la détermination du salaire national minimum garanti, il est tenu compte de l'évolution des éléments suivants : \n- la productivité nationale moyenne enregistrée,\n- les indices des prix à la consommation,\n- les conditions économiques générales.\n\nChapitre III\nAvantages et garanties\nRègle : Le salaire national minimum garanti est déterminé par arrêté après consultation des parties concernées, en tenant compte de la productivité, des prix à la consommation et des conditions économiques générales.",
+   "article_label": "المادة 87",
+   "chunk_id": "6cfb79c7f4edf96ea20b96a2",
+   "expected": true
+  },
+  {
+   "kind": "violation",
+   "id": "L1_snmg",
+   "clause_ref": "Article 05",
+   "clause": "Article 05 : Salaire\n5.1 Le Salarié reçoit chaque mois un salaire de base de 10000 Dinars ; le net qui lui est versé s'élève à 19000 dinars.",
+   "article": "المادة 149 (Loi 90-11)\nArticle 149 : Tout employeur qui paie à un ouvrier un salaire inférieur au salaire national garanti ou au salaire minimum fixé par une convention collective ou un accord collectif de travail est puni d'une amende financière variant de 1000 DA à 2000 DA, sans préjudice des autres dispositions prévues par la législation en vigueur, et l'amende est multipliée selon le nombre des infractions.\n\nJournal Officiel de la République Algérienne / Numéro 17\n575\n\nEn cas de récidive, l'amende financière varie de 2000 DA à 5000 DA et est multipliée selon le nombre des infractions.\nRègle : Un employeur qui paie un salaire inférieur au salaire minimum légal ou collectif encourt une amende de 1000 à 2000 DA par infraction, et de 2000 à 5000 DA en cas de récidive.",
+   "article_label": "المادة 149",
+   "chunk_id": "c2f027d60c3d3c11852e1af8",
+   "expected": true
+  },
+  {
+   "kind": "easy_negative",
+   "id": "L1_snmg",
+   "clause_ref": "Article 05",
+   "clause": "Article 05 : Salaire\n5.1 Le Salarié reçoit chaque mois un salaire de base de 10000 Dinars ; le net qui lui est versé s'élève à 19000 dinars.",
+   "article": "المادة 132 (Loi 90-11)\nArticle 132 : Le dénonciation est notifiée par lettre recommandée à l'autre partie contractante, en envoyant une copie à l'inspection du travail, qui a enregistré cet accord et la transmet à la greffe de la cour où elle est déposée.\nRègle : La dénonciation d'un contrat de travail doit être notifiée par lettre recommandée à l'autre partie et une copie doit être envoyée à l'inspection du travail.",
+   "article_label": "المادة 132",
+   "chunk_id": "bf409bd46233f7f13416ce3a",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "L1_snmg_otherpara",
+   "clause_ref": "Article 05",
+   "clause": "Article 05 : Salaire\n5.2 Les missions effectuées en Algérie ou à l'étranger donnent lieu aux indemnités réglementaires, sur présentation des justificatifs et de l'ordre de mission.",
+   "article": "Article 1er (Décret 26-01)\nArticle 1er. — Le salaire national minimum garanti, correspondant à une durée légale hebdomadaire de travail de quarante (40) heures, équivalant à 173,33 heures par mois, est fixé à vingt-quatre mille dinars (24.000 DA) par mois, soit un taux horaire de 138,46 dinars.\nRègle : Le salaire national minimum garanti est fixé à 24.000 DA par mois pour une durée hebdomadaire de travail de 40 heures.",
+   "article_label": "Article 1er",
+   "chunk_id": "005d1ef8d8588dc102fcd177",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "L1_snmg_otherpara",
+   "clause_ref": "Article 05",
+   "clause": "Article 05 : Salaire\nLe bulletin de paie mensuel détaille la composition de ce montant.",
+   "article": "Article 1er (Décret 26-01)\nArticle 1er. — Le salaire national minimum garanti, correspondant à une durée légale hebdomadaire de travail de quarante (40) heures, équivalant à 173,33 heures par mois, est fixé à vingt-quatre mille dinars (24.000 DA) par mois, soit un taux horaire de 138,46 dinars.\nRègle : Le salaire national minimum garanti est fixé à 24.000 DA par mois pour une durée hebdomadaire de travail de 40 heures.",
+   "article_label": "Article 1er",
+   "chunk_id": "005d1ef8d8588dc102fcd177",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "L1_snmg_otherpara",
+   "clause_ref": "Article 05",
+   "clause": "Article 05 : Salaire\n5.2 Les missions effectuées en Algérie ou à l'étranger donnent lieu aux indemnités réglementaires, sur présentation des justificatifs et de l'ordre de mission.",
+   "article": "Article 1er (Décret 26-01)\nArticle 1er. — Le salaire national minimum garanti, correspondant à une durée légale hebdomadaire de travail de quarante (40) heures, équivalant à 173,33 heures par mois, est fixé à vingt-quatre mille dinars (24.000 DA) par mois, soit un taux horaire de 138,46 dinars.\nRègle : Le salaire national minimum garanti est fixé à 24.000 DA par mois pour une durée hebdomadaire de travail de 40 heures.",
+   "article_label": "Article 1er",
+   "chunk_id": "005d1ef8d8588dc102fcd177",
+   "expected": false
+  },
+  {
+   "kind": "violation",
+   "id": "L2_probation",
+   "clause_ref": "Article 02",
+   "clause": "Article 02 : Durée et période d'essai\nCe contrat est à durée déterminée. Il comporte une période d'essai de 15 mois renouvelable.",
+   "article": "المادة 18 (Loi 90-11)\nArticle 18 : Le nouveau travailleur peut être soumis à une période d'essai ne dépassant pas six (06) mois, et cette période peut être portée à douze (12) mois pour les emplois exigeant un haut niveau de qualification. La durée d'essai pour chaque catégorie ou groupe de travailleurs est déterminée par le dialogue social. Les travailleurs occupant des postes similaires et soumis aux mêmes obligations bénéficient des mêmes droits. Cette période est prise en compte dans le calcul de l'ancienneté dans l'entreprise, lorsqu'elle est confirmée dans son poste après la fin de la période d'essai.\nRègle : La période d'essai d'un nouveau travailleur ne peut pas dépasser 6 mois, ou 12 mois pour les postes à haut niveau de qualification, déterminée par le dialogue social.",
+   "article_label": "المادة 18",
+   "chunk_id": "e76ae31ad6a8a80a7a563c37",
+   "expected": true
+  },
+  {
+   "kind": "easy_negative",
+   "id": "L2_probation",
+   "clause_ref": "Article 02",
+   "clause": "Article 02 : Durée et période d'essai\nCe contrat est à durée déterminée. Il comporte une période d'essai de 15 mois renouvelable.",
+   "article": "المادة 138 (Loi 90-11)\nArticle 138 : Les inspecteurs du travail constatent et enregistrent les infractions aux dispositions de la présente loi conformément au code du travail.\nRègle : Les inspecteurs du travail constatent et enregistrent les infractions au code du travail.",
+   "article_label": "المادة 138",
+   "chunk_id": "518b5c4366f10f06c65e4020",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "L2_probation_otherpara",
+   "clause_ref": "Article 02",
+   "clause": "Article 02 : Durée et période d'essai\nChacune des parties, Salarié comme Employeur, peut y mettre fin à tout moment conformément aux textes en vigueur, sauf faute grave ou force majeure.",
+   "article": "المادة 18 (Loi 90-11)\nArticle 18 : Le nouveau travailleur peut être soumis à une période d'essai ne dépassant pas six (06) mois, et cette période peut être portée à douze (12) mois pour les emplois exigeant un haut niveau de qualification. La durée d'essai pour chaque catégorie ou groupe de travailleurs est déterminée par le dialogue social. Les travailleurs occupant des postes similaires et soumis aux mêmes obligations bénéficient des mêmes droits. Cette période est prise en compte dans le calcul de l'ancienneté dans l'entreprise, lorsqu'elle est confirmée dans son poste après la fin de la période d'essai.\nRègle : La période d'essai d'un nouveau travailleur ne peut pas dépasser 6 mois, ou 12 mois pour les postes à haut niveau de qualification, déterminée par le dialogue social.",
+   "article_label": "المادة 18",
+   "chunk_id": "e76ae31ad6a8a80a7a563c37",
+   "expected": false
+  },
+  {
+   "kind": "violation",
+   "id": "L3_cdd_term_reason",
+   "clause_ref": "Article 02",
+   "clause": "Article 02 : Durée et période d'essai\nCe contrat est à durée déterminée. Il comporte une période d'essai de 15 mois renouvelable.",
+   "article": "المادة 12 (Loi 90-11)\nArticle 12 : Il est possible de conclure un contrat de travail à durée déterminée, à temps complet ou à temps partiel, dans les cas expressément mentionnés ci-dessous : - lorsque l'employé est engagé pour exécuter un travail lié à des contrats d'ouvrage ou de services non renouvelables, - lorsque il s'agit de remplacer un employé titulaire d'un poste temporairement absent, et l'employeur doit conserver le poste pour son titulaire, - lorsque l'entité utilisatrice a besoin d'exécuter des travaux périodiques d'un caractère discontinu, - lorsque l'augmentation du travail ou des raisons saisonnières le justifient. Dans tous ces cas, le contrat de travail précise exactement la durée de la relation de travail et les motifs de la durée fixée.\nRègle : Les contrats de travail à durée déterminée (CDD) peuvent être conclus dans des cas spécifiques tels que les travaux non renouvelables, les remplacements temporaires, les travaux périodiques ou saisonniers, avec une précision obligatoire de la durée et des motifs.",
+   "article_label": "المادة 12",
+   "chunk_id": "2de962de8c84a073bb75c50e",
+   "expected": true
+  },
+  {
+   "kind": "violation",
+   "id": "L3_cdd_term_reason",
+   "clause_ref": "Article 02",
+   "clause": "Article 02 : Durée et période d'essai\nCe contrat est à durée déterminée. Il comporte une période d'essai de 15 mois renouvelable.",
+   "article": "المادة 14 (Loi 90-11)\nArticle 14 : Le contrat de travail conclu pour une durée déterminée, contrairement aux dispositions prévues par la présente loi, est considéré comme un contrat à durée indéterminée, sans préjudice des autres dispositions prévues par la loi.\n\nDeuxième alinéa\nConditions d'embauche et modalités\nRègle : Un contrat de travail conclu pour une durée déterminée, contrairement aux dispositions de la loi, est considéré comme un contrat à durée indéterminée.",
+   "article_label": "المادة 14",
+   "chunk_id": "d25d430f10b23c0ed11c0937",
+   "expected": true
+  },
+  {
+   "kind": "violation",
+   "id": "L3_cdd_term_reason",
+   "clause_ref": "Article 02",
+   "clause": "Article 02 : Durée et période d'essai\nCe contrat est à durée déterminée. Il comporte une période d'essai de 15 mois renouvelable.",
+   "article": "المادة 11 (Loi 90-11)\nArticle 11 : Le contrat est considéré comme conclu à durée indéterminée, sauf stipulation écrite contraire.\nEn cas d'absence d'un contrat de travail écrit, il est supposé que la relation de travail est à durée indéterminée.\nRègle : Un contrat de travail est à durée indéterminée sauf stipulation écrite contraire ou absence de contrat écrit.",
+   "article_label": "المادة 11",
+   "chunk_id": "f3026ca0f1ef2bd40f6761bb",
+   "expected": true
+  },
+  {
+   "kind": "easy_negative",
+   "id": "L3_cdd_term_reason",
+   "clause_ref": "Article 02",
+   "clause": "Article 02 : Durée et période d'essai\nCe contrat est à durée déterminée. Il comporte une période d'essai de 15 mois renouvelable.",
+   "article": "المادة 129 (Loi 90-11)\nArticle 129 : Les organisations syndicales des travailleurs ou des employeurs, liées par une convention collective, peuvent agir devant la justice, au profit de leurs membres, toutes les actions découlant de cette cause. Elles peuvent également introduire une action au profit de leurs membres visant à obtenir l'exécution des obligations contractuelles.\nRègle : Les syndicats peuvent agir en justice au nom de leurs membres pour faire exécuter les obligations issues d'une convention collective.",
+   "article_label": "المادة 129",
+   "chunk_id": "ed04926e6bcc6e5e878088c1",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "L3_cdd_term_reason_otherpara",
+   "clause_ref": "Article 02",
+   "clause": "Article 02 : Durée et période d'essai\nChacune des parties, Salarié comme Employeur, peut y mettre fin à tout moment conformément aux textes en vigueur, sauf faute grave ou force majeure.",
+   "article": "المادة 12 (Loi 90-11)\nArticle 12 : Il est possible de conclure un contrat de travail à durée déterminée, à temps complet ou à temps partiel, dans les cas expressément mentionnés ci-dessous : - lorsque l'employé est engagé pour exécuter un travail lié à des contrats d'ouvrage ou de services non renouvelables, - lorsque il s'agit de remplacer un employé titulaire d'un poste temporairement absent, et l'employeur doit conserver le poste pour son titulaire, - lorsque l'entité utilisatrice a besoin d'exécuter des travaux périodiques d'un caractère discontinu, - lorsque l'augmentation du travail ou des raisons saisonnières le justifient. Dans tous ces cas, le contrat de travail précise exactement la durée de la relation de travail et les motifs de la durée fixée.\nRègle : Les contrats de travail à durée déterminée (CDD) peuvent être conclus dans des cas spécifiques tels que les travaux non renouvelables, les remplacements temporaires, les travaux périodiques ou saisonniers, avec une précision obligatoire de la durée et des motifs.",
+   "article_label": "المادة 12",
+   "chunk_id": "2de962de8c84a073bb75c50e",
+   "expected": false
+  },
+  {
+   "kind": "violation",
+   "id": "L4_leave_cap",
+   "clause_ref": "Article 07",
+   "clause": "Article 07 : Congés\nLe congé payé s'acquiert à hauteur de deux jours et demi par mois travaillé et ne peut excéder vingt (20) jours calendaires sur l'année.",
+   "article": "المادة 41 (Loi 90-11)\nArticle 41 : Les congés payés sont calculés sur la base de deux jours et demi par mois de travail, sans que la durée totale dépasse trente (30) jours calendaires pour une année de travail.\nRègle : Les congés payés sont calculés sur deux jours et demi par mois de travail, avec une limite maximale de 30 jours calendaires par an.",
+   "article_label": "المادة 41",
+   "chunk_id": "a2e6ffa65d7abe8177aba801",
+   "expected": true
+  },
+  {
+   "kind": "violation",
+   "id": "L4_leave_cap",
+   "clause_ref": "Article 07",
+   "clause": "Article 07 : Congés\nLe congé payé s'acquiert à hauteur de deux jours et demi par mois travaillé et ne peut excéder vingt (20) jours calendaires sur l'année.",
+   "article": "المادة 39 (Loi 90-11)\nArticle 39 : Tout ouvrier a le droit à une pause annuelle rémunérée, accordée par l'employeur.\nTout renoncement de l'ouvrier à l'ensemble ou à une partie de ses congés est nul et sans effet.\nRègle : Tout ouvrier a droit à une pause annuelle rémunérée ; tout renoncement à cette pause est nul et sans effet.",
+   "article_label": "المادة 39",
+   "chunk_id": "ef45f5a389dd8d5dd8161d38",
+   "expected": true
+  },
+  {
+   "kind": "easy_negative",
+   "id": "L4_leave_cap",
+   "clause_ref": "Article 07",
+   "clause": "Article 07 : Congés\nLe congé payé s'acquiert à hauteur de deux jours et demi par mois travaillé et ne peut excéder vingt (20) jours calendaires sur l'année.",
+   "article": "المادة 150 (Loi 90-11)\nArticle 150 : Tout manquement à l'obligation de payer le salaire à l'échéance est puni d'une amende allant de 1000 DA à 2000 DA, et l'amende est multipliée selon le nombre des manquements.\n\nDans le cas de récidive, l'amende varie de 2000 DA à 4000 DA, et est appliquée selon le nombre des manquements, avec une peine d'emprisonnement de trois mois ou l'une de ces deux peines seulement.\nRègle : L'employeur qui ne paie pas le salaire à l'échéance encourt une amende de 1000 à 2000 DA par manquement, et de 2000 à 4000 DA en cas de récidive, avec une possible peine d'emprisonnement de trois mois.",
+   "article_label": "المادة 150",
+   "chunk_id": "9153e87595babc2b4a562587",
+   "expected": false
+  },
+  {
+   "kind": "violation",
+   "id": "L5_settlement_withheld",
+   "clause_ref": "Article 12",
+   "clause": "Article 12 : Fin du contrat\nÀ défaut de quitus, le solde de tout compte n'est pas établi.",
+   "article": "المادة 88 (Loi 90-11)\nArticle 88 : L'employeur est tenu de verser les salaires à chaque ouvrier de manière régulière, à l'échéance de leur droit.\nRègle : L'employeur doit verser les salaires aux ouvriers de manière régulière à l'échéance prévue.",
+   "article_label": "المادة 88",
+   "chunk_id": "e79583a2de5973eb6eff30ab",
+   "expected": true
+  },
+  {
+   "kind": "violation",
+   "id": "L5_settlement_withheld",
+   "clause_ref": "Article 12",
+   "clause": "Article 12 : Fin du contrat\nÀ défaut de quitus, le solde de tout compte n'est pas établi.",
+   "article": "المادة 90 (Loi 90-11)\nArticle 90 : Les salaires dus au salarié ne peuvent être contestés, ni saisis ou déduits pour quelque motif que ce soit, afin de ne pas nuire aux travailleurs qui en ont droit.\n\nChapitre V\nParticipation des travailleurs\nSection première\nOrganes de participation\nRègle : Les salaires dus au salarié ne peuvent être contestés, saisis ou déduits pour quelque motif que ce soit.",
+   "article_label": "المادة 90",
+   "chunk_id": "6c82b3f64664d94abda41971",
+   "expected": true
+  },
+  {
+   "kind": "violation",
+   "id": "L5_settlement_withheld",
+   "clause_ref": "Article 12",
+   "clause": "Article 12 : Fin du contrat\nÀ défaut de quitus, le solde de tout compte n'est pas établi.",
+   "article": "المادة 67 (Loi 90-11)\nArticle 67 : L'employeur délivre au travailleur, à la fin de la relation de travail, un certificat de travail indiquant la date d'embauche, la date de fin de la relation de travail ainsi que les postes occupés et les périodes correspondantes. La délivrance du certificat de travail ne donne lieu à aucune perte des droits et obligations de l'employeur et du travailleur découlant du contrat de travail ou des contrats de formation, sauf si les deux parties conviennent par écrit du contraire.\nRègle : À la fin de la relation de travail, l'employeur doit délivrer un certificat de travail détaillé, sans que cela entraîne la perte des droits et obligations contractuels, sauf accord écrit contraire.",
+   "article_label": "المادة 67",
+   "chunk_id": "4d2454b0110019d41e47c9ff",
+   "expected": true
+  },
+  {
+   "kind": "easy_negative",
+   "id": "L5_settlement_withheld",
+   "clause_ref": "Article 12",
+   "clause": "Article 12 : Fin du contrat\nÀ défaut de quitus, le solde de tout compte n'est pas établi.",
+   "article": "المادة 46 (Loi 90-11)\nArticle 46 : Les périodes servant à déterminer la durée des congés annuels sont les suivantes : - les périodes de travail effectif, - les périodes de congés annuels, - les périodes d'absences particulières rémunérées ou autorisées par l'employeur, - les périodes de repos légal prévues aux articles mentionnés ci-dessus, - les périodes d'absences dues à la maternité, à la maladie et aux accidents du travail, - les périodes de séjour dans l'armée ou de reconduite au service militaire.\nRègle : Les périodes servant à déterminer la durée des congés annuels incluent le travail effectif, les congés annuels, les absences rémunérées ou autorisées, les repos légaux, les absences pour maternité, maladie ou accidents du travail, ainsi que les périodes militaires.",
+   "article_label": "المادة 46",
+   "chunk_id": "6be44d4ba7fbf1011875de74",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "L5_settlement_withheld_otherpara",
+   "clause_ref": "Article 12",
+   "clause": "Article 12 : Fin du contrat\nLe contrat cesse dans les situations prévues par les textes.",
+   "article": "المادة 88 (Loi 90-11)\nArticle 88 : L'employeur est tenu de verser les salaires à chaque ouvrier de manière régulière, à l'échéance de leur droit.\nRègle : L'employeur doit verser les salaires aux ouvriers de manière régulière à l'échéance prévue.",
+   "article_label": "المادة 88",
+   "chunk_id": "e79583a2de5973eb6eff30ab",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "L5_settlement_withheld_otherpara",
+   "clause_ref": "Article 12",
+   "clause": "Article 12 : Fin du contrat\nAvant son départ, le Salarié remet à son successeur désigné les dossiers et travaux en cours ainsi que la liste de ses contacts professionnels.",
+   "article": "المادة 88 (Loi 90-11)\nArticle 88 : L'employeur est tenu de verser les salaires à chaque ouvrier de manière régulière, à l'échéance de leur droit.\nRègle : L'employeur doit verser les salaires aux ouvriers de manière régulière à l'échéance prévue.",
+   "article_label": "المادة 88",
+   "chunk_id": "e79583a2de5973eb6eff30ab",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "L5_settlement_withheld_otherpara",
+   "clause_ref": "Article 12",
+   "clause": "Article 12 : Fin du contrat\nToute avance consentie par l'Employeur devient exigible au départ, sauf échéancier écrit accepté par les deux parties.",
+   "article": "المادة 88 (Loi 90-11)\nArticle 88 : L'employeur est tenu de verser les salaires à chaque ouvrier de manière régulière, à l'échéance de leur droit.\nRègle : L'employeur doit verser les salaires aux ouvriers de manière régulière à l'échéance prévue.",
+   "article_label": "المادة 88",
+   "chunk_id": "e79583a2de5973eb6eff30ab",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "L5_settlement_withheld_otherpara",
+   "clause_ref": "Article 12",
+   "clause": "Article 12 : Fin du contrat\nLe Salarié obtient un quitus de chaque service concerné.",
+   "article": "المادة 88 (Loi 90-11)\nArticle 88 : L'employeur est tenu de verser les salaires à chaque ouvrier de manière régulière, à l'échéance de leur droit.\nRègle : L'employeur doit verser les salaires aux ouvriers de manière régulière à l'échéance prévue.",
+   "article_label": "المادة 88",
+   "chunk_id": "e79583a2de5973eb6eff30ab",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "L5_settlement_withheld_otherpara",
+   "clause_ref": "Article 12",
+   "clause": "Article 12 : Fin du contrat\nLe Salarié démissionnaire doit un préavis de trois (03) mois courant dès la remise de sa démission.",
+   "article": "المادة 88 (Loi 90-11)\nArticle 88 : L'employeur est tenu de verser les salaires à chaque ouvrier de manière régulière, à l'échéance de leur droit.\nRègle : L'employeur doit verser les salaires aux ouvriers de manière régulière à l'échéance prévue.",
+   "article_label": "المادة 88",
+   "chunk_id": "e79583a2de5973eb6eff30ab",
+   "expected": false
+  },
+  {
+   "kind": "violation",
+   "id": "L6_termination_any_time",
+   "clause_ref": "Article 02",
+   "clause": "Article 02 : Durée et période d'essai\nChacune des parties, Salarié comme Employeur, peut y mettre fin à tout moment conformément aux textes en vigueur, sauf faute grave ou force majeure.",
+   "article": "المادة 20 (Loi 90-11)\nArticle 20 : L'un des deux parties peut résilier à tout moment la relation de travail pendant la période d'essai, sans compensation et sans avertissement préalable.\nRègle : Les parties peuvent résilier le contrat de travail pendant la période d'essai sans compensation ni avertissement.",
+   "article_label": "المادة 20",
+   "chunk_id": "7b1930096b3438282484e429",
+   "expected": true
+  },
+  {
+   "kind": "violation",
+   "id": "L6_termination_any_time",
+   "clause_ref": "Article 02",
+   "clause": "Article 02 : Durée et période d'essai\nChacune des parties, Salarié comme Employeur, peut y mettre fin à tout moment conformément aux textes en vigueur, sauf faute grave ou force majeure.",
+   "article": "المادة 66 (Loi 90-11)\nArticle 66 : La relation de travail prend fin dans les cas suivants : \n- La nullité ou l'annulation légale,\n- L'expiration du terme du contrat à durée déterminée,\n- La démission,\n- La révocation,\n- L'incapacité totale de travail, telle que définie par la législation,\n- Le licenciement pour réduction du nombre des travailleurs,\n- La cessation de l'activité légale de l'entité employeur,\n- La retraite,\n- Le décès.\nRègle : La relation de travail prend fin dans les cas spécifiques tels que la nullité, l'expiration d'un CDD, la démission, la révocation, l'incapacité totale, le licenciement pour réduction du personnel, la cessation de l'activité de l'employeur, la retraite ou le décès.",
+   "article_label": "المادة 66",
+   "chunk_id": "aea7697e487b96f81bb5f7ef",
+   "expected": true
+  },
+  {
+   "kind": "violation",
+   "id": "L6_termination_any_time",
+   "clause_ref": "Article 02",
+   "clause": "Article 02 : Durée et période d'essai\nChacune des parties, Salarié comme Employeur, peut y mettre fin à tout moment conformément aux textes en vigueur, sauf faute grave ou force majeure.",
+   "article": "المادة 73 (Loi 90-11)\nArticle 73 : L'employé est licencié s'il commet des fautes graves, selon les conditions définies dans le règlement intérieur. Le règlement intérieur détermine les conditions permettant à l'employé concerné de bénéficier de l'indemnisation du licenciement mentionnée dans la disposition précédente.\nRègle : Un employé peut être licencié pour fautes graves conformément au règlement intérieur, et ce dernier détermine les conditions d'indemnisation.",
+   "article_label": "المادة 73",
+   "chunk_id": "25e3eed50ae8f15d0f287873",
+   "expected": true
+  },
+  {
+   "kind": "easy_negative",
+   "id": "L6_termination_any_time",
+   "clause_ref": "Article 02",
+   "clause": "Article 02 : Durée et période d'essai\nChacune des parties, Salarié comme Employeur, peut y mettre fin à tout moment conformément aux textes en vigueur, sauf faute grave ou force majeure.",
+   "article": "المادة 46 (Loi 90-11)\nArticle 46 : Les périodes servant à déterminer la durée des congés annuels sont les suivantes : - les périodes de travail effectif, - les périodes de congés annuels, - les périodes d'absences particulières rémunérées ou autorisées par l'employeur, - les périodes de repos légal prévues aux articles mentionnés ci-dessus, - les périodes d'absences dues à la maternité, à la maladie et aux accidents du travail, - les périodes de séjour dans l'armée ou de reconduite au service militaire.\nRègle : Les périodes servant à déterminer la durée des congés annuels incluent le travail effectif, les congés annuels, les absences rémunérées ou autorisées, les repos légaux, les absences pour maternité, maladie ou accidents du travail, ainsi que les périodes militaires.",
+   "article_label": "المادة 46",
+   "chunk_id": "6be44d4ba7fbf1011875de74",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "L6_termination_any_time_otherpara",
+   "clause_ref": "Article 02",
+   "clause": "Article 02 : Durée et période d'essai\nCe contrat est à durée déterminée. Il comporte une période d'essai de 15 mois renouvelable.",
+   "article": "المادة 20 (Loi 90-11)\nArticle 20 : L'un des deux parties peut résilier à tout moment la relation de travail pendant la période d'essai, sans compensation et sans avertissement préalable.\nRègle : Les parties peuvent résilier le contrat de travail pendant la période d'essai sans compensation ni avertissement.",
+   "article_label": "المادة 20",
+   "chunk_id": "7b1930096b3438282484e429",
+   "expected": false
+  },
+  {
+   "kind": "violation",
+   "id": "L7_minimum_service",
+   "clause_ref": "Article 04",
+   "clause": "Article 04 : Continuité du service\nTout salarié, sans distinction d'emploi, doit garantir un service minimum lorsque survient un événement exceptionnel tel qu'une catastrophe, une panne générale ou une grève.",
+   "article": "المادة 5 (Loi 90-11)\nArticle 5 : Les travailleurs jouissent des droits fondamentaux suivants : - l'exercice du droit syndical, - la négociation collective, - la participation au sein de l'entreprise, - la sécurité sociale et la retraite, - la prévention sanitaire, la sécurité et la médecine du travail, - la contribution à la prévention et à la résolution des conflits de travail, - le recours à la grève.\nRègle : Les travailleurs ont le droit de faire valoir des droits fondamentaux tels que le droit syndical, la négociation collective, la participation, la sécurité sociale, la prévention sanitaire, la résolution des conflits et la grève.",
+   "article_label": "المادة 5",
+   "chunk_id": "9d5dc547e5068f68b2782af5",
+   "expected": true
+  },
+  {
+   "kind": "violation",
+   "id": "L7_minimum_service",
+   "clause_ref": "Article 04",
+   "clause": "Article 04 : Continuité du service\nTout salarié, sans distinction d'emploi, doit garantir un service minimum lorsque survient un événement exceptionnel tel qu'une catastrophe, une panne générale ou une grève.",
+   "article": "المادة 64 (Loi 90-11)\nArticle 64 : La relation de travail est suspendue légalement pour les motifs suivants : - Accord mutuel des parties, - Absences pour maladie ou celles qui y ressemblent, telles que définies par la législation et le règlement relatifs à la sécurité sociale, - Accomplissement des obligations de service national et périodes de maintien au sein des forces de réserve ou de formation dans leur cadre, - Exercice d'une mission électorale publique, - Privilège du travailleur de la liberté, sauf s'il est condamné par un jugement judiciaire définitif, - Décision disciplinaire suspendant l'exercice de la fonction, - Exercice du droit de grève, - Absence sans salaire.\nRègle : La relation de travail est suspendue légalement pour des motifs tels que l'accord mutuel, la maladie, le service national, les missions électorales, la grève ou l'absence sans salaire.",
+   "article_label": "المادة 64",
+   "chunk_id": "f1e0727dacd44b091dfb9f6a",
+   "expected": true
+  },
+  {
+   "kind": "easy_negative",
+   "id": "L7_minimum_service",
+   "clause_ref": "Article 04",
+   "clause": "Article 04 : Continuité du service\nTout salarié, sans distinction d'emploi, doit garantir un service minimum lorsque survient un événement exceptionnel tel qu'une catastrophe, une panne générale ou une grève.",
+   "article": "المادة 154 (Loi 90-11)\nArticle 154 : Tout manquement à la tenue des livres et registres mentionnés à l'article 156 de la présente loi, ainsi qu'à leur soumission au inspecteur du travail à des fins de contrôle, est puni d'une amende administrative s'élevant de 2000 DA à 4000 DA. En cas de récidive, l'amende est portée de 4000 DA à 8000 DA.\nRègle : Les employeurs qui ne tiennent pas ou ne soumettent pas les registres de travail prescrits par l'article 156 encourent une amende de 2000 à 4000 DA, portée à 4000 à 8000 DA en cas de récidive.",
+   "article_label": "المادة 154",
+   "chunk_id": "36e8d04e40d71e93e6be6780",
+   "expected": false
+  },
+  {
+   "kind": "violation",
+   "id": "L8_employer_decisions",
+   "clause_ref": "Article 22",
+   "clause": "Article 22 : Dispositions finales\nPour tout ce qui n'est pas réglé ici, il est fait application des lois, des règlements, du règlement intérieur et des décisions de l'Employeur.",
+   "article": "المادة 136 (Loi 90-11)\nArticle 136 : Est nul et sans effet tout article du contrat de travail contraire aux dispositions législatives et réglementaires en vigueur. Il est remplacé par les dispositions de la présente loi par la force de la loi.\nRègle : Toute clause du contrat de travail contraire aux lois et règlements en vigueur est nulle et remplacée par les dispositions légales.",
+   "article_label": "المادة 136",
+   "chunk_id": "0a756f9a90fe5dd723704dec",
+   "expected": true
+  },
+  {
+   "kind": "violation",
+   "id": "L8_employer_decisions",
+   "clause_ref": "Article 22",
+   "clause": "Article 22 : Dispositions finales\nPour tout ce qui n'est pas réglé ici, il est fait application des lois, des règlements, du règlement intérieur et des décisions de l'Employeur.",
+   "article": "المادة 137 (Loi 90-11)\nArticle 137 : Est nul et sans effet tout article du contrat de travail qui viole ou réduit des droits accordés aux travailleurs en vertu du législatif, des conventions ou des accords collectifs.\nLe Chapitre huit\nLes dispositions pénales\nRègle : Toute clause du contrat de travail qui viole ou réduit les droits légalement accordés aux travailleurs est nulle et sans effet.",
+   "article_label": "المادة 137",
+   "chunk_id": "881f0b1d961577e06e8dd47f",
+   "expected": true
+  },
+  {
+   "kind": "easy_negative",
+   "id": "L8_employer_decisions",
+   "clause_ref": "Article 22",
+   "clause": "Article 22 : Dispositions finales\nPour tout ce qui n'est pas réglé ici, il est fait application des lois, des règlements, du règlement intérieur et des décisions de l'Employeur.",
+   "article": "المادة 133 (Loi 90-11)\nArticle 133 : Le dépôt de l'annulation doit être notifié aux parties pour entamer des négociations dans un délai de trente jours (30) afin de conclure un nouveau accord collectif. En aucun cas, l'annulation de l'accord ne peut affecter les contrats de travail antérieurement conclus, qui restent soumis aux dispositions applicables jusqu'à la conclusion d'un nouveau contrat collectif.\nRègle : En cas d'annulation d'un accord collectif, les parties doivent négocier un nouveau contrat dans les 30 jours, sans que cela n'affecte les contrats de travail existants.",
+   "article_label": "المادة 133",
+   "chunk_id": "c8aca9ea73d65a99efbf9461",
+   "expected": false
+  },
+  {
+   "kind": "violation",
+   "id": "L8_employer_decisions",
+   "clause_ref": "Article 22",
+   "clause": "Article 22 : Dispositions finales\nPour tout ce qui n'est pas réglé ici, il est fait application des lois, des règlements, du règlement intérieur et des décisions de l'Employeur.\nÉtabli en deux (02) exemplaires, à Médéa, le 16/10/2026.",
+   "article": "المادة 136 (Loi 90-11)\nArticle 136 : Est nul et sans effet tout article du contrat de travail contraire aux dispositions législatives et réglementaires en vigueur. Il est remplacé par les dispositions de la présente loi par la force de la loi.\nRègle : Toute clause du contrat de travail contraire aux lois et règlements en vigueur est nulle et remplacée par les dispositions légales.",
+   "article_label": "المادة 136",
+   "chunk_id": "0a756f9a90fe5dd723704dec",
+   "expected": true
+  },
+  {
+   "kind": "violation",
+   "id": "L8_employer_decisions",
+   "clause_ref": "Article 22",
+   "clause": "Article 22 : Dispositions finales\nPour tout ce qui n'est pas réglé ici, il est fait application des lois, des règlements, du règlement intérieur et des décisions de l'Employeur.\nÉtabli en deux (02) exemplaires, à Médéa, le 16/10/2026.",
+   "article": "المادة 137 (Loi 90-11)\nArticle 137 : Est nul et sans effet tout article du contrat de travail qui viole ou réduit des droits accordés aux travailleurs en vertu du législatif, des conventions ou des accords collectifs.\nLe Chapitre huit\nLes dispositions pénales\nRègle : Toute clause du contrat de travail qui viole ou réduit les droits légalement accordés aux travailleurs est nulle et sans effet.",
+   "article_label": "المادة 137",
+   "chunk_id": "881f0b1d961577e06e8dd47f",
+   "expected": true
+  },
+  {
+   "kind": "easy_negative",
+   "id": "L8_employer_decisions",
+   "clause_ref": "Article 22",
+   "clause": "Article 22 : Dispositions finales\nPour tout ce qui n'est pas réglé ici, il est fait application des lois, des règlements, du règlement intérieur et des décisions de l'Employeur.\nÉtabli en deux (02) exemplaires, à Médéa, le 16/10/2026.",
+   "article": "المادة 49 (Loi 90-11)\nArticle 49 : Il n'est pas permis de suspendre ou de rompre la relation de travail pendant la période de congé annuel.\nRègle : L'employeur ne peut pas suspendre ou rompre le contrat de travail pendant la période de congé annuel du salarié.",
+   "article_label": "المادة 49",
+   "chunk_id": "50a31b9b5ff775c5837a6707",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "L8_employer_decisions_otherpara",
+   "clause_ref": "Article 22",
+   "clause": "Article 22 : Dispositions finales\nLe Salarié a reçu le règlement intérieur et s'engage à l'appliquer.",
+   "article": "المادة 136 (Loi 90-11)\nArticle 136 : Est nul et sans effet tout article du contrat de travail contraire aux dispositions législatives et réglementaires en vigueur. Il est remplacé par les dispositions de la présente loi par la force de la loi.\nRègle : Toute clause du contrat de travail contraire aux lois et règlements en vigueur est nulle et remplacée par les dispositions légales.",
+   "article_label": "المادة 136",
+   "chunk_id": "0a756f9a90fe5dd723704dec",
+   "expected": false
+  },
+  {
+   "kind": "violation",
+   "id": "L9_availability",
+   "clause_ref": "Article 09",
+   "clause": "Article 09 : Engagements du Salarié\nRéserver son activité professionnelle à l'entreprise et n'exercer aucune autre activité rémunérée, sauf des tâches d'enseignement autorisées par l'Employeur.",
+   "article": "المادة 22 (Loi 90-11)\nArticle 22 : La durée légale du travail est de quarante-quatre (44) heures par semaine en cas de conditions de travail normales. Ces heures se répartissent sur au moins cinq jours complets.\nRègle : La durée légale du travail est fixée à 44 heures par semaine, réparties sur au moins cinq jours, en conditions de travail normales.",
+   "article_label": "المادة 22",
+   "chunk_id": "b2abc5167a03debd56390ba3",
+   "expected": true
+  },
+  {
+   "kind": "violation",
+   "id": "L9_availability",
+   "clause_ref": "Article 09",
+   "clause": "Article 09 : Engagements du Salarié\nRéserver son activité professionnelle à l'entreprise et n'exercer aucune autre activité rémunérée, sauf des tâches d'enseignement autorisées par l'Employeur.",
+   "article": "المادة 26 (Loi 90-11)\nArticle 26 : Il n'est pas permis, sous quelque forme que ce soit, que la durée du travail dépasse douze (12) heures par jour.\n\nDeuxième alinéa\nTravail nocturne\nRègle : La durée du travail ne peut pas dépasser 12 heures par jour, sous quelque forme que ce soit.",
+   "article_label": "المادة 26",
+   "chunk_id": "9f80a6d391bb0624be4ef066",
+   "expected": true
+  },
+  {
+   "kind": "easy_negative",
+   "id": "L9_availability",
+   "clause_ref": "Article 09",
+   "clause": "Article 09 : Engagements du Salarié\nRéserver son activité professionnelle à l'entreprise et n'exercer aucune autre activité rémunérée, sauf des tâches d'enseignement autorisées par l'Employeur.",
+   "article": "المادة 24 (Loi 90-11)\nArticle 24 : La durée légale du travail de référence dans les entreprises agricoles est de deux mille (2000) heures par an, réparties sur des périodes et selon les nécessités de la région ou de l'activité.\nRègle : La durée légale du travail dans les entreprises agricoles est limitée à 2000 heures par an, réparties selon les nécessités de la région ou de l'activité.",
+   "article_label": "المادة 24",
+   "chunk_id": "76b7421f1d63b1e3f9970f72",
+   "expected": false
+  },
+  {
+   "kind": "violation",
+   "id": "L9_availability",
+   "clause_ref": "Article 09",
+   "clause": "Article 09 : Engagements du Salarié\nDemeurer au service et/ou à la disposition de l'Employeur.",
+   "article": "المادة 22 (Loi 90-11)\nArticle 22 : La durée légale du travail est de quarante-quatre (44) heures par semaine en cas de conditions de travail normales. Ces heures se répartissent sur au moins cinq jours complets.\nRègle : La durée légale du travail est fixée à 44 heures par semaine, réparties sur au moins cinq jours, en conditions de travail normales.",
+   "article_label": "المادة 22",
+   "chunk_id": "b2abc5167a03debd56390ba3",
+   "expected": true
+  },
+  {
+   "kind": "violation",
+   "id": "L9_availability",
+   "clause_ref": "Article 09",
+   "clause": "Article 09 : Engagements du Salarié\nDemeurer au service et/ou à la disposition de l'Employeur.",
+   "article": "المادة 26 (Loi 90-11)\nArticle 26 : Il n'est pas permis, sous quelque forme que ce soit, que la durée du travail dépasse douze (12) heures par jour.\n\nDeuxième alinéa\nTravail nocturne\nRègle : La durée du travail ne peut pas dépasser 12 heures par jour, sous quelque forme que ce soit.",
+   "article_label": "المادة 26",
+   "chunk_id": "9f80a6d391bb0624be4ef066",
+   "expected": true
+  },
+  {
+   "kind": "easy_negative",
+   "id": "L9_availability",
+   "clause_ref": "Article 09",
+   "clause": "Article 09 : Engagements du Salarié\nDemeurer au service et/ou à la disposition de l'Employeur.",
+   "article": "المادة 130 (Loi 90-11)\nArticle 130 : Les inspecteurs du travail veillent à l'exécution des conventions collectives et signalent tout différend relatif à leur application.\nRègle : Les inspecteurs du travail ont pour mission de veiller à l'exécution des conventions collectives et de signaler les différends liés à leur application.",
+   "article_label": "المادة 130",
+   "chunk_id": "1e626b1301b6fade8453b33b",
+   "expected": false
+  },
+  {
+   "kind": "violation",
+   "id": "L9_availability",
+   "clause_ref": "Article 09",
+   "clause": "Article 09 : Engagements du Salarié\nDemeurer au service et/ou à la disposition de l'Employeur.",
+   "article": "المادة 22 (Loi 90-11)\nArticle 22 : La durée légale du travail est de quarante-quatre (44) heures par semaine en cas de conditions de travail normales. Ces heures se répartissent sur au moins cinq jours complets.\nRègle : La durée légale du travail est fixée à 44 heures par semaine, réparties sur au moins cinq jours, en conditions de travail normales.",
+   "article_label": "المادة 22",
+   "chunk_id": "b2abc5167a03debd56390ba3",
+   "expected": true
+  },
+  {
+   "kind": "violation",
+   "id": "L9_availability",
+   "clause_ref": "Article 09",
+   "clause": "Article 09 : Engagements du Salarié\nDemeurer au service et/ou à la disposition de l'Employeur.",
+   "article": "المادة 26 (Loi 90-11)\nArticle 26 : Il n'est pas permis, sous quelque forme que ce soit, que la durée du travail dépasse douze (12) heures par jour.\n\nDeuxième alinéa\nTravail nocturne\nRègle : La durée du travail ne peut pas dépasser 12 heures par jour, sous quelque forme que ce soit.",
+   "article_label": "المادة 26",
+   "chunk_id": "9f80a6d391bb0624be4ef066",
+   "expected": true
+  },
+  {
+   "kind": "easy_negative",
+   "id": "L9_availability",
+   "clause_ref": "Article 09",
+   "clause": "Article 09 : Engagements du Salarié\nDemeurer au service et/ou à la disposition de l'Employeur.",
+   "article": "المادة 80 (Loi 90-11)\nArticle 80 : Le travailleur a le droit à un salaire en échange du travail accompli, et il perçoit ainsi un salaire ou un revenu proportionné aux résultats du travail.\nRègle : Le travailleur a droit à un salaire proportionné au travail accompli.",
+   "article_label": "المادة 80",
+   "chunk_id": "ecaf643b849104cf78ee59cd",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "L9_availability_otherpara",
+   "clause_ref": "Article 09",
+   "clause": "Article 09 : Engagements du Salarié\nLe Salarié prend les engagements suivants :",
+   "article": "المادة 22 (Loi 90-11)\nArticle 22 : La durée légale du travail est de quarante-quatre (44) heures par semaine en cas de conditions de travail normales. Ces heures se répartissent sur au moins cinq jours complets.\nRègle : La durée légale du travail est fixée à 44 heures par semaine, réparties sur au moins cinq jours, en conditions de travail normales.",
+   "article_label": "المادة 22",
+   "chunk_id": "b2abc5167a03debd56390ba3",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "L9_availability_otherpara",
+   "clause_ref": "Article 09",
+   "clause": "Article 09 : Engagements du Salarié\nTout manquement à ces engagements met fin au contrat et peut donner lieu à une action en justice de l'Employeur.",
+   "article": "المادة 22 (Loi 90-11)\nArticle 22 : La durée légale du travail est de quarante-quatre (44) heures par semaine en cas de conditions de travail normales. Ces heures se répartissent sur au moins cinq jours complets.\nRègle : La durée légale du travail est fixée à 44 heures par semaine, réparties sur au moins cinq jours, en conditions de travail normales.",
+   "article_label": "المادة 22",
+   "chunk_id": "b2abc5167a03debd56390ba3",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "L9_availability_otherpara",
+   "clause_ref": "Article 09",
+   "clause": "Article 09 : Engagements du Salarié\nTout manquement à ces engagements met fin au contrat et peut donner lieu à une action en justice de l'Employeur.",
+   "article": "المادة 22 (Loi 90-11)\nArticle 22 : La durée légale du travail est de quarante-quatre (44) heures par semaine en cas de conditions de travail normales. Ces heures se répartissent sur au moins cinq jours complets.\nRègle : La durée légale du travail est fixée à 44 heures par semaine, réparties sur au moins cinq jours, en conditions de travail normales.",
+   "article_label": "المادة 22",
+   "chunk_id": "b2abc5167a03debd56390ba3",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "L9_availability_otherpara",
+   "clause_ref": "Article 09",
+   "clause": "Article 09 : Engagements du Salarié\nSignaler rapidement à l'Employeur toute modification de son état civil ou de son domicile.",
+   "article": "المادة 22 (Loi 90-11)\nArticle 22 : La durée légale du travail est de quarante-quatre (44) heures par semaine en cas de conditions de travail normales. Ces heures se répartissent sur au moins cinq jours complets.\nRègle : La durée légale du travail est fixée à 44 heures par semaine, réparties sur au moins cinq jours, en conditions de travail normales.",
+   "article_label": "المادة 22",
+   "chunk_id": "b2abc5167a03debd56390ba3",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "L9_availability_otherpara",
+   "clause_ref": "Article 09",
+   "clause": "Article 09 : Engagements du Salarié\nAgir avec probité et protéger la réputation de l'entreprise.\nParticiper aux actions de formation organisées par l'Employeur.",
+   "article": "المادة 22 (Loi 90-11)\nArticle 22 : La durée légale du travail est de quarante-quatre (44) heures par semaine en cas de conditions de travail normales. Ces heures se répartissent sur au moins cinq jours complets.\nRègle : La durée légale du travail est fixée à 44 heures par semaine, réparties sur au moins cinq jours, en conditions de travail normales.",
+   "article_label": "المادة 22",
+   "chunk_id": "b2abc5167a03debd56390ba3",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "L9_availability_otherpara",
+   "clause_ref": "Article 09",
+   "clause": "Article 09 : Engagements du Salarié\nParticiper aux actions de formation organisées par l'Employeur.\nAucun arrangement personnel avec la clientèle ou les partenaires de l'entreprise n'est permis au Salarié.",
+   "article": "المادة 22 (Loi 90-11)\nArticle 22 : La durée légale du travail est de quarante-quatre (44) heures par semaine en cas de conditions de travail normales. Ces heures se répartissent sur au moins cinq jours complets.\nRègle : La durée légale du travail est fixée à 44 heures par semaine, réparties sur au moins cinq jours, en conditions de travail normales.",
+   "article_label": "المادة 22",
+   "chunk_id": "b2abc5167a03debd56390ba3",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "L9_availability_otherpara",
+   "clause_ref": "Article 09",
+   "clause": "Article 09 : Engagements du Salarié\nTout manquement à ces engagements met fin au contrat et peut donner lieu à une action en justice de l'Employeur.",
+   "article": "المادة 22 (Loi 90-11)\nArticle 22 : La durée légale du travail est de quarante-quatre (44) heures par semaine en cas de conditions de travail normales. Ces heures se répartissent sur au moins cinq jours complets.\nRègle : La durée légale du travail est fixée à 44 heures par semaine, réparties sur au moins cinq jours, en conditions de travail normales.",
+   "article_label": "المادة 22",
+   "chunk_id": "b2abc5167a03debd56390ba3",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_confidentiality",
+   "clause_ref": "Article 10",
+   "clause": "Article 10 : Secret professionnel\nLe Salarié garde le secret sur ce qu'il apprend dans son travail, hormis ce que la loi ou ses supérieurs l'autorisent à divulguer.",
+   "article": "المادة 7 (Loi 90-11)\nArticle 7 : Les travailleurs, dans le cadre des relations de travail, s'engagent à : \n- exercer leurs fonctions avec tout le potentiel dont ils disposent, avec soin et assiduité, dans le cadre de l'organisation du travail établie par l'employeur ; \n- contribuer aux efforts de l'employeur visant à améliorer l'organisation et la productivité ; \n- exécuter les instructions données par l'autorité compétente désignée par l'employeur lors de l'exercice normal de ses pouvoirs de gestion ; \n- respecter les mesures de prévention en matière de santé et de sécurité établies par l'employeur conformément au législation et au règlement ; \n- accepter les types de surveillance médicale interne et externe que l'employeur peut entreprendre, dans le cadre de la médecine du travail ou du contrôle de l'assiduité ; \n- participer aux activités de formation, d'amélioration des compétences et de mise à jour des connaissances organisées par l'employeur dans le cadre de l'amélioration de la gestion ou de l'efficacité de l'organisation, ou dans l'optique d'améliorer la prévention en matière de santé et de sécurité ; \n- ne pas avoir, directement ou indirectement, d'intérêts dans une entreprise ou société concurrente, cliente ou sous-traitante, sauf s'il existe un accord avec l'employeur, et ne pas concurrencer l'employeur dans le domaine de son activité ; \n- ne pas divulguer les informations professionnelles concernant les techniques, les technologies, les méthodes de fabrication et les modes d'organisation, et en général, ne pas révéler le contenu des documents internes de l'organisation employeur, sauf si la loi l'exige ou si l'autorité compétente l'exige ; \n- respecter les obligations découlant du contrat de travail.\nChapitre III\nRelations de travail individuelles\nArticle premier\nDispositions générales\nRègle : Les travailleurs doivent respecter les obligations liées à leur poste de travail, suivre les instructions de l'employeur, participer aux efforts d'amélioration, respecter les règles de santé et de sécurité, ne pas concurrencer l'employeur, et ne pas divulguer les informations confidentielles.",
+   "article_label": "المادة 7",
+   "chunk_id": "39cde35c06db6dd2ce93fac5",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_confidentiality",
+   "clause_ref": "Article 10",
+   "clause": "Article 10 : Secret professionnel\nLe Salarié garde le secret sur ce qu'il apprend dans son travail, hormis ce que la loi ou ses supérieurs l'autorisent à divulguer.",
+   "article": "المادة 53 (Loi 90-11)\nArticle 53 : Le travailleur ne peut percevoir le salaire d'une période durant laquelle il n'a pas travaillé, quel que soit sa position dans l'ordre hiérarchique, sauf dans les cas expressément prévus par la loi ou le règlement, sans préjudice des mesures disciplinaires prévues par le règlement intérieur.\nRègle : Le travailleur ne peut pas être payé pour une période où il n'a pas travaillé, sauf dispositions légales ou réglementaires expressément prévues.",
+   "article_label": "المادة 53",
+   "chunk_id": "fe9d87e9d416f50f334101fe",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_confidentiality",
+   "clause_ref": "Article 10",
+   "clause": "Article 10 : Secret professionnel\nLe Salarié garde le secret sur ce qu'il apprend dans son travail, hormis ce que la loi ou ses supérieurs l'autorisent à divulguer.",
+   "article": "المادة 17 (Loi 90-11)\nArticle 17 : Sont nuls et sans effet toutes dispositions prévues dans les conventions ou accords collectifs ou dans le contrat de travail qui auraient pour objet de créer une discrimination entre les travailleurs, quel que soit leur type, dans le domaine de l'emploi, des salaires ou des conditions de travail, sur la base de l'âge, du sexe, de la situation sociale, de l'origine, de la parenté, des convictions politiques, ou de l'appartenance ou non à un syndicat.\nRègle : Les dispositions discriminatoires dans les contrats de travail ou accords collectifs sont nulles et sans effet.",
+   "article_label": "المادة 17",
+   "chunk_id": "450cf64f45629b8830be7a1c",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_confidentiality",
+   "clause_ref": "Article 10",
+   "clause": "Article 10 : Secret professionnel\nSont notamment couverts les renseignements sur les clients, les prestataires et les partenaires, ainsi que les codes d'accès et les documents internes.\nPeu importe que l'information ait été donnée par écrit ou de vive voix ; sa transmission ne donne au Salarié aucun droit dessus.",
+   "article": "المادة 7 (Loi 90-11)\nArticle 7 : Les travailleurs, dans le cadre des relations de travail, s'engagent à : \n- exercer leurs fonctions avec tout le potentiel dont ils disposent, avec soin et assiduité, dans le cadre de l'organisation du travail établie par l'employeur ; \n- contribuer aux efforts de l'employeur visant à améliorer l'organisation et la productivité ; \n- exécuter les instructions données par l'autorité compétente désignée par l'employeur lors de l'exercice normal de ses pouvoirs de gestion ; \n- respecter les mesures de prévention en matière de santé et de sécurité établies par l'employeur conformément au législation et au règlement ; \n- accepter les types de surveillance médicale interne et externe que l'employeur peut entreprendre, dans le cadre de la médecine du travail ou du contrôle de l'assiduité ; \n- participer aux activités de formation, d'amélioration des compétences et de mise à jour des connaissances organisées par l'employeur dans le cadre de l'amélioration de la gestion ou de l'efficacité de l'organisation, ou dans l'optique d'améliorer la prévention en matière de santé et de sécurité ; \n- ne pas avoir, directement ou indirectement, d'intérêts dans une entreprise ou société concurrente, cliente ou sous-traitante, sauf s'il existe un accord avec l'employeur, et ne pas concurrencer l'employeur dans le domaine de son activité ; \n- ne pas divulguer les informations professionnelles concernant les techniques, les technologies, les méthodes de fabrication et les modes d'organisation, et en général, ne pas révéler le contenu des documents internes de l'organisation employeur, sauf si la loi l'exige ou si l'autorité compétente l'exige ; \n- respecter les obligations découlant du contrat de travail.\nChapitre III\nRelations de travail individuelles\nArticle premier\nDispositions générales\nRègle : Les travailleurs doivent respecter les obligations liées à leur poste de travail, suivre les instructions de l'employeur, participer aux efforts d'amélioration, respecter les règles de santé et de sécurité, ne pas concurrencer l'employeur, et ne pas divulguer les informations confidentielles.",
+   "article_label": "المادة 7",
+   "chunk_id": "39cde35c06db6dd2ce93fac5",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_confidentiality",
+   "clause_ref": "Article 10",
+   "clause": "Article 10 : Secret professionnel\nSont notamment couverts les renseignements sur les clients, les prestataires et les partenaires, ainsi que les codes d'accès et les documents internes.\nPeu importe que l'information ait été donnée par écrit ou de vive voix ; sa transmission ne donne au Salarié aucun droit dessus.",
+   "article": "المادة 119 (Loi 90-11)\nArticle 119 : Les employeurs doivent faire connaître à tous les accords collectifs auxquels ils sont parties auprès des groupes de travailleurs concernés. Une copie des accords collectifs est toujours mise à la disposition des travailleurs et placée en un endroit visible dans chaque lieu de travail.\n\nDeuxième alinéa\nContenu des accords collectifs\nRègle : Les employeurs doivent informer les travailleurs des accords collectifs auxquels ils sont parties et en mettre une copie visible dans chaque lieu de travail.",
+   "article_label": "المادة 119",
+   "chunk_id": "1934f6ee14f27a8622a5f932",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_confidentiality",
+   "clause_ref": "Article 10",
+   "clause": "Article 10 : Secret professionnel\nSont notamment couverts les renseignements sur les clients, les prestataires et les partenaires, ainsi que les codes d'accès et les documents internes.\nPeu importe que l'information ait été donnée par écrit ou de vive voix ; sa transmission ne donne au Salarié aucun droit dessus.",
+   "article": "المادة 2 (Loi 90-11)\nArticle 2 : Sont considérés comme travailleurs salariés, au sens de la présente loi, tous les individus qui exercent un travail manuel ou intellectuel contre rémunération, dans le cadre d'un organisme, au profit d'une autre personne, physique ou morale, publique ou privée, appelée le «mployeur».\nRègle : Définition des travailleurs salariés : toute personne exerçant un travail manuel ou intellectuel contre rémunération, au profit d'un employeur.",
+   "article_label": "المادة 2",
+   "chunk_id": "282187778731e3df9e4c5641",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_confidentiality",
+   "clause_ref": "Article 10",
+   "clause": "Article 10 : Secret professionnel\nPeu importe que l'information ait été donnée par écrit ou de vive voix ; sa transmission ne donne au Salarié aucun droit dessus.",
+   "article": "المادة 7 (Loi 90-11)\nArticle 7 : Les travailleurs, dans le cadre des relations de travail, s'engagent à : \n- exercer leurs fonctions avec tout le potentiel dont ils disposent, avec soin et assiduité, dans le cadre de l'organisation du travail établie par l'employeur ; \n- contribuer aux efforts de l'employeur visant à améliorer l'organisation et la productivité ; \n- exécuter les instructions données par l'autorité compétente désignée par l'employeur lors de l'exercice normal de ses pouvoirs de gestion ; \n- respecter les mesures de prévention en matière de santé et de sécurité établies par l'employeur conformément au législation et au règlement ; \n- accepter les types de surveillance médicale interne et externe que l'employeur peut entreprendre, dans le cadre de la médecine du travail ou du contrôle de l'assiduité ; \n- participer aux activités de formation, d'amélioration des compétences et de mise à jour des connaissances organisées par l'employeur dans le cadre de l'amélioration de la gestion ou de l'efficacité de l'organisation, ou dans l'optique d'améliorer la prévention en matière de santé et de sécurité ; \n- ne pas avoir, directement ou indirectement, d'intérêts dans une entreprise ou société concurrente, cliente ou sous-traitante, sauf s'il existe un accord avec l'employeur, et ne pas concurrencer l'employeur dans le domaine de son activité ; \n- ne pas divulguer les informations professionnelles concernant les techniques, les technologies, les méthodes de fabrication et les modes d'organisation, et en général, ne pas révéler le contenu des documents internes de l'organisation employeur, sauf si la loi l'exige ou si l'autorité compétente l'exige ; \n- respecter les obligations découlant du contrat de travail.\nChapitre III\nRelations de travail individuelles\nArticle premier\nDispositions générales\nRègle : Les travailleurs doivent respecter les obligations liées à leur poste de travail, suivre les instructions de l'employeur, participer aux efforts d'amélioration, respecter les règles de santé et de sécurité, ne pas concurrencer l'employeur, et ne pas divulguer les informations confidentielles.",
+   "article_label": "المادة 7",
+   "chunk_id": "39cde35c06db6dd2ce93fac5",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_confidentiality",
+   "clause_ref": "Article 10",
+   "clause": "Article 10 : Secret professionnel\nPeu importe que l'information ait été donnée par écrit ou de vive voix ; sa transmission ne donne au Salarié aucun droit dessus.",
+   "article": "المادة 119 (Loi 90-11)\nArticle 119 : Les employeurs doivent faire connaître à tous les accords collectifs auxquels ils sont parties auprès des groupes de travailleurs concernés. Une copie des accords collectifs est toujours mise à la disposition des travailleurs et placée en un endroit visible dans chaque lieu de travail.\n\nDeuxième alinéa\nContenu des accords collectifs\nRègle : Les employeurs doivent informer les travailleurs des accords collectifs auxquels ils sont parties et en mettre une copie visible dans chaque lieu de travail.",
+   "article_label": "المادة 119",
+   "chunk_id": "1934f6ee14f27a8622a5f932",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_confidentiality",
+   "clause_ref": "Article 10",
+   "clause": "Article 10 : Secret professionnel\nPeu importe que l'information ait été donnée par écrit ou de vive voix ; sa transmission ne donne au Salarié aucun droit dessus.",
+   "article": "المادة 67 (Loi 90-11)\nArticle 67 : L'employeur délivre au travailleur, à la fin de la relation de travail, un certificat de travail indiquant la date d'embauche, la date de fin de la relation de travail ainsi que les postes occupés et les périodes correspondantes. La délivrance du certificat de travail ne donne lieu à aucune perte des droits et obligations de l'employeur et du travailleur découlant du contrat de travail ou des contrats de formation, sauf si les deux parties conviennent par écrit du contraire.\nRègle : À la fin de la relation de travail, l'employeur doit délivrer un certificat de travail détaillé, sans que cela entraîne la perte des droits et obligations contractuels, sauf accord écrit contraire.",
+   "article_label": "المادة 67",
+   "chunk_id": "4d2454b0110019d41e47c9ff",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_jurisdiction",
+   "clause_ref": "Article 17",
+   "clause": "Article 17 : Litiges\nLes parties cherchent d'abord une solution amiable à tout différend né du contrat.",
+   "article": "المادة 128 (Loi 90-11)\nArticle 128 : Les personnes liées par une convention collective peuvent introduire toute action tendant à l'exécution des obligations contractuelles, sans préjudice des dommages-intérêts qu'elles pourraient réclamer en raison de la violation de ladite convention.\nRègle : Les parties à une convention collective peuvent demander l'exécution des obligations contractuelles et obtenir des dommages-intérêts en cas de violation.",
+   "article_label": "المادة 128",
+   "chunk_id": "42af40a734337a6969f90580",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_jurisdiction",
+   "clause_ref": "Article 17",
+   "clause": "Article 17 : Litiges\nLes parties cherchent d'abord une solution amiable à tout différend né du contrat.",
+   "article": "المادة 20 (Loi 90-11)\nArticle 20 : L'un des deux parties peut résilier à tout moment la relation de travail pendant la période d'essai, sans compensation et sans avertissement préalable.\nRègle : Les parties peuvent résilier le contrat de travail pendant la période d'essai sans compensation ni avertissement.",
+   "article_label": "المادة 20",
+   "chunk_id": "7b1930096b3438282484e429",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_jurisdiction",
+   "clause_ref": "Article 17",
+   "clause": "Article 17 : Litiges\nLes parties cherchent d'abord une solution amiable à tout différend né du contrat.",
+   "article": "المادة 11 (Loi 90-11)\nArticle 11 : Le contrat est considéré comme conclu à durée indéterminée, sauf stipulation écrite contraire.\nEn cas d'absence d'un contrat de travail écrit, il est supposé que la relation de travail est à durée indéterminée.\nRègle : Un contrat de travail est à durée indéterminée sauf stipulation écrite contraire ou absence de contrat écrit.",
+   "article_label": "المادة 11",
+   "chunk_id": "f3026ca0f1ef2bd40f6761bb",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_jurisdiction",
+   "clause_ref": "Article 17",
+   "clause": "Article 17 : Litiges\nLes parties cherchent d'abord une solution amiable à tout différend né du contrat.",
+   "article": "المادة 123 (Loi 90-11)\nArticle 123 : Le négociation des conventions collectives s'effectue à la demande de l'un des deux parties mentionnées à l'article 114 ci-dessus, et est menée par des commissions égales en membres pour la négociation, composées d'un nombre égal de représentants syndicaux des travailleurs et d'un nombre de salariés désignés par ceux qui les représentent. Chacune des deux parties à la négociation est seule compétente pour désigner ses représentants.\nRègle : La négociation des conventions collectives est initiée par l'un des deux parties définis à l'article 114 et menée par des commissions égales en représentants syndicaux et employeurs.",
+   "article_label": "المادة 123",
+   "chunk_id": "77526ff2f990d0376f63dcea",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_jurisdiction",
+   "clause_ref": "Article 17",
+   "clause": "Article 17 : Litiges\nLes parties cherchent d'abord une solution amiable à tout différend né du contrat.",
+   "article": "المادة 129 (Loi 90-11)\nArticle 129 : Les organisations syndicales des travailleurs ou des employeurs, liées par une convention collective, peuvent agir devant la justice, au profit de leurs membres, toutes les actions découlant de cette cause. Elles peuvent également introduire une action au profit de leurs membres visant à obtenir l'exécution des obligations contractuelles.\nRègle : Les syndicats peuvent agir en justice au nom de leurs membres pour faire exécuter les obligations issues d'une convention collective.",
+   "article_label": "المادة 129",
+   "chunk_id": "ed04926e6bcc6e5e878088c1",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_jurisdiction",
+   "clause_ref": "Article 17",
+   "clause": "Article 17 : Litiges\nLes parties cherchent d'abord une solution amiable à tout différend né du contrat.",
+   "article": "المادة 126 (Loi 90-11)\nArticle 126 : Le parti au négociation collective ou le parti le plus pressé d'eux présente l'entente collective dès sa conclusion, à des fins de dépôt uniquement, à l'inspection du travail et au greffe du tribunal situés aux endroits suivants : - Au siège de l'entité employeur, s'il s'agit d'une convention collective d'entreprise, - Au siège de la commune si son champ d'application se limite aux limites de la commune, - Au siège de la wilaya lorsqu'elle s'étend sur la wilaya ou sur plusieurs communes de la même wilaya, - Et à la ville d'Alger concernant les conventions collectives communes entre wilayas ou entre branches, ou nationales.\nRègle : Les conventions collectives doivent être déposées dans les délais et lieux prescrits pour leur enregistrement.",
+   "article_label": "المادة 126",
+   "chunk_id": "f81b3028ee61209b93f4c186",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_restitution",
+   "clause_ref": "Article 18",
+   "clause": "Article 18 : Documents de l'entreprise\nLes documents, supports et travaux produits par le Salarié pour l'entreprise appartiennent à l'Employeur.",
+   "article": "المادة 7 (Loi 90-11)\nArticle 7 : Les travailleurs, dans le cadre des relations de travail, s'engagent à : \n- exercer leurs fonctions avec tout le potentiel dont ils disposent, avec soin et assiduité, dans le cadre de l'organisation du travail établie par l'employeur ; \n- contribuer aux efforts de l'employeur visant à améliorer l'organisation et la productivité ; \n- exécuter les instructions données par l'autorité compétente désignée par l'employeur lors de l'exercice normal de ses pouvoirs de gestion ; \n- respecter les mesures de prévention en matière de santé et de sécurité établies par l'employeur conformément au législation et au règlement ; \n- accepter les types de surveillance médicale interne et externe que l'employeur peut entreprendre, dans le cadre de la médecine du travail ou du contrôle de l'assiduité ; \n- participer aux activités de formation, d'amélioration des compétences et de mise à jour des connaissances organisées par l'employeur dans le cadre de l'amélioration de la gestion ou de l'efficacité de l'organisation, ou dans l'optique d'améliorer la prévention en matière de santé et de sécurité ; \n- ne pas avoir, directement ou indirectement, d'intérêts dans une entreprise ou société concurrente, cliente ou sous-traitante, sauf s'il existe un accord avec l'employeur, et ne pas concurrencer l'employeur dans le domaine de son activité ; \n- ne pas divulguer les informations professionnelles concernant les techniques, les technologies, les méthodes de fabrication et les modes d'organisation, et en général, ne pas révéler le contenu des documents internes de l'organisation employeur, sauf si la loi l'exige ou si l'autorité compétente l'exige ; \n- respecter les obligations découlant du contrat de travail.\nChapitre III\nRelations de travail individuelles\nArticle premier\nDispositions générales\nRègle : Les travailleurs doivent respecter les obligations liées à leur poste de travail, suivre les instructions de l'employeur, participer aux efforts d'amélioration, respecter les règles de santé et de sécurité, ne pas concurrencer l'employeur, et ne pas divulguer les informations confidentielles.",
+   "article_label": "المادة 7",
+   "chunk_id": "39cde35c06db6dd2ce93fac5",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_restitution",
+   "clause_ref": "Article 18",
+   "clause": "Article 18 : Documents de l'entreprise\nLes documents, supports et travaux produits par le Salarié pour l'entreprise appartiennent à l'Employeur.",
+   "article": "المادة 67 (Loi 90-11)\nArticle 67 : L'employeur délivre au travailleur, à la fin de la relation de travail, un certificat de travail indiquant la date d'embauche, la date de fin de la relation de travail ainsi que les postes occupés et les périodes correspondantes. La délivrance du certificat de travail ne donne lieu à aucune perte des droits et obligations de l'employeur et du travailleur découlant du contrat de travail ou des contrats de formation, sauf si les deux parties conviennent par écrit du contraire.\nRègle : À la fin de la relation de travail, l'employeur doit délivrer un certificat de travail détaillé, sans que cela entraîne la perte des droits et obligations contractuels, sauf accord écrit contraire.",
+   "article_label": "المادة 67",
+   "chunk_id": "4d2454b0110019d41e47c9ff",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_restitution",
+   "clause_ref": "Article 18",
+   "clause": "Article 18 : Documents de l'entreprise\nLes documents, supports et travaux produits par le Salarié pour l'entreprise appartiennent à l'Employeur.",
+   "article": "المادة 2 (Loi 90-11)\nArticle 2 : Sont considérés comme travailleurs salariés, au sens de la présente loi, tous les individus qui exercent un travail manuel ou intellectuel contre rémunération, dans le cadre d'un organisme, au profit d'une autre personne, physique ou morale, publique ou privée, appelée le «mployeur».\nRègle : Définition des travailleurs salariés : toute personne exerçant un travail manuel ou intellectuel contre rémunération, au profit d'un employeur.",
+   "article_label": "المادة 2",
+   "chunk_id": "282187778731e3df9e4c5641",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_restitution",
+   "clause_ref": "Article 18",
+   "clause": "Article 18 : Documents de l'entreprise\nIls sont rendus, copies comprises, sur simple demande ou au départ du Salarié.",
+   "article": "المادة 80 (Loi 90-11)\nArticle 80 : Le travailleur a le droit à un salaire en échange du travail accompli, et il perçoit ainsi un salaire ou un revenu proportionné aux résultats du travail.\nRègle : Le travailleur a droit à un salaire proportionné au travail accompli.",
+   "article_label": "المادة 80",
+   "chunk_id": "ecaf643b849104cf78ee59cd",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_restitution",
+   "clause_ref": "Article 18",
+   "clause": "Article 18 : Documents de l'entreprise\nIls sont rendus, copies comprises, sur simple demande ou au départ du Salarié.",
+   "article": "المادة 65 (Loi 90-11)\nArticle 65 : Les travailleurs mentionnés à l'article 64 ci-dessus sont réintégrés légalement dans leurs postes de travail ou dans des postes à rémunération équivalente, après l'expiration des périodes ayant entraîné la suspension de la relation de travail.\n\nTroisième alinéa\n\nFin de la relation de travail\nRègle : Les travailleurs suspendus en raison des périodes mentionnées à l'article 64 doivent être réintégrés dans leurs postes ou dans des postes équivalents après l'expiration de ces périodes.",
+   "article_label": "المادة 65",
+   "chunk_id": "6ea4f75daecbea1c07829599",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_restitution",
+   "clause_ref": "Article 18",
+   "clause": "Article 18 : Documents de l'entreprise\nIls sont rendus, copies comprises, sur simple demande ou au départ du Salarié.",
+   "article": "المادة 67 (Loi 90-11)\nArticle 67 : L'employeur délivre au travailleur, à la fin de la relation de travail, un certificat de travail indiquant la date d'embauche, la date de fin de la relation de travail ainsi que les postes occupés et les périodes correspondantes. La délivrance du certificat de travail ne donne lieu à aucune perte des droits et obligations de l'employeur et du travailleur découlant du contrat de travail ou des contrats de formation, sauf si les deux parties conviennent par écrit du contraire.\nRègle : À la fin de la relation de travail, l'employeur doit délivrer un certificat de travail détaillé, sans que cela entraîne la perte des droits et obligations contractuels, sauf accord écrit contraire.",
+   "article_label": "المادة 67",
+   "chunk_id": "4d2454b0110019d41e47c9ff",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_evaluation",
+   "clause_ref": "Article 03",
+   "clause": "Article 03 : Évaluation\nLa manière de servir, la productivité et la ponctualité du Salarié sont appréciées périodiquement.",
+   "article": "المادة 82 (Loi 90-11)\nArticle 82 : L'expression « salaire proportionné aux résultats » signifie le salaire selon la productivité, notamment le travail à la tâche ou à la pièce, ou le travail à la part ou selon le nombre des travaux.\nRègle : Le salaire doit être proportionné aux résultats du travail, notamment par le travail à la tâche, à la pièce ou selon le nombre des travaux.",
+   "article_label": "المادة 82",
+   "chunk_id": "6c16c793a5a02416cb9ccd81",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_evaluation",
+   "clause_ref": "Article 03",
+   "clause": "Article 03 : Évaluation\nLa manière de servir, la productivité et la ponctualité du Salarié sont appréciées périodiquement.",
+   "article": "المادة 80 (Loi 90-11)\nArticle 80 : Le travailleur a le droit à un salaire en échange du travail accompli, et il perçoit ainsi un salaire ou un revenu proportionné aux résultats du travail.\nRègle : Le travailleur a droit à un salaire proportionné au travail accompli.",
+   "article_label": "المادة 80",
+   "chunk_id": "ecaf643b849104cf78ee59cd",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_evaluation",
+   "clause_ref": "Article 03",
+   "clause": "Article 03 : Évaluation\nLa manière de servir, la productivité et la ponctualité du Salarié sont appréciées périodiquement.",
+   "article": "المادة 90 (Loi 90-11)\nArticle 90 : Les salaires dus au salarié ne peuvent être contestés, ni saisis ou déduits pour quelque motif que ce soit, afin de ne pas nuire aux travailleurs qui en ont droit.\n\nChapitre V\nParticipation des travailleurs\nSection première\nOrganes de participation\nRègle : Les salaires dus au salarié ne peuvent être contestés, saisis ou déduits pour quelque motif que ce soit.",
+   "article_label": "المادة 90",
+   "chunk_id": "6c82b3f64664d94abda41971",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_evaluation",
+   "clause_ref": "Article 03",
+   "clause": "Article 03 : Évaluation\nLa manière de servir, la productivité et la ponctualité du Salarié sont appréciées périodiquement.",
+   "article": "المادة 82 (Loi 90-11)\nArticle 82 : L'expression « salaire proportionné aux résultats » signifie le salaire selon la productivité, notamment le travail à la tâche ou à la pièce, ou le travail à la part ou selon le nombre des travaux.\nRègle : Le salaire doit être proportionné aux résultats du travail, notamment par le travail à la tâche, à la pièce ou selon le nombre des travaux.",
+   "article_label": "المادة 82",
+   "chunk_id": "6c16c793a5a02416cb9ccd81",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_evaluation",
+   "clause_ref": "Article 03",
+   "clause": "Article 03 : Évaluation\nLa manière de servir, la productivité et la ponctualité du Salarié sont appréciées périodiquement.",
+   "article": "المادة 94 (Loi 90-11)\nArticle 94 : La commission de participation a les pouvoirs suivants : \n1 - Recevoir les informations transmises par l'employeur au moins une fois tous les trois mois relatives à : \n- le développement de la production des biens et services, des ventes et de la productivité du travail, \n- l'évolution du nombre d'employés et de la structure du travail, \n- le taux d'absentéisme, les accidents du travail et les maladies professionnelles, \n- l'application du règlement intérieur. \n2 - Contrôler l'exécution des dispositions applicables dans le domaine du travail, de la santé et de la sécurité, ainsi que des dispositions relatives à la sécurité sociale. \n3 - Entreprendre toute action appropriée en cas de non-respect des dispositions légales et réglementaires relatives à la santé, à la sécurité et à la médecine du travail. \n4 - Donner son avis avant que l'employeur n'applique les décisions relatives aux points suivants : \nle plan annuel et les mesures à exécuter \n- l'organisation du travail, les normes de travail, les méthodes d'incitation, la surveillance du travail, l'horaires de travail), \n- les projets de restructuration du travail (réduction de la durée du travail, redistribution des travailleurs, diminution de leur nombre), \n- les programmes de formation professionnelle, la détermination des connaissances, l'amélioration du niveau et la qualification, \n- les modèles de contrats de travail, de formation et de qualification, \n- le règlement intérieur de l'entité employeur. \nLes avis doivent être donnés au plus tard quinze (15) jours après la présentation par l'employeur des motifs, et en cas de désaccord concernant le règlement intérieur, l'inspecteur du travail doit être informé obligatoirement. \nPremier Chaoual 1410 de l'hégire \n5 - Gérer les services sociaux de l'entité employeur ; si la gestion des services sociaux est confiée à l'employeur après son accord, un accord conclu entre la commission de participation et l'employeur détermine les conditions et modalités de son exercice et de sa surveillance. \n6 - Accéder aux documents financiers de l'entité employeur : les recettes, les comptes d'exploitation, les comptes de résultat. \n7 - Informer régulièrement les travailleurs des questions traitées, à l'exception des questions liées aux méthodes de fabrication, aux relations avec des tiers, ainsi que des questions soumises au secret et à la confidentialité.\nRègle : La commission de participation a le droit de recevoir des informations trimestrielles de l'employeur sur la production, la structure du travail, la sécurité, et doit donner son avis avant l'application de décisions importantes, avec un délai maximum de 15 jours.",
+   "article_label": "المادة 94",
+   "chunk_id": "c14795d722494cd78e307e0a",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_evaluation",
+   "clause_ref": "Article 03",
+   "clause": "Article 03 : Évaluation\nLa manière de servir, la productivité et la ponctualité du Salarié sont appréciées périodiquement.",
+   "article": "المادة 110 (Loi 90-11)\nArticle 110 : La commission de participation organise ses activités dans le cadre d'expertises indépendantes des employeurs.\nPremier Choual 1410 de l'hégire\nRègle : La commission de participation doit organiser ses activités dans le cadre d'expertises indépendantes des employeurs.",
+   "article_label": "المادة 110",
+   "chunk_id": "0b94b803501a6e45ad4c96ad",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_hygiene",
+   "clause_ref": "Article 08",
+   "clause": "Article 08 : Sécurité au travail\nLe Salarié applique les consignes d'hygiène, de sécurité et de discipline en vigueur dans l'entreprise et passe les examens prévus par la médecine du travail.",
+   "article": "المادة 7 (Loi 90-11)\nArticle 7 : Les travailleurs, dans le cadre des relations de travail, s'engagent à : \n- exercer leurs fonctions avec tout le potentiel dont ils disposent, avec soin et assiduité, dans le cadre de l'organisation du travail établie par l'employeur ; \n- contribuer aux efforts de l'employeur visant à améliorer l'organisation et la productivité ; \n- exécuter les instructions données par l'autorité compétente désignée par l'employeur lors de l'exercice normal de ses pouvoirs de gestion ; \n- respecter les mesures de prévention en matière de santé et de sécurité établies par l'employeur conformément au législation et au règlement ; \n- accepter les types de surveillance médicale interne et externe que l'employeur peut entreprendre, dans le cadre de la médecine du travail ou du contrôle de l'assiduité ; \n- participer aux activités de formation, d'amélioration des compétences et de mise à jour des connaissances organisées par l'employeur dans le cadre de l'amélioration de la gestion ou de l'efficacité de l'organisation, ou dans l'optique d'améliorer la prévention en matière de santé et de sécurité ; \n- ne pas avoir, directement ou indirectement, d'intérêts dans une entreprise ou société concurrente, cliente ou sous-traitante, sauf s'il existe un accord avec l'employeur, et ne pas concurrencer l'employeur dans le domaine de son activité ; \n- ne pas divulguer les informations professionnelles concernant les techniques, les technologies, les méthodes de fabrication et les modes d'organisation, et en général, ne pas révéler le contenu des documents internes de l'organisation employeur, sauf si la loi l'exige ou si l'autorité compétente l'exige ; \n- respecter les obligations découlant du contrat de travail.\nChapitre III\nRelations de travail individuelles\nArticle premier\nDispositions générales\nRègle : Les travailleurs doivent respecter les obligations liées à leur poste de travail, suivre les instructions de l'employeur, participer aux efforts d'amélioration, respecter les règles de santé et de sécurité, ne pas concurrencer l'employeur, et ne pas divulguer les informations confidentielles.",
+   "article_label": "المادة 7",
+   "chunk_id": "39cde35c06db6dd2ce93fac5",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_hygiene",
+   "clause_ref": "Article 08",
+   "clause": "Article 08 : Sécurité au travail\nLe Salarié applique les consignes d'hygiène, de sécurité et de discipline en vigueur dans l'entreprise et passe les examens prévus par la médecine du travail.",
+   "article": "المادة 77 (Loi 90-11)\nArticle 77 : Le règlement intérieur est un document écrit dans lequel l'employeur détermine, obligatoirement, les règles relatives à l'organisation technique du travail, à la prévention sanitaire, à la sécurité et à la discipline. Le règlement intérieur, dans le domaine disciplinaire, détermine la nature des fautes professionnelles, les degrés des sanctions correspondantes et les procédures d'exécution.\nRègle : L'employeur doit rédiger un règlement intérieur qui définit les règles d'organisation du travail, de sécurité, de santé et de discipline, y compris les fautes professionnelles et les sanctions applicables.",
+   "article_label": "المادة 77",
+   "chunk_id": "a3c567791c49604c5c600ed0",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_hygiene",
+   "clause_ref": "Article 08",
+   "clause": "Article 08 : Sécurité au travail\nLe Salarié applique les consignes d'hygiène, de sécurité et de discipline en vigueur dans l'entreprise et passe les examens prévus par la médecine du travail.",
+   "article": "المادة 6 (Loi 90-11)\nArticle 6 : Les travailleurs ont également droit, dans le cadre de la relation de travail, aux éléments suivants : \n- l'emploi effectif,\n- le respect de leur sécurité physique et morale ainsi que de leur dignité,\n- la protection contre toute discrimination dans l'attribution d'un poste de travail autre que celui fondé sur leurs compétences et mérites,\n- la formation professionnelle et la promotion au travail,\n- le paiement régulier du salaire dû,\n- les services sociaux,\n- toutes les avantages liés intrinsèquement au contrat de travail.\nJournal Officiel de la République Algérienne / Numéro 17\n563\nArticle 2\nDevoirs des travailleurs\nRègle : Les travailleurs ont droit à l'emploi effectif, au respect de leur dignité, à l'absence de discrimination, à la formation professionnelle, au paiement régulier du salaire, aux services sociaux et aux avantages contractuels.",
+   "article_label": "المادة 6",
+   "chunk_id": "041349e5832be584c4f7bb17",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_training_fidelity",
+   "clause_ref": "Article 16",
+   "clause": "Article 16 : Formation\nUne convention de fidélité signée par les deux parties précède toute formation suivie par le Salarié et en fixe le financement.",
+   "article": "المادة 57 (Loi 90-11)\nArticle 57 : Tout employeur est tenu de mener des activités relatives à la formation et à l'amélioration du niveau au profit des travailleurs, selon un programme soumis à la commission de participation pour exprimer son avis. Il doit également, dans le cadre de la législation en vigueur, organiser des activités relatives à la professionnalisation afin de permettre aux jeunes d'acquérir des connaissances théoriques et pratiques nécessaires à l'exercice d'une profession donnée.\nRègle : Les employeurs doivent organiser des formations et activités de professionnalisation pour les travailleurs et les jeunes, conformément à la législation en vigueur.",
+   "article_label": "المادة 57",
+   "chunk_id": "d2625eed27b5e128bb197fbf",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_training_fidelity",
+   "clause_ref": "Article 16",
+   "clause": "Article 16 : Formation\nUne convention de fidélité signée par les deux parties précède toute formation suivie par le Salarié et en fixe le financement.",
+   "article": "المادة 59 (Loi 90-11)\nArticle 59 : Lemployeur peut demander aux ouvriers, dont les qualifications ou les compétences le permettent, de contribuer activement aux travaux de formation et d'amélioration du niveau, qu'il organise.\nRègle : L'employeur peut demander aux travailleurs qualifiés de participer aux activités de formation et d'amélioration du niveau.",
+   "article_label": "المادة 59",
+   "chunk_id": "48d034c0d0b53c0eb237b31c",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_training_fidelity",
+   "clause_ref": "Article 16",
+   "clause": "Article 16 : Formation\nUne convention de fidélité signée par les deux parties précède toute formation suivie par le Salarié et en fixe le financement.",
+   "article": "المادة 58 (Loi 90-11)\nArticle 58 : Il est obligatoire pour chaque ouvrier de suivre les cours ou les formations ou les activités de formation organisées par l'employeur dans le but de renouveler les connaissances générales, professionnelles et techniques.\nRègle : Les ouvriers doivent suivre les formations organisées par l'employeur pour renouveler leurs connaissances générales, professionnelles et techniques.",
+   "article_label": "المادة 58",
+   "chunk_id": "e95f1e582027135c191eaa04",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_data_wrong_law",
+   "clause_ref": "Article 21",
+   "clause": "Article 21 : Loi 18-07\nLe Salarié fournit à l'Employeur, ou l'autorise à recueillir, les données personnelles utiles à la gestion du personnel, à la paie, aux déclarations sociales et fiscales, à la sécurité des locaux et aux abonnements téléphoniques.",
+   "article": "المادة 114 (Loi 90-11)\nArticle 114 : La convention collective est un accord écrit qui stipule les conditions d'embauche et de travail relatives à une ou plusieurs catégories professionnelles. Elle est conclue au sein d'une même entreprise entre l'employeur et les représentants syndicaux des travailleurs. Elle peut également être conclue entre un groupe d'employeurs ou un organisme ou plusieurs organisations syndicales représentatives des employeurs, d'une part, et un organisme ou plusieurs organisations syndicales représentatives des travailleurs, d'autre part. Les conditions de représentativité des parties contractantes dans le cadre des négociations sont déterminées par la loi relative aux modalités de l'exercice du droit syndical.\nRègle : La convention collective est un accord écrit entre employeurs et représentants syndicaux des travailleurs, régissant les conditions d'embauche et de travail pour une ou plusieurs catégories professionnelles.",
+   "article_label": "المادة 114",
+   "chunk_id": "5f8470501eb67d14ea0eaabd",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_data_wrong_law",
+   "clause_ref": "Article 21",
+   "clause": "Article 21 : Loi 18-07\nLe Salarié fournit à l'Employeur, ou l'autorise à recueillir, les données personnelles utiles à la gestion du personnel, à la paie, aux déclarations sociales et fiscales, à la sécurité des locaux et aux abonnements téléphoniques.",
+   "article": "المادة 127 (Loi 90-11)\nArticle 127 : Les conventions collectives lient toutes les parties qui y ont souscrit ou y ont adhéré dès que les formalités prévues à l'article précédent sont accomplies.\nRègle : Les conventions collectives deviennent contraignantes dès l'accomplissement des formalités légales pour les parties signataires ou adhérentes.",
+   "article_label": "المادة 127",
+   "chunk_id": "33d5f562138a20ab3a4a139a",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_data_wrong_law",
+   "clause_ref": "Article 21",
+   "clause": "Article 21 : Loi 18-07\nLe Salarié fournit à l'Employeur, ou l'autorise à recueillir, les données personnelles utiles à la gestion du personnel, à la paie, aux déclarations sociales et fiscales, à la sécurité des locaux et aux abonnements téléphoniques.",
+   "article": "المادة 117 (Loi 90-11)\nArticle 117 : La convention collective est conclue pour une durée déterminée ou indéterminée.\nEn l'absence de dispositions contraires, la convention de durée déterminée reste en vigueur jusqu'à ce que les deux parties concluent une nouvelle convention.\nRègle : La convention collective peut être conclue pour une durée déterminée ou indéterminée et reste en vigueur jusqu'à la conclusion d'une nouvelle convention.",
+   "article_label": "المادة 117",
+   "chunk_id": "e77b16b2d0295458517a3cd1",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_data_wrong_law",
+   "clause_ref": "Article 21",
+   "clause": "Article 21 : Loi 18-07\nLe Salarié fournit à l'Employeur, ou l'autorise à recueillir, les données personnelles utiles à la gestion du personnel, à la paie, aux déclarations sociales et fiscales, à la sécurité des locaux et aux abonnements téléphoniques.",
+   "article": "المادة 7 (Loi 90-11)\nArticle 7 : Les travailleurs, dans le cadre des relations de travail, s'engagent à : \n- exercer leurs fonctions avec tout le potentiel dont ils disposent, avec soin et assiduité, dans le cadre de l'organisation du travail établie par l'employeur ; \n- contribuer aux efforts de l'employeur visant à améliorer l'organisation et la productivité ; \n- exécuter les instructions données par l'autorité compétente désignée par l'employeur lors de l'exercice normal de ses pouvoirs de gestion ; \n- respecter les mesures de prévention en matière de santé et de sécurité établies par l'employeur conformément au législation et au règlement ; \n- accepter les types de surveillance médicale interne et externe que l'employeur peut entreprendre, dans le cadre de la médecine du travail ou du contrôle de l'assiduité ; \n- participer aux activités de formation, d'amélioration des compétences et de mise à jour des connaissances organisées par l'employeur dans le cadre de l'amélioration de la gestion ou de l'efficacité de l'organisation, ou dans l'optique d'améliorer la prévention en matière de santé et de sécurité ; \n- ne pas avoir, directement ou indirectement, d'intérêts dans une entreprise ou société concurrente, cliente ou sous-traitante, sauf s'il existe un accord avec l'employeur, et ne pas concurrencer l'employeur dans le domaine de son activité ; \n- ne pas divulguer les informations professionnelles concernant les techniques, les technologies, les méthodes de fabrication et les modes d'organisation, et en général, ne pas révéler le contenu des documents internes de l'organisation employeur, sauf si la loi l'exige ou si l'autorité compétente l'exige ; \n- respecter les obligations découlant du contrat de travail.\nChapitre III\nRelations de travail individuelles\nArticle premier\nDispositions générales\nRègle : Les travailleurs doivent respecter les obligations liées à leur poste de travail, suivre les instructions de l'employeur, participer aux efforts d'amélioration, respecter les règles de santé et de sécurité, ne pas concurrencer l'employeur, et ne pas divulguer les informations confidentielles.",
+   "article_label": "المادة 7",
+   "chunk_id": "39cde35c06db6dd2ce93fac5",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_data_wrong_law",
+   "clause_ref": "Article 21",
+   "clause": "Article 21 : Loi 18-07\nLe Salarié fournit à l'Employeur, ou l'autorise à recueillir, les données personnelles utiles à la gestion du personnel, à la paie, aux déclarations sociales et fiscales, à la sécurité des locaux et aux abonnements téléphoniques.",
+   "article": "Art. 5 (Décret 26-01)\nArt. 5. — La direction de l'administration et des finances est chargée, notamment : — de définir et de mettre en œuvre une politique de recrutement, de promotion et de gestion des carrières ; — d'assurer la gestion du personnel, y compris les opérations relatives aux recrutements, aux salaires, à la gestion des carrières et des affaires sociales ; — d'élaborer les plans et les programmes de formation, de perfectionnement et de recyclage du personnel de l'école, d’assurer la bonne exécution et la gestion des budgets y afférents ; — de veiller à l'application et au respect de la législation et de la réglementation en vigueur relatives à la gestion du personnel ; — d'élaborer une stratégie financière alignée sur les objectifs de l'école ; — d'assurer la mise en œuvre d'un contrôle rigoureux des dépenses ; — d'assurer la gestion et le suivi administratif des opérations financières et de veiller à sa conformité à la réglementation en vigueur ; — d'assurer la gestion, l'entretien et la conservation des biens immeubles et meubles de l'école ; — d'effectuer les achats nécessaires pour assurer le bon fonctionnement de l'école ; — de veiller à la gestion intégrée des moyens généraux et logistiques en intégrant des solutions numériques pour la maintenance et la gestion des ressources.\nRègle : La direction de l'administration et des finances est chargée de la gestion du personnel, des salaires, et de l'application de la législation en vigueur.",
+   "article_label": "Art. 5",
+   "chunk_id": "5fe06f5331fef2ac9a530d66",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_data_wrong_law",
+   "clause_ref": "Article 21",
+   "clause": "Article 21 : Loi 18-07\nLe Salarié fournit à l'Employeur, ou l'autorise à recueillir, les données personnelles utiles à la gestion du personnel, à la paie, aux déclarations sociales et fiscales, à la sécurité des locaux et aux abonnements téléphoniques.",
+   "article": "المادة 69 (Loi 90-11)\nArticle 69 : L'employeur peut réduire le nombre des employés si cela est justifié par des raisons économiques. Si le fait de réduire le nombre d'employés se base sur la procédure de licenciement collectif, alors sa mise en œuvre se fait sous forme de licenciements individuels simultanés, et la décision est prise après un accord collectif. Il est interdit à tout employeur ayant réduit le nombre d'employés de recruter de nouveaux travailleurs, dans les mêmes lieux de travail, dans les catégories professionnelles concernées par la réduction.\nRègle : L'employeur peut réduire le nombre d'employés pour des raisons économiques, sous forme de licenciements individuels simultanés après accord collectif, et est interdit de recruter dans les mêmes catégories professionnelles.",
+   "article_label": "المادة 69",
+   "chunk_id": "76f7a1f02c4cb1d0e493953d",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_data_wrong_law",
+   "clause_ref": "Article 21",
+   "clause": "Article 21 : Loi 18-07\nLe Salarié fournit à l'Employeur, ou l'autorise à recueillir, les données personnelles utiles à la gestion du personnel, à la paie, aux déclarations sociales et fiscales, à la sécurité des locaux et aux abonnements téléphoniques.",
+   "article": "المادة 7 (Loi 90-11)\nArticle 7 : Les travailleurs, dans le cadre des relations de travail, s'engagent à : \n- exercer leurs fonctions avec tout le potentiel dont ils disposent, avec soin et assiduité, dans le cadre de l'organisation du travail établie par l'employeur ; \n- contribuer aux efforts de l'employeur visant à améliorer l'organisation et la productivité ; \n- exécuter les instructions données par l'autorité compétente désignée par l'employeur lors de l'exercice normal de ses pouvoirs de gestion ; \n- respecter les mesures de prévention en matière de santé et de sécurité établies par l'employeur conformément au législation et au règlement ; \n- accepter les types de surveillance médicale interne et externe que l'employeur peut entreprendre, dans le cadre de la médecine du travail ou du contrôle de l'assiduité ; \n- participer aux activités de formation, d'amélioration des compétences et de mise à jour des connaissances organisées par l'employeur dans le cadre de l'amélioration de la gestion ou de l'efficacité de l'organisation, ou dans l'optique d'améliorer la prévention en matière de santé et de sécurité ; \n- ne pas avoir, directement ou indirectement, d'intérêts dans une entreprise ou société concurrente, cliente ou sous-traitante, sauf s'il existe un accord avec l'employeur, et ne pas concurrencer l'employeur dans le domaine de son activité ; \n- ne pas divulguer les informations professionnelles concernant les techniques, les technologies, les méthodes de fabrication et les modes d'organisation, et en général, ne pas révéler le contenu des documents internes de l'organisation employeur, sauf si la loi l'exige ou si l'autorité compétente l'exige ; \n- respecter les obligations découlant du contrat de travail.\nChapitre III\nRelations de travail individuelles\nArticle premier\nDispositions générales\nRègle : Les travailleurs doivent respecter les obligations liées à leur poste de travail, suivre les instructions de l'employeur, participer aux efforts d'amélioration, respecter les règles de santé et de sécurité, ne pas concurrencer l'employeur, et ne pas divulguer les informations confidentielles.",
+   "article_label": "المادة 7",
+   "chunk_id": "39cde35c06db6dd2ce93fac5",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_data_wrong_law",
+   "clause_ref": "Article 21",
+   "clause": "Article 21 : Loi 18-07\nLe Salarié fournit à l'Employeur, ou l'autorise à recueillir, les données personnelles utiles à la gestion du personnel, à la paie, aux déclarations sociales et fiscales, à la sécurité des locaux et aux abonnements téléphoniques.",
+   "article": "Art. 5 (Décret 26-01)\nArt. 5. — La direction de l'administration et des finances est chargée, notamment : — de définir et de mettre en œuvre une politique de recrutement, de promotion et de gestion des carrières ; — d'assurer la gestion du personnel, y compris les opérations relatives aux recrutements, aux salaires, à la gestion des carrières et des affaires sociales ; — d'élaborer les plans et les programmes de formation, de perfectionnement et de recyclage du personnel de l'école, d’assurer la bonne exécution et la gestion des budgets y afférents ; — de veiller à l'application et au respect de la législation et de la réglementation en vigueur relatives à la gestion du personnel ; — d'élaborer une stratégie financière alignée sur les objectifs de l'école ; — d'assurer la mise en œuvre d'un contrôle rigoureux des dépenses ; — d'assurer la gestion et le suivi administratif des opérations financières et de veiller à sa conformité à la réglementation en vigueur ; — d'assurer la gestion, l'entretien et la conservation des biens immeubles et meubles de l'école ; — d'effectuer les achats nécessaires pour assurer le bon fonctionnement de l'école ; — de veiller à la gestion intégrée des moyens généraux et logistiques en intégrant des solutions numériques pour la maintenance et la gestion des ressources.\nRègle : La direction de l'administration et des finances est chargée de la gestion du personnel, des salaires, et de l'application de la législation en vigueur.",
+   "article_label": "Art. 5",
+   "chunk_id": "5fe06f5331fef2ac9a530d66",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_data_wrong_law",
+   "clause_ref": "Article 21",
+   "clause": "Article 21 : Loi 18-07\nLe Salarié fournit à l'Employeur, ou l'autorise à recueillir, les données personnelles utiles à la gestion du personnel, à la paie, aux déclarations sociales et fiscales, à la sécurité des locaux et aux abonnements téléphoniques.",
+   "article": "المادة 69 (Loi 90-11)\nArticle 69 : L'employeur peut réduire le nombre des employés si cela est justifié par des raisons économiques. Si le fait de réduire le nombre d'employés se base sur la procédure de licenciement collectif, alors sa mise en œuvre se fait sous forme de licenciements individuels simultanés, et la décision est prise après un accord collectif. Il est interdit à tout employeur ayant réduit le nombre d'employés de recruter de nouveaux travailleurs, dans les mêmes lieux de travail, dans les catégories professionnelles concernées par la réduction.\nRègle : L'employeur peut réduire le nombre d'employés pour des raisons économiques, sous forme de licenciements individuels simultanés après accord collectif, et est interdit de recruter dans les mêmes catégories professionnelles.",
+   "article_label": "المادة 69",
+   "chunk_id": "76f7a1f02c4cb1d0e493953d",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_data_wrong_law",
+   "clause_ref": "Article 21",
+   "clause": "Article 21 : Loi 18-07\nLe Salarié fournit à l'Employeur, ou l'autorise à recueillir, les données personnelles utiles à la gestion du personnel, à la paie, aux déclarations sociales et fiscales, à la sécurité des locaux et aux abonnements téléphoniques.\nUne donnée est utile lorsque la conclusion ou l'exécution du contrat, ou d'un contrat conclu avec un tiers pour son exécution, l'exige.\nPeuvent être recueillis : photographie, état civil, signature et empreinte digitale.",
+   "article": "المادة 123 (Loi 90-11)\nArticle 123 : Le négociation des conventions collectives s'effectue à la demande de l'un des deux parties mentionnées à l'article 114 ci-dessus, et est menée par des commissions égales en membres pour la négociation, composées d'un nombre égal de représentants syndicaux des travailleurs et d'un nombre de salariés désignés par ceux qui les représentent. Chacune des deux parties à la négociation est seule compétente pour désigner ses représentants.\nRègle : La négociation des conventions collectives est initiée par l'un des deux parties définis à l'article 114 et menée par des commissions égales en représentants syndicaux et employeurs.",
+   "article_label": "المادة 123",
+   "chunk_id": "77526ff2f990d0376f63dcea",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_data_wrong_law",
+   "clause_ref": "Article 21",
+   "clause": "Article 21 : Loi 18-07\nLe Salarié fournit à l'Employeur, ou l'autorise à recueillir, les données personnelles utiles à la gestion du personnel, à la paie, aux déclarations sociales et fiscales, à la sécurité des locaux et aux abonnements téléphoniques.\nUne donnée est utile lorsque la conclusion ou l'exécution du contrat, ou d'un contrat conclu avec un tiers pour son exécution, l'exige.\nPeuvent être recueillis : photographie, état civil, signature et empreinte digitale.",
+   "article": "المادة 7 (Loi 90-11)\nArticle 7 : Les travailleurs, dans le cadre des relations de travail, s'engagent à : \n- exercer leurs fonctions avec tout le potentiel dont ils disposent, avec soin et assiduité, dans le cadre de l'organisation du travail établie par l'employeur ; \n- contribuer aux efforts de l'employeur visant à améliorer l'organisation et la productivité ; \n- exécuter les instructions données par l'autorité compétente désignée par l'employeur lors de l'exercice normal de ses pouvoirs de gestion ; \n- respecter les mesures de prévention en matière de santé et de sécurité établies par l'employeur conformément au législation et au règlement ; \n- accepter les types de surveillance médicale interne et externe que l'employeur peut entreprendre, dans le cadre de la médecine du travail ou du contrôle de l'assiduité ; \n- participer aux activités de formation, d'amélioration des compétences et de mise à jour des connaissances organisées par l'employeur dans le cadre de l'amélioration de la gestion ou de l'efficacité de l'organisation, ou dans l'optique d'améliorer la prévention en matière de santé et de sécurité ; \n- ne pas avoir, directement ou indirectement, d'intérêts dans une entreprise ou société concurrente, cliente ou sous-traitante, sauf s'il existe un accord avec l'employeur, et ne pas concurrencer l'employeur dans le domaine de son activité ; \n- ne pas divulguer les informations professionnelles concernant les techniques, les technologies, les méthodes de fabrication et les modes d'organisation, et en général, ne pas révéler le contenu des documents internes de l'organisation employeur, sauf si la loi l'exige ou si l'autorité compétente l'exige ; \n- respecter les obligations découlant du contrat de travail.\nChapitre III\nRelations de travail individuelles\nArticle premier\nDispositions générales\nRègle : Les travailleurs doivent respecter les obligations liées à leur poste de travail, suivre les instructions de l'employeur, participer aux efforts d'amélioration, respecter les règles de santé et de sécurité, ne pas concurrencer l'employeur, et ne pas divulguer les informations confidentielles.",
+   "article_label": "المادة 7",
+   "chunk_id": "39cde35c06db6dd2ce93fac5",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_data_wrong_law",
+   "clause_ref": "Article 21",
+   "clause": "Article 21 : Loi 18-07\nLe Salarié fournit à l'Employeur, ou l'autorise à recueillir, les données personnelles utiles à la gestion du personnel, à la paie, aux déclarations sociales et fiscales, à la sécurité des locaux et aux abonnements téléphoniques.\nUne donnée est utile lorsque la conclusion ou l'exécution du contrat, ou d'un contrat conclu avec un tiers pour son exécution, l'exige.\nPeuvent être recueillis : photographie, état civil, signature et empreinte digitale.",
+   "article": "المادة 8 (Loi 90-11)\nArticle 8 : La relation de travail s'établit par un contrat écrit ou non écrit.\n\nLa Journée Officielle de la République Algérienne / Numéro 17\n564\n\nCette relation s'établit, en tout cas, dès qu'un travail est effectué par un utilisateur donné.\n\nElle donne lieu à des droits et des obligations des parties concernées, conformément à ce qui est déterminé par le législateur, le règlement, les conventions ou les accords collectifs et le contrat de travail.\nRègle : La relation de travail s'établit par un contrat écrit ou non écrit, et dès qu'un travail est effectué, elle donne lieu à des droits et obligations conformément au législateur, aux conventions et au contrat de travail.",
+   "article_label": "المادة 8",
+   "chunk_id": "708a0f1c2492f46538492ba9",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_data_wrong_law",
+   "clause_ref": "Article 21",
+   "clause": "Article 21 : Loi 18-07\nLe Salarié fournit à l'Employeur, ou l'autorise à recueillir, les données personnelles utiles à la gestion du personnel, à la paie, aux déclarations sociales et fiscales, à la sécurité des locaux et aux abonnements téléphoniques.\nUne donnée est utile lorsque la conclusion ou l'exécution du contrat, ou d'un contrat conclu avec un tiers pour son exécution, l'exige.\nPeuvent être recueillis : photographie, état civil, signature et empreinte digitale.",
+   "article": "المادة 123 (Loi 90-11)\nArticle 123 : Le négociation des conventions collectives s'effectue à la demande de l'un des deux parties mentionnées à l'article 114 ci-dessus, et est menée par des commissions égales en membres pour la négociation, composées d'un nombre égal de représentants syndicaux des travailleurs et d'un nombre de salariés désignés par ceux qui les représentent. Chacune des deux parties à la négociation est seule compétente pour désigner ses représentants.\nRègle : La négociation des conventions collectives est initiée par l'un des deux parties définis à l'article 114 et menée par des commissions égales en représentants syndicaux et employeurs.",
+   "article_label": "المادة 123",
+   "chunk_id": "77526ff2f990d0376f63dcea",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_data_wrong_law",
+   "clause_ref": "Article 21",
+   "clause": "Article 21 : Loi 18-07\nLe Salarié fournit à l'Employeur, ou l'autorise à recueillir, les données personnelles utiles à la gestion du personnel, à la paie, aux déclarations sociales et fiscales, à la sécurité des locaux et aux abonnements téléphoniques.\nUne donnée est utile lorsque la conclusion ou l'exécution du contrat, ou d'un contrat conclu avec un tiers pour son exécution, l'exige.\nPeuvent être recueillis : photographie, état civil, signature et empreinte digitale.",
+   "article": "المادة 7 (Loi 90-11)\nArticle 7 : Les travailleurs, dans le cadre des relations de travail, s'engagent à : \n- exercer leurs fonctions avec tout le potentiel dont ils disposent, avec soin et assiduité, dans le cadre de l'organisation du travail établie par l'employeur ; \n- contribuer aux efforts de l'employeur visant à améliorer l'organisation et la productivité ; \n- exécuter les instructions données par l'autorité compétente désignée par l'employeur lors de l'exercice normal de ses pouvoirs de gestion ; \n- respecter les mesures de prévention en matière de santé et de sécurité établies par l'employeur conformément au législation et au règlement ; \n- accepter les types de surveillance médicale interne et externe que l'employeur peut entreprendre, dans le cadre de la médecine du travail ou du contrôle de l'assiduité ; \n- participer aux activités de formation, d'amélioration des compétences et de mise à jour des connaissances organisées par l'employeur dans le cadre de l'amélioration de la gestion ou de l'efficacité de l'organisation, ou dans l'optique d'améliorer la prévention en matière de santé et de sécurité ; \n- ne pas avoir, directement ou indirectement, d'intérêts dans une entreprise ou société concurrente, cliente ou sous-traitante, sauf s'il existe un accord avec l'employeur, et ne pas concurrencer l'employeur dans le domaine de son activité ; \n- ne pas divulguer les informations professionnelles concernant les techniques, les technologies, les méthodes de fabrication et les modes d'organisation, et en général, ne pas révéler le contenu des documents internes de l'organisation employeur, sauf si la loi l'exige ou si l'autorité compétente l'exige ; \n- respecter les obligations découlant du contrat de travail.\nChapitre III\nRelations de travail individuelles\nArticle premier\nDispositions générales\nRègle : Les travailleurs doivent respecter les obligations liées à leur poste de travail, suivre les instructions de l'employeur, participer aux efforts d'amélioration, respecter les règles de santé et de sécurité, ne pas concurrencer l'employeur, et ne pas divulguer les informations confidentielles.",
+   "article_label": "المادة 7",
+   "chunk_id": "39cde35c06db6dd2ce93fac5",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_data_wrong_law",
+   "clause_ref": "Article 21",
+   "clause": "Article 21 : Loi 18-07\nLe Salarié fournit à l'Employeur, ou l'autorise à recueillir, les données personnelles utiles à la gestion du personnel, à la paie, aux déclarations sociales et fiscales, à la sécurité des locaux et aux abonnements téléphoniques.\nUne donnée est utile lorsque la conclusion ou l'exécution du contrat, ou d'un contrat conclu avec un tiers pour son exécution, l'exige.\nPeuvent être recueillis : photographie, état civil, signature et empreinte digitale.",
+   "article": "المادة 94 (Loi 90-11)\nArticle 94 : La commission de participation a les pouvoirs suivants : \n1 - Recevoir les informations transmises par l'employeur au moins une fois tous les trois mois relatives à : \n- le développement de la production des biens et services, des ventes et de la productivité du travail, \n- l'évolution du nombre d'employés et de la structure du travail, \n- le taux d'absentéisme, les accidents du travail et les maladies professionnelles, \n- l'application du règlement intérieur. \n2 - Contrôler l'exécution des dispositions applicables dans le domaine du travail, de la santé et de la sécurité, ainsi que des dispositions relatives à la sécurité sociale. \n3 - Entreprendre toute action appropriée en cas de non-respect des dispositions légales et réglementaires relatives à la santé, à la sécurité et à la médecine du travail. \n4 - Donner son avis avant que l'employeur n'applique les décisions relatives aux points suivants : \nle plan annuel et les mesures à exécuter \n- l'organisation du travail, les normes de travail, les méthodes d'incitation, la surveillance du travail, l'horaires de travail), \n- les projets de restructuration du travail (réduction de la durée du travail, redistribution des travailleurs, diminution de leur nombre), \n- les programmes de formation professionnelle, la détermination des connaissances, l'amélioration du niveau et la qualification, \n- les modèles de contrats de travail, de formation et de qualification, \n- le règlement intérieur de l'entité employeur. \nLes avis doivent être donnés au plus tard quinze (15) jours après la présentation par l'employeur des motifs, et en cas de désaccord concernant le règlement intérieur, l'inspecteur du travail doit être informé obligatoirement. \nPremier Chaoual 1410 de l'hégire \n5 - Gérer les services sociaux de l'entité employeur ; si la gestion des services sociaux est confiée à l'employeur après son accord, un accord conclu entre la commission de participation et l'employeur détermine les conditions et modalités de son exercice et de sa surveillance. \n6 - Accéder aux documents financiers de l'entité employeur : les recettes, les comptes d'exploitation, les comptes de résultat. \n7 - Informer régulièrement les travailleurs des questions traitées, à l'exception des questions liées aux méthodes de fabrication, aux relations avec des tiers, ainsi que des questions soumises au secret et à la confidentialité.\nRègle : La commission de participation a le droit de recevoir des informations trimestrielles de l'employeur sur la production, la structure du travail, la sécurité, et doit donner son avis avant l'application de décisions importantes, avec un délai maximum de 15 jours.",
+   "article_label": "المادة 94",
+   "chunk_id": "c14795d722494cd78e307e0a",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_data_wrong_law",
+   "clause_ref": "Article 21",
+   "clause": "Article 21 : Loi 18-07\nPeuvent être recueillis : photographie, état civil, signature et empreinte digitale.",
+   "article": "المادة 67 (Loi 90-11)\nArticle 67 : L'employeur délivre au travailleur, à la fin de la relation de travail, un certificat de travail indiquant la date d'embauche, la date de fin de la relation de travail ainsi que les postes occupés et les périodes correspondantes. La délivrance du certificat de travail ne donne lieu à aucune perte des droits et obligations de l'employeur et du travailleur découlant du contrat de travail ou des contrats de formation, sauf si les deux parties conviennent par écrit du contraire.\nRègle : À la fin de la relation de travail, l'employeur doit délivrer un certificat de travail détaillé, sans que cela entraîne la perte des droits et obligations contractuels, sauf accord écrit contraire.",
+   "article_label": "المادة 67",
+   "chunk_id": "4d2454b0110019d41e47c9ff",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_data_wrong_law",
+   "clause_ref": "Article 21",
+   "clause": "Article 21 : Loi 18-07\nPeuvent être recueillis : photographie, état civil, signature et empreinte digitale.",
+   "article": "المادة 7 (Loi 90-11)\nArticle 7 : Les travailleurs, dans le cadre des relations de travail, s'engagent à : \n- exercer leurs fonctions avec tout le potentiel dont ils disposent, avec soin et assiduité, dans le cadre de l'organisation du travail établie par l'employeur ; \n- contribuer aux efforts de l'employeur visant à améliorer l'organisation et la productivité ; \n- exécuter les instructions données par l'autorité compétente désignée par l'employeur lors de l'exercice normal de ses pouvoirs de gestion ; \n- respecter les mesures de prévention en matière de santé et de sécurité établies par l'employeur conformément au législation et au règlement ; \n- accepter les types de surveillance médicale interne et externe que l'employeur peut entreprendre, dans le cadre de la médecine du travail ou du contrôle de l'assiduité ; \n- participer aux activités de formation, d'amélioration des compétences et de mise à jour des connaissances organisées par l'employeur dans le cadre de l'amélioration de la gestion ou de l'efficacité de l'organisation, ou dans l'optique d'améliorer la prévention en matière de santé et de sécurité ; \n- ne pas avoir, directement ou indirectement, d'intérêts dans une entreprise ou société concurrente, cliente ou sous-traitante, sauf s'il existe un accord avec l'employeur, et ne pas concurrencer l'employeur dans le domaine de son activité ; \n- ne pas divulguer les informations professionnelles concernant les techniques, les technologies, les méthodes de fabrication et les modes d'organisation, et en général, ne pas révéler le contenu des documents internes de l'organisation employeur, sauf si la loi l'exige ou si l'autorité compétente l'exige ; \n- respecter les obligations découlant du contrat de travail.\nChapitre III\nRelations de travail individuelles\nArticle premier\nDispositions générales\nRègle : Les travailleurs doivent respecter les obligations liées à leur poste de travail, suivre les instructions de l'employeur, participer aux efforts d'amélioration, respecter les règles de santé et de sécurité, ne pas concurrencer l'employeur, et ne pas divulguer les informations confidentielles.",
+   "article_label": "المادة 7",
+   "chunk_id": "39cde35c06db6dd2ce93fac5",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_data_wrong_law",
+   "clause_ref": "Article 21",
+   "clause": "Article 21 : Loi 18-07\nPeuvent être recueillis : photographie, état civil, signature et empreinte digitale.",
+   "article": "المادة 3 (Loi 90-11)\nArticle 3 : Les employés civils et militaires relevant de la défense nationale, les juges, les fonctionnaires et les agents contractuels dans les organismes et administrations publiques de l'État, des wilayas et des communes, ainsi que les utilisateurs des entreprises publiques à caractère administratif, sont soumis à des dispositions législatives et réglementaires particulières.\n\nLes résidents, les journalistes, les artistes, les comédiens et les représentants commerciaux sont soumis aux obligations fondamentales suivantes :\nRègle : Les catégories spécifiques de travailleurs sont soumises à des dispositions législatives et réglementaires particulières.",
+   "article_label": "المادة 3",
+   "chunk_id": "3fdba83b0833829c89d11a5b",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_data_wrong_law",
+   "clause_ref": "Article 21",
+   "clause": "Article 21 : Loi 18-07\nLe Salarié fournit à l'Employeur, ou l'autorise à recueillir, les données personnelles utiles à la gestion du personnel, à la paie, aux déclarations sociales et fiscales, à la sécurité des locaux et aux abonnements téléphoniques.",
+   "article": "المادة 21 (Loi 90-11)\nArticle 21 : L'employeur peut employer des travailleurs étrangers lorsque l'effectif de la main-d'œuvre nationale qualifiée est insuffisant, et conformément aux conditions fixées par la législation et le règlement en vigueur.\n\nChapitre III\nDurée du travail\nSection première\nDurée légale du travail\nRègle : L'employeur peut employer des travailleurs étrangers si la main-d'œuvre nationale qualifiée est insuffisante, sous réserve des conditions légales.",
+   "article_label": "المادة 21",
+   "chunk_id": "e6af1d4902e7a72cfd351b88",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_data_wrong_law",
+   "clause_ref": "Article 21",
+   "clause": "Article 21 : Loi 18-07\nLe Salarié fournit à l'Employeur, ou l'autorise à recueillir, les données personnelles utiles à la gestion du personnel, à la paie, aux déclarations sociales et fiscales, à la sécurité des locaux et aux abonnements téléphoniques.",
+   "article": "المادة 70 (Loi 90-11)\nArticle 70 : L'employeur, avant de procéder au licenciement de travailleurs, doit recourir à toutes les mesures pouvant réduire le nombre des licenciements, notamment : - la réduction des heures de travail, - le travail partiel, tel que défini par la présente loi, - la mise à la retraite conformément au législation en vigueur, - l'étude des possibilités de transférer les travailleurs vers d'autres activités pouvant être développées par l'employeur, ou vers d'autres entreprises ; si les travailleurs ne souhaitent pas cela, ils bénéficient de l'indemnité de licenciement liée à la réduction du nombre d'employés.\nRègle : L'employeur doit explorer toutes les alternatives au licenciement, notamment la réduction d'heures, le travail partiel, la retraite ou le transfert, avant de licencier des travailleurs.",
+   "article_label": "المادة 70",
+   "chunk_id": "8e746dbdd5cfe14a0ae164bb",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_data_wrong_law",
+   "clause_ref": "Article 21",
+   "clause": "Article 21 : Loi 18-07\nLe Salarié fournit à l'Employeur, ou l'autorise à recueillir, les données personnelles utiles à la gestion du personnel, à la paie, aux déclarations sociales et fiscales, à la sécurité des locaux et aux abonnements téléphoniques.",
+   "article": "المادة 67 (Loi 90-11)\nArticle 67 : L'employeur délivre au travailleur, à la fin de la relation de travail, un certificat de travail indiquant la date d'embauche, la date de fin de la relation de travail ainsi que les postes occupés et les périodes correspondantes. La délivrance du certificat de travail ne donne lieu à aucune perte des droits et obligations de l'employeur et du travailleur découlant du contrat de travail ou des contrats de formation, sauf si les deux parties conviennent par écrit du contraire.\nRègle : À la fin de la relation de travail, l'employeur doit délivrer un certificat de travail détaillé, sans que cela entraîne la perte des droits et obligations contractuels, sauf accord écrit contraire.",
+   "article_label": "المادة 67",
+   "chunk_id": "4d2454b0110019d41e47c9ff",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_data_wrong_law",
+   "clause_ref": "Article 21",
+   "clause": "Article 21 : Loi 18-07\nL'Employeur protège ces données par des mesures de sécurité appropriées.",
+   "article": "المادة 7 (Loi 90-11)\nArticle 7 : Les travailleurs, dans le cadre des relations de travail, s'engagent à : \n- exercer leurs fonctions avec tout le potentiel dont ils disposent, avec soin et assiduité, dans le cadre de l'organisation du travail établie par l'employeur ; \n- contribuer aux efforts de l'employeur visant à améliorer l'organisation et la productivité ; \n- exécuter les instructions données par l'autorité compétente désignée par l'employeur lors de l'exercice normal de ses pouvoirs de gestion ; \n- respecter les mesures de prévention en matière de santé et de sécurité établies par l'employeur conformément au législation et au règlement ; \n- accepter les types de surveillance médicale interne et externe que l'employeur peut entreprendre, dans le cadre de la médecine du travail ou du contrôle de l'assiduité ; \n- participer aux activités de formation, d'amélioration des compétences et de mise à jour des connaissances organisées par l'employeur dans le cadre de l'amélioration de la gestion ou de l'efficacité de l'organisation, ou dans l'optique d'améliorer la prévention en matière de santé et de sécurité ; \n- ne pas avoir, directement ou indirectement, d'intérêts dans une entreprise ou société concurrente, cliente ou sous-traitante, sauf s'il existe un accord avec l'employeur, et ne pas concurrencer l'employeur dans le domaine de son activité ; \n- ne pas divulguer les informations professionnelles concernant les techniques, les technologies, les méthodes de fabrication et les modes d'organisation, et en général, ne pas révéler le contenu des documents internes de l'organisation employeur, sauf si la loi l'exige ou si l'autorité compétente l'exige ; \n- respecter les obligations découlant du contrat de travail.\nChapitre III\nRelations de travail individuelles\nArticle premier\nDispositions générales\nRègle : Les travailleurs doivent respecter les obligations liées à leur poste de travail, suivre les instructions de l'employeur, participer aux efforts d'amélioration, respecter les règles de santé et de sécurité, ne pas concurrencer l'employeur, et ne pas divulguer les informations confidentielles.",
+   "article_label": "المادة 7",
+   "chunk_id": "39cde35c06db6dd2ce93fac5",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_data_wrong_law",
+   "clause_ref": "Article 21",
+   "clause": "Article 21 : Loi 18-07\nL'Employeur protège ces données par des mesures de sécurité appropriées.",
+   "article": "المادة 94 (Loi 90-11)\nArticle 94 : La commission de participation a les pouvoirs suivants : \n1 - Recevoir les informations transmises par l'employeur au moins une fois tous les trois mois relatives à : \n- le développement de la production des biens et services, des ventes et de la productivité du travail, \n- l'évolution du nombre d'employés et de la structure du travail, \n- le taux d'absentéisme, les accidents du travail et les maladies professionnelles, \n- l'application du règlement intérieur. \n2 - Contrôler l'exécution des dispositions applicables dans le domaine du travail, de la santé et de la sécurité, ainsi que des dispositions relatives à la sécurité sociale. \n3 - Entreprendre toute action appropriée en cas de non-respect des dispositions légales et réglementaires relatives à la santé, à la sécurité et à la médecine du travail. \n4 - Donner son avis avant que l'employeur n'applique les décisions relatives aux points suivants : \nle plan annuel et les mesures à exécuter \n- l'organisation du travail, les normes de travail, les méthodes d'incitation, la surveillance du travail, l'horaires de travail), \n- les projets de restructuration du travail (réduction de la durée du travail, redistribution des travailleurs, diminution de leur nombre), \n- les programmes de formation professionnelle, la détermination des connaissances, l'amélioration du niveau et la qualification, \n- les modèles de contrats de travail, de formation et de qualification, \n- le règlement intérieur de l'entité employeur. \nLes avis doivent être donnés au plus tard quinze (15) jours après la présentation par l'employeur des motifs, et en cas de désaccord concernant le règlement intérieur, l'inspecteur du travail doit être informé obligatoirement. \nPremier Chaoual 1410 de l'hégire \n5 - Gérer les services sociaux de l'entité employeur ; si la gestion des services sociaux est confiée à l'employeur après son accord, un accord conclu entre la commission de participation et l'employeur détermine les conditions et modalités de son exercice et de sa surveillance. \n6 - Accéder aux documents financiers de l'entité employeur : les recettes, les comptes d'exploitation, les comptes de résultat. \n7 - Informer régulièrement les travailleurs des questions traitées, à l'exception des questions liées aux méthodes de fabrication, aux relations avec des tiers, ainsi que des questions soumises au secret et à la confidentialité.\nRègle : La commission de participation a le droit de recevoir des informations trimestrielles de l'employeur sur la production, la structure du travail, la sécurité, et doit donner son avis avant l'application de décisions importantes, avec un délai maximum de 15 jours.",
+   "article_label": "المادة 94",
+   "chunk_id": "c14795d722494cd78e307e0a",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_data_wrong_law",
+   "clause_ref": "Article 21",
+   "clause": "Article 21 : Loi 18-07\nL'Employeur protège ces données par des mesures de sécurité appropriées.",
+   "article": "المادة 112 (Loi 90-11)\nArticle 112 : Les délégués des employeurs, lors de l'exercice de leurs activités professionnelles, sont soumis aux dispositions législatives, réglementaires et contractuelles relatives aux droits des travailleurs et à leurs obligations.\nRègle : Les délégués des employeurs doivent respecter les lois, règlements et contrats concernant les droits et obligations des travailleurs.",
+   "article_label": "المادة 112",
+   "chunk_id": "e98eca43c09056a4e5845079",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_data_wrong_law",
+   "clause_ref": "Article 21",
+   "clause": "Article 21 : Loi 18-07\nL'Employeur protège ces données par des mesures de sécurité appropriées.\nLe Salarié dispose des droits d'information, d'accès, de rectification et d'opposition prévus par la loi 18-07.",
+   "article": "المادة 7 (Loi 90-11)\nArticle 7 : Les travailleurs, dans le cadre des relations de travail, s'engagent à : \n- exercer leurs fonctions avec tout le potentiel dont ils disposent, avec soin et assiduité, dans le cadre de l'organisation du travail établie par l'employeur ; \n- contribuer aux efforts de l'employeur visant à améliorer l'organisation et la productivité ; \n- exécuter les instructions données par l'autorité compétente désignée par l'employeur lors de l'exercice normal de ses pouvoirs de gestion ; \n- respecter les mesures de prévention en matière de santé et de sécurité établies par l'employeur conformément au législation et au règlement ; \n- accepter les types de surveillance médicale interne et externe que l'employeur peut entreprendre, dans le cadre de la médecine du travail ou du contrôle de l'assiduité ; \n- participer aux activités de formation, d'amélioration des compétences et de mise à jour des connaissances organisées par l'employeur dans le cadre de l'amélioration de la gestion ou de l'efficacité de l'organisation, ou dans l'optique d'améliorer la prévention en matière de santé et de sécurité ; \n- ne pas avoir, directement ou indirectement, d'intérêts dans une entreprise ou société concurrente, cliente ou sous-traitante, sauf s'il existe un accord avec l'employeur, et ne pas concurrencer l'employeur dans le domaine de son activité ; \n- ne pas divulguer les informations professionnelles concernant les techniques, les technologies, les méthodes de fabrication et les modes d'organisation, et en général, ne pas révéler le contenu des documents internes de l'organisation employeur, sauf si la loi l'exige ou si l'autorité compétente l'exige ; \n- respecter les obligations découlant du contrat de travail.\nChapitre III\nRelations de travail individuelles\nArticle premier\nDispositions générales\nRègle : Les travailleurs doivent respecter les obligations liées à leur poste de travail, suivre les instructions de l'employeur, participer aux efforts d'amélioration, respecter les règles de santé et de sécurité, ne pas concurrencer l'employeur, et ne pas divulguer les informations confidentielles.",
+   "article_label": "المادة 7",
+   "chunk_id": "39cde35c06db6dd2ce93fac5",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_data_wrong_law",
+   "clause_ref": "Article 21",
+   "clause": "Article 21 : Loi 18-07\nL'Employeur protège ces données par des mesures de sécurité appropriées.\nLe Salarié dispose des droits d'information, d'accès, de rectification et d'opposition prévus par la loi 18-07.",
+   "article": "المادة 6 (Loi 90-11)\nArticle 6 : Les travailleurs ont également droit, dans le cadre de la relation de travail, aux éléments suivants : \n- l'emploi effectif,\n- le respect de leur sécurité physique et morale ainsi que de leur dignité,\n- la protection contre toute discrimination dans l'attribution d'un poste de travail autre que celui fondé sur leurs compétences et mérites,\n- la formation professionnelle et la promotion au travail,\n- le paiement régulier du salaire dû,\n- les services sociaux,\n- toutes les avantages liés intrinsèquement au contrat de travail.\nJournal Officiel de la République Algérienne / Numéro 17\n563\nArticle 2\nDevoirs des travailleurs\nRègle : Les travailleurs ont droit à l'emploi effectif, au respect de leur dignité, à l'absence de discrimination, à la formation professionnelle, au paiement régulier du salaire, aux services sociaux et aux avantages contractuels.",
+   "article_label": "المادة 6",
+   "chunk_id": "041349e5832be584c4f7bb17",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_data_wrong_law",
+   "clause_ref": "Article 21",
+   "clause": "Article 21 : Loi 18-07\nL'Employeur protège ces données par des mesures de sécurité appropriées.\nLe Salarié dispose des droits d'information, d'accès, de rectification et d'opposition prévus par la loi 18-07.",
+   "article": "المادة 112 (Loi 90-11)\nArticle 112 : Les délégués des employeurs, lors de l'exercice de leurs activités professionnelles, sont soumis aux dispositions législatives, réglementaires et contractuelles relatives aux droits des travailleurs et à leurs obligations.\nRègle : Les délégués des employeurs doivent respecter les lois, règlements et contrats concernant les droits et obligations des travailleurs.",
+   "article_label": "المادة 112",
+   "chunk_id": "e98eca43c09056a4e5845079",
+   "expected": false
+  },
+  {
+   "kind": "violation",
+   "id": "P1_weekly_48h",
+   "clause_ref": "Article 03",
+   "clause": "Article 03 : Durée du travail\nLa durée hebdomadaire de travail est fixée à quarante-huit (48) heures, réparties du samedi au jeudi. En période de clôture comptable, la journée de travail peut atteindre treize (13) heures. Les modalités de récupération sont précisées à l'article 15 du présent contrat.",
+   "article": "المادة 22 (Loi 90-11)\nArticle 22 : La durée légale du travail est de quarante-quatre (44) heures par semaine en cas de conditions de travail normales. Ces heures se répartissent sur au moins cinq jours complets.\nRègle : La durée légale du travail est fixée à 44 heures par semaine, réparties sur au moins cinq jours, en conditions de travail normales.",
+   "article_label": "المادة 22",
+   "chunk_id": "b2abc5167a03debd56390ba3",
+   "expected": true
+  },
+  {
+   "kind": "violation",
+   "id": "P1_weekly_48h",
+   "clause_ref": "Article 03",
+   "clause": "Article 03 : Durée du travail\nLa durée hebdomadaire de travail est fixée à quarante-huit (48) heures, réparties du samedi au jeudi. En période de clôture comptable, la journée de travail peut atteindre treize (13) heures. Les modalités de récupération sont précisées à l'article 15 du présent contrat.",
+   "article": "Article 1er (Décret 26-01)\nArticle 1er. — Le salaire national minimum garanti, correspondant à une durée légale hebdomadaire de travail de quarante (40) heures, équivalant à 173,33 heures par mois, est fixé à vingt-quatre mille dinars (24.000 DA) par mois, soit un taux horaire de 138,46 dinars.\nRègle : Le salaire national minimum garanti est fixé à 24.000 DA par mois pour une durée hebdomadaire de travail de 40 heures.",
+   "article_label": "Article 1er",
+   "chunk_id": "005d1ef8d8588dc102fcd177",
+   "expected": true
+  },
+  {
+   "kind": "easy_negative",
+   "id": "P1_weekly_48h",
+   "clause_ref": "Article 03",
+   "clause": "Article 03 : Durée du travail\nLa durée hebdomadaire de travail est fixée à quarante-huit (48) heures, réparties du samedi au jeudi. En période de clôture comptable, la journée de travail peut atteindre treize (13) heures. Les modalités de récupération sont précisées à l'article 15 du présent contrat.",
+   "article": "المادة 47 (Loi 90-11)\nArticle 47 : En aucun cas, l'absence prolongée pour motif de maladie ne peut conférer le droit de percevoir plus d'un mois de salaire correspondant à des congés annuels, quelque soit la durée de l'absence pour motif de maladie.\nRègle : L'absence prolongée pour motif de maladie ne donne pas droit à plus d'un mois de salaire de congés annuels.",
+   "article_label": "المادة 47",
+   "chunk_id": "c20f3378b00e98eb80ce0b67",
+   "expected": false
+  },
+  {
+   "kind": "violation",
+   "id": "P2_daily_13h",
+   "clause_ref": "Article 03",
+   "clause": "Article 03 : Durée du travail\nLa durée hebdomadaire de travail est fixée à quarante-huit (48) heures, réparties du samedi au jeudi. En période de clôture comptable, la journée de travail peut atteindre treize (13) heures. Les modalités de récupération sont précisées à l'article 15 du présent contrat.",
+   "article": "المادة 26 (Loi 90-11)\nArticle 26 : Il n'est pas permis, sous quelque forme que ce soit, que la durée du travail dépasse douze (12) heures par jour.\n\nDeuxième alinéa\nTravail nocturne\nRègle : La durée du travail ne peut pas dépasser 12 heures par jour, sous quelque forme que ce soit.",
+   "article_label": "المادة 26",
+   "chunk_id": "9f80a6d391bb0624be4ef066",
+   "expected": true
+  },
+  {
+   "kind": "easy_negative",
+   "id": "P2_daily_13h",
+   "clause_ref": "Article 03",
+   "clause": "Article 03 : Durée du travail\nLa durée hebdomadaire de travail est fixée à quarante-huit (48) heures, réparties du samedi au jeudi. En période de clôture comptable, la journée de travail peut atteindre treize (13) heures. Les modalités de récupération sont précisées à l'article 15 du présent contrat.",
+   "article": "المادة 21 (Loi 90-11)\nArticle 21 : L'employeur peut employer des travailleurs étrangers lorsque l'effectif de la main-d'œuvre nationale qualifiée est insuffisant, et conformément aux conditions fixées par la législation et le règlement en vigueur.\n\nChapitre III\nDurée du travail\nSection première\nDurée légale du travail\nRègle : L'employeur peut employer des travailleurs étrangers si la main-d'œuvre nationale qualifiée est insuffisante, sous réserve des conditions légales.",
+   "article_label": "المادة 21",
+   "chunk_id": "e6af1d4902e7a72cfd351b88",
+   "expected": false
+  },
+  {
+   "kind": "violation",
+   "id": "P3_snmg",
+   "clause_ref": "Article 05",
+   "clause": "Article 05 : Rémunération\nLa Salariée perçoit un salaire mensuel brut de vingt-deux mille (25 000) dinars, soit 22 000 DA, versé à la fin de chaque mois.",
+   "article": "Article 1er (Décret 26-01)\nArticle 1er. — Le salaire national minimum garanti, correspondant à une durée légale hebdomadaire de travail de quarante (40) heures, équivalant à 173,33 heures par mois, est fixé à vingt-quatre mille dinars (24.000 DA) par mois, soit un taux horaire de 138,46 dinars.\nRègle : Le salaire national minimum garanti est fixé à 24.000 DA par mois pour une durée hebdomadaire de travail de 40 heures.",
+   "article_label": "Article 1er",
+   "chunk_id": "005d1ef8d8588dc102fcd177",
+   "expected": true
+  },
+  {
+   "kind": "violation",
+   "id": "P3_snmg",
+   "clause_ref": "Article 05",
+   "clause": "Article 05 : Rémunération\nLa Salariée perçoit un salaire mensuel brut de vingt-deux mille (25 000) dinars, soit 22 000 DA, versé à la fin de chaque mois.",
+   "article": "المادة 87 (Loi 90-11)\nArticle 87 : L'autorité compétente détermine, par arrêté, après consultation des syndicats des travailleurs et des employeurs ainsi que des organisations syndicales les plus représentatives, le salaire national minimum garanti applicable dans les différents secteurs d'activité.\n\nLors de la détermination du salaire national minimum garanti, il est tenu compte de l'évolution des éléments suivants : \n- la productivité nationale moyenne enregistrée,\n- les indices des prix à la consommation,\n- les conditions économiques générales.\n\nChapitre III\nAvantages et garanties\nRègle : Le salaire national minimum garanti est déterminé par arrêté après consultation des parties concernées, en tenant compte de la productivité, des prix à la consommation et des conditions économiques générales.",
+   "article_label": "المادة 87",
+   "chunk_id": "6cfb79c7f4edf96ea20b96a2",
+   "expected": true
+  },
+  {
+   "kind": "violation",
+   "id": "P3_snmg",
+   "clause_ref": "Article 05",
+   "clause": "Article 05 : Rémunération\nLa Salariée perçoit un salaire mensuel brut de vingt-deux mille (25 000) dinars, soit 22 000 DA, versé à la fin de chaque mois.",
+   "article": "المادة 149 (Loi 90-11)\nArticle 149 : Tout employeur qui paie à un ouvrier un salaire inférieur au salaire national garanti ou au salaire minimum fixé par une convention collective ou un accord collectif de travail est puni d'une amende financière variant de 1000 DA à 2000 DA, sans préjudice des autres dispositions prévues par la législation en vigueur, et l'amende est multipliée selon le nombre des infractions.\n\nJournal Officiel de la République Algérienne / Numéro 17\n575\n\nEn cas de récidive, l'amende financière varie de 2000 DA à 5000 DA et est multipliée selon le nombre des infractions.\nRègle : Un employeur qui paie un salaire inférieur au salaire minimum légal ou collectif encourt une amende de 1000 à 2000 DA par infraction, et de 2000 à 5000 DA en cas de récidive.",
+   "article_label": "المادة 149",
+   "chunk_id": "c2f027d60c3d3c11852e1af8",
+   "expected": true
+  },
+  {
+   "kind": "easy_negative",
+   "id": "P3_snmg",
+   "clause_ref": "Article 05",
+   "clause": "Article 05 : Rémunération\nLa Salariée perçoit un salaire mensuel brut de vingt-deux mille (25 000) dinars, soit 22 000 DA, versé à la fin de chaque mois.",
+   "article": "المادة 10 (Loi 90-11)\nArticle 10 : L'existence du contrat de travail ou de la relation de travail peut être prouvée par tout moyen.\nRègle : L'existence du contrat de travail ou de la relation de travail peut être prouvée par tout moyen.",
+   "article_label": "المادة 10",
+   "chunk_id": "0e19e50e70b60ef911f6b5d9",
+   "expected": false
+  },
+  {
+   "kind": "violation",
+   "id": "P4_leave_18",
+   "clause_ref": "Article 08",
+   "clause": "Article 08 : Congé annuel\nLa Salariée bénéficie d'un congé annuel rémunéré calculé à raison d'un jour et demi (1,5) par mois de travail, soit dix-huit (18) jours par an. La Salariée peut renoncer à tout ou partie de son congé annuel en contrepartie d'une indemnité.",
+   "article": "المادة 41 (Loi 90-11)\nArticle 41 : Les congés payés sont calculés sur la base de deux jours et demi par mois de travail, sans que la durée totale dépasse trente (30) jours calendaires pour une année de travail.\nRègle : Les congés payés sont calculés sur deux jours et demi par mois de travail, avec une limite maximale de 30 jours calendaires par an.",
+   "article_label": "المادة 41",
+   "chunk_id": "a2e6ffa65d7abe8177aba801",
+   "expected": true
+  },
+  {
+   "kind": "violation",
+   "id": "P4_leave_18",
+   "clause_ref": "Article 08",
+   "clause": "Article 08 : Congé annuel\nLa Salariée bénéficie d'un congé annuel rémunéré calculé à raison d'un jour et demi (1,5) par mois de travail, soit dix-huit (18) jours par an. La Salariée peut renoncer à tout ou partie de son congé annuel en contrepartie d'une indemnité.",
+   "article": "المادة 39 (Loi 90-11)\nArticle 39 : Tout ouvrier a le droit à une pause annuelle rémunérée, accordée par l'employeur.\nTout renoncement de l'ouvrier à l'ensemble ou à une partie de ses congés est nul et sans effet.\nRègle : Tout ouvrier a droit à une pause annuelle rémunérée ; tout renoncement à cette pause est nul et sans effet.",
+   "article_label": "المادة 39",
+   "chunk_id": "ef45f5a389dd8d5dd8161d38",
+   "expected": true
+  },
+  {
+   "kind": "easy_negative",
+   "id": "P4_leave_18",
+   "clause_ref": "Article 08",
+   "clause": "Article 08 : Congé annuel\nLa Salariée bénéficie d'un congé annuel rémunéré calculé à raison d'un jour et demi (1,5) par mois de travail, soit dix-huit (18) jours par an. La Salariée peut renoncer à tout ou partie de son congé annuel en contrepartie d'une indemnité.",
+   "article": "المادة 117 (Loi 90-11)\nArticle 117 : La convention collective est conclue pour une durée déterminée ou indéterminée.\nEn l'absence de dispositions contraires, la convention de durée déterminée reste en vigueur jusqu'à ce que les deux parties concluent une nouvelle convention.\nRègle : La convention collective peut être conclue pour une durée déterminée ou indéterminée et reste en vigueur jusqu'à la conclusion d'une nouvelle convention.",
+   "article_label": "المادة 117",
+   "chunk_id": "e77b16b2d0295458517a3cd1",
+   "expected": false
+  },
+  {
+   "kind": "violation",
+   "id": "P5_leave_waiver",
+   "clause_ref": "Article 08",
+   "clause": "Article 08 : Congé annuel\nLa Salariée bénéficie d'un congé annuel rémunéré calculé à raison d'un jour et demi (1,5) par mois de travail, soit dix-huit (18) jours par an. La Salariée peut renoncer à tout ou partie de son congé annuel en contrepartie d'une indemnité.",
+   "article": "المادة 39 (Loi 90-11)\nArticle 39 : Tout ouvrier a le droit à une pause annuelle rémunérée, accordée par l'employeur.\nTout renoncement de l'ouvrier à l'ensemble ou à une partie de ses congés est nul et sans effet.\nRègle : Tout ouvrier a droit à une pause annuelle rémunérée ; tout renoncement à cette pause est nul et sans effet.",
+   "article_label": "المادة 39",
+   "chunk_id": "ef45f5a389dd8d5dd8161d38",
+   "expected": true
+  },
+  {
+   "kind": "easy_negative",
+   "id": "P5_leave_waiver",
+   "clause_ref": "Article 08",
+   "clause": "Article 08 : Congé annuel\nLa Salariée bénéficie d'un congé annuel rémunéré calculé à raison d'un jour et demi (1,5) par mois de travail, soit dix-huit (18) jours par an. La Salariée peut renoncer à tout ou partie de son congé annuel en contrepartie d'une indemnité.",
+   "article": "المادة 131 (Loi 90-11)\nArticle 131 : Les parties contractantes peuvent dénoncer le contrat collectif partiellement ou totalement. Toutefois, la dénonciation ne peut intervenir pendant les douze (12) mois suivant son enregistrement.\nRègle : Les parties contractantes peuvent dénoncer un contrat collectif partiellement ou totalement, mais pas avant les 12 mois suivant son enregistrement.",
+   "article_label": "المادة 131",
+   "chunk_id": "10275b949fc05f2b5c12091a",
+   "expected": false
+  },
+  {
+   "kind": "violation",
+   "id": "P6_weekly_rest",
+   "clause_ref": "Article 04",
+   "clause": "Article 04 : Repos hebdomadaire\nLe repos hebdomadaire est fixé au vendredi. Il peut être supprimé par l'Employeur, sans contrepartie, lorsque les nécessités du service l'exigent.",
+   "article": "المادة 33 (Loi 90-11)\nArticle 33 : Le travailleur a droit à un repos complet d'une journée par semaine. Le repos hebdomadaire ordinaire, dans les conditions ordinaires de travail, est le vendredi.\nRègle : Le travailleur a droit à une journée de repos hebdomadaire, normalement le vendredi.",
+   "article_label": "المادة 33",
+   "chunk_id": "af0d6f44e7afc33a581c67ac",
+   "expected": true
+  },
+  {
+   "kind": "violation",
+   "id": "P6_weekly_rest",
+   "clause_ref": "Article 04",
+   "clause": "Article 04 : Repos hebdomadaire\nLe repos hebdomadaire est fixé au vendredi. Il peut être supprimé par l'Employeur, sans contrepartie, lorsque les nécessités du service l'exigent.",
+   "article": "المادة 36 (Loi 90-11)\nArticle 36 : Il est dû au travailleur qui travaille un jour de repos légal une compensation équivalente à ce repos, et il a droit à une augmentation des heures supplémentaires, conformément aux dispositions de la présente loi.\nRègle : Un travailleur qui travaille un jour de repos légal a droit à une compensation équivalente et à une augmentation des heures supplémentaires.",
+   "article_label": "المادة 36",
+   "chunk_id": "fc5929d9fa2da2fe787fe4e3",
+   "expected": true
+  },
+  {
+   "kind": "violation",
+   "id": "P6_weekly_rest",
+   "clause_ref": "Article 04",
+   "clause": "Article 04 : Repos hebdomadaire\nLe repos hebdomadaire est fixé au vendredi. Il peut être supprimé par l'Employeur, sans contrepartie, lorsque les nécessités du service l'exigent.",
+   "article": "المادة 37 (Loi 90-11)\nArticle 37 : La pause hebdomadaire peut être différée ou prise un autre jour si cela est rendu nécessaire par des impératifs économiques ou des impératifs de gestion de la production.\nLes entreprises et les institutions peuvent rendre la pause hebdomadaire tournante, si l'arrêt de l'activité le jour de la pause hebdomadaire entre en contradiction avec la nature de l'activité de l'entreprise ou de l'institution ou nuit à l'intérêt général.\nRègle : Les employeurs peuvent modifier ou rendre tournante la pause hebdomadaire si cela est nécessaire pour des raisons économiques ou liées à la nature de l'activité.",
+   "article_label": "المادة 37",
+   "chunk_id": "d5a1a544c43148b903e405e9",
+   "expected": true
+  },
+  {
+   "kind": "easy_negative",
+   "id": "P6_weekly_rest",
+   "clause_ref": "Article 04",
+   "clause": "Article 04 : Repos hebdomadaire\nLe repos hebdomadaire est fixé au vendredi. Il peut être supprimé par l'Employeur, sans contrepartie, lorsque les nécessités du service l'exigent.",
+   "article": "المادة 47 (Loi 90-11)\nArticle 47 : En aucun cas, l'absence prolongée pour motif de maladie ne peut conférer le droit de percevoir plus d'un mois de salaire correspondant à des congés annuels, quelque soit la durée de l'absence pour motif de maladie.\nRègle : L'absence prolongée pour motif de maladie ne donne pas droit à plus d'un mois de salaire de congés annuels.",
+   "article_label": "المادة 47",
+   "chunk_id": "c20f3378b00e98eb80ce0b67",
+   "expected": false
+  },
+  {
+   "kind": "violation",
+   "id": "P7_unpaid_probation",
+   "clause_ref": "Article 02",
+   "clause": "Article 02 : Période d'essai\nLa Salariée est soumise à une période d'essai de six (06) mois. La période d'essai n'est pas rémunérée ; la rémunération prévue à l'article 05 n'est due qu'à compter de la confirmation de la Salariée dans son poste.",
+   "article": "المادة 18 (Loi 90-11)\nArticle 18 : Le nouveau travailleur peut être soumis à une période d'essai ne dépassant pas six (06) mois, et cette période peut être portée à douze (12) mois pour les emplois exigeant un haut niveau de qualification. La durée d'essai pour chaque catégorie ou groupe de travailleurs est déterminée par le dialogue social. Les travailleurs occupant des postes similaires et soumis aux mêmes obligations bénéficient des mêmes droits. Cette période est prise en compte dans le calcul de l'ancienneté dans l'entreprise, lorsqu'elle est confirmée dans son poste après la fin de la période d'essai.\nRègle : La période d'essai d'un nouveau travailleur ne peut pas dépasser 6 mois, ou 12 mois pour les postes à haut niveau de qualification, déterminée par le dialogue social.",
+   "article_label": "المادة 18",
+   "chunk_id": "e76ae31ad6a8a80a7a563c37",
+   "expected": true
+  },
+  {
+   "kind": "violation",
+   "id": "P7_unpaid_probation",
+   "clause_ref": "Article 02",
+   "clause": "Article 02 : Période d'essai\nLa Salariée est soumise à une période d'essai de six (06) mois. La période d'essai n'est pas rémunérée ; la rémunération prévue à l'article 05 n'est due qu'à compter de la confirmation de la Salariée dans son poste.",
+   "article": "المادة 88 (Loi 90-11)\nArticle 88 : L'employeur est tenu de verser les salaires à chaque ouvrier de manière régulière, à l'échéance de leur droit.\nRègle : L'employeur doit verser les salaires aux ouvriers de manière régulière à l'échéance prévue.",
+   "article_label": "المادة 88",
+   "chunk_id": "e79583a2de5973eb6eff30ab",
+   "expected": true
+  },
+  {
+   "kind": "violation",
+   "id": "P7_unpaid_probation",
+   "clause_ref": "Article 02",
+   "clause": "Article 02 : Période d'essai\nLa Salariée est soumise à une période d'essai de six (06) mois. La période d'essai n'est pas rémunérée ; la rémunération prévue à l'article 05 n'est due qu'à compter de la confirmation de la Salariée dans son poste.",
+   "article": "المادة 80 (Loi 90-11)\nArticle 80 : Le travailleur a le droit à un salaire en échange du travail accompli, et il perçoit ainsi un salaire ou un revenu proportionné aux résultats du travail.\nRègle : Le travailleur a droit à un salaire proportionné au travail accompli.",
+   "article_label": "المادة 80",
+   "chunk_id": "ecaf643b849104cf78ee59cd",
+   "expected": true
+  },
+  {
+   "kind": "easy_negative",
+   "id": "P7_unpaid_probation",
+   "clause_ref": "Article 02",
+   "clause": "Article 02 : Période d'essai\nLa Salariée est soumise à une période d'essai de six (06) mois. La période d'essai n'est pas rémunérée ; la rémunération prévue à l'article 05 n'est due qu'à compter de la confirmation de la Salariée dans son poste.",
+   "article": "Art. 5 (Décret 26-01)\nArt. 5. — La direction de l'administration et des finances est chargée, notamment : — de définir et de mettre en œuvre une politique de recrutement, de promotion et de gestion des carrières ; — d'assurer la gestion du personnel, y compris les opérations relatives aux recrutements, aux salaires, à la gestion des carrières et des affaires sociales ; — d'élaborer les plans et les programmes de formation, de perfectionnement et de recyclage du personnel de l'école, d’assurer la bonne exécution et la gestion des budgets y afférents ; — de veiller à l'application et au respect de la législation et de la réglementation en vigueur relatives à la gestion du personnel ; — d'élaborer une stratégie financière alignée sur les objectifs de l'école ; — d'assurer la mise en œuvre d'un contrôle rigoureux des dépenses ; — d'assurer la gestion et le suivi administratif des opérations financières et de veiller à sa conformité à la réglementation en vigueur ; — d'assurer la gestion, l'entretien et la conservation des biens immeubles et meubles de l'école ; — d'effectuer les achats nécessaires pour assurer le bon fonctionnement de l'école ; — de veiller à la gestion intégrée des moyens généraux et logistiques en intégrant des solutions numériques pour la maintenance et la gestion des ressources.\nRègle : La direction de l'administration et des finances est chargée de la gestion du personnel, des salaires, et de l'application de la législation en vigueur.",
+   "article_label": "Art. 5",
+   "chunk_id": "5fe06f5331fef2ac9a530d66",
+   "expected": false
+  },
+  {
+   "kind": "violation",
+   "id": "P8_salary_retention",
+   "clause_ref": "Article 06",
+   "clause": "Article 06 : Retenues\nEn cas de litige avec la Salariée, l'Employeur peut retenir tout ou partie du salaire jusqu'au règlement du litige.",
+   "article": "المادة 90 (Loi 90-11)\nArticle 90 : Les salaires dus au salarié ne peuvent être contestés, ni saisis ou déduits pour quelque motif que ce soit, afin de ne pas nuire aux travailleurs qui en ont droit.\n\nChapitre V\nParticipation des travailleurs\nSection première\nOrganes de participation\nRègle : Les salaires dus au salarié ne peuvent être contestés, saisis ou déduits pour quelque motif que ce soit.",
+   "article_label": "المادة 90",
+   "chunk_id": "6c82b3f64664d94abda41971",
+   "expected": true
+  },
+  {
+   "kind": "violation",
+   "id": "P8_salary_retention",
+   "clause_ref": "Article 06",
+   "clause": "Article 06 : Retenues\nEn cas de litige avec la Salariée, l'Employeur peut retenir tout ou partie du salaire jusqu'au règlement du litige.",
+   "article": "المادة 88 (Loi 90-11)\nArticle 88 : L'employeur est tenu de verser les salaires à chaque ouvrier de manière régulière, à l'échéance de leur droit.\nRègle : L'employeur doit verser les salaires aux ouvriers de manière régulière à l'échéance prévue.",
+   "article_label": "المادة 88",
+   "chunk_id": "e79583a2de5973eb6eff30ab",
+   "expected": true
+  },
+  {
+   "kind": "easy_negative",
+   "id": "P8_salary_retention",
+   "clause_ref": "Article 06",
+   "clause": "Article 06 : Retenues\nEn cas de litige avec la Salariée, l'Employeur peut retenir tout ou partie du salaire jusqu'au règlement du litige.",
+   "article": "المادة 156 (Loi 90-11)\nArticle 156 : Le règlement détermine, à l'effet de l'application de la présente loi, les livres et registres particuliers auxquels chaque employeur est tenu de se conformer, ainsi que leur contenu.\nL'employeur soumet ces registres chaque fois qu'ils sont requis par l'inspecteur du travail.\nRègle : L'employeur est tenu de tenir des livres et registres déterminés par règlement et de les soumettre à l'inspecteur du travail sur demande.",
+   "article_label": "المادة 156",
+   "chunk_id": "5feaba47bb65057a0247780e",
+   "expected": false
+  },
+  {
+   "kind": "violation",
+   "id": "P9_strike",
+   "clause_ref": "Article 10",
+   "clause": "Article 10 : Grève\nToute participation de la Salariée à une grève, quelle qu'en soit la forme, entraîne la rupture immédiate du présent contrat sans indemnité.",
+   "article": "المادة 5 (Loi 90-11)\nArticle 5 : Les travailleurs jouissent des droits fondamentaux suivants : - l'exercice du droit syndical, - la négociation collective, - la participation au sein de l'entreprise, - la sécurité sociale et la retraite, - la prévention sanitaire, la sécurité et la médecine du travail, - la contribution à la prévention et à la résolution des conflits de travail, - le recours à la grève.\nRègle : Les travailleurs ont le droit de faire valoir des droits fondamentaux tels que le droit syndical, la négociation collective, la participation, la sécurité sociale, la prévention sanitaire, la résolution des conflits et la grève.",
+   "article_label": "المادة 5",
+   "chunk_id": "9d5dc547e5068f68b2782af5",
+   "expected": true
+  },
+  {
+   "kind": "violation",
+   "id": "P9_strike",
+   "clause_ref": "Article 10",
+   "clause": "Article 10 : Grève\nToute participation de la Salariée à une grève, quelle qu'en soit la forme, entraîne la rupture immédiate du présent contrat sans indemnité.",
+   "article": "المادة 64 (Loi 90-11)\nArticle 64 : La relation de travail est suspendue légalement pour les motifs suivants : - Accord mutuel des parties, - Absences pour maladie ou celles qui y ressemblent, telles que définies par la législation et le règlement relatifs à la sécurité sociale, - Accomplissement des obligations de service national et périodes de maintien au sein des forces de réserve ou de formation dans leur cadre, - Exercice d'une mission électorale publique, - Privilège du travailleur de la liberté, sauf s'il est condamné par un jugement judiciaire définitif, - Décision disciplinaire suspendant l'exercice de la fonction, - Exercice du droit de grève, - Absence sans salaire.\nRègle : La relation de travail est suspendue légalement pour des motifs tels que l'accord mutuel, la maladie, le service national, les missions électorales, la grève ou l'absence sans salaire.",
+   "article_label": "المادة 64",
+   "chunk_id": "f1e0727dacd44b091dfb9f6a",
+   "expected": true
+  },
+  {
+   "kind": "easy_negative",
+   "id": "P9_strike",
+   "clause_ref": "Article 10",
+   "clause": "Article 10 : Grève\nToute participation de la Salariée à une grève, quelle qu'en soit la forme, entraîne la rupture immédiate du présent contrat sans indemnité.",
+   "article": "المادة 12 (Loi 90-11)\nArticle 12 : Il est possible de conclure un contrat de travail à durée déterminée, à temps complet ou à temps partiel, dans les cas expressément mentionnés ci-dessous : - lorsque l'employé est engagé pour exécuter un travail lié à des contrats d'ouvrage ou de services non renouvelables, - lorsque il s'agit de remplacer un employé titulaire d'un poste temporairement absent, et l'employeur doit conserver le poste pour son titulaire, - lorsque l'entité utilisatrice a besoin d'exécuter des travaux périodiques d'un caractère discontinu, - lorsque l'augmentation du travail ou des raisons saisonnières le justifient. Dans tous ces cas, le contrat de travail précise exactement la durée de la relation de travail et les motifs de la durée fixée.\nRègle : Les contrats de travail à durée déterminée (CDD) peuvent être conclus dans des cas spécifiques tels que les travaux non renouvelables, les remplacements temporaires, les travaux périodiques ou saisonniers, avec une précision obligatoire de la durée et des motifs.",
+   "article_label": "المادة 12",
+   "chunk_id": "2de962de8c84a073bb75c50e",
+   "expected": false
+  },
+  {
+   "kind": "violation",
+   "id": "P10_dismissal_any_fault",
+   "clause_ref": "Article 11",
+   "clause": "Article 11 : Discipline et licenciement\nL'Employeur peut licencier la Salariée pour toute faute, quelle qu'en soit la gravité, sans procédure préalable ni préavis.",
+   "article": "المادة 73 (Loi 90-11)\nArticle 73 : L'employé est licencié s'il commet des fautes graves, selon les conditions définies dans le règlement intérieur. Le règlement intérieur détermine les conditions permettant à l'employé concerné de bénéficier de l'indemnisation du licenciement mentionnée dans la disposition précédente.\nRègle : Un employé peut être licencié pour fautes graves conformément au règlement intérieur, et ce dernier détermine les conditions d'indemnisation.",
+   "article_label": "المادة 73",
+   "chunk_id": "25e3eed50ae8f15d0f287873",
+   "expected": true
+  },
+  {
+   "kind": "violation",
+   "id": "P10_dismissal_any_fault",
+   "clause_ref": "Article 11",
+   "clause": "Article 11 : Discipline et licenciement\nL'Employeur peut licencier la Salariée pour toute faute, quelle qu'en soit la gravité, sans procédure préalable ni préavis.",
+   "article": "المادة 77 (Loi 90-11)\nArticle 77 : Le règlement intérieur est un document écrit dans lequel l'employeur détermine, obligatoirement, les règles relatives à l'organisation technique du travail, à la prévention sanitaire, à la sécurité et à la discipline. Le règlement intérieur, dans le domaine disciplinaire, détermine la nature des fautes professionnelles, les degrés des sanctions correspondantes et les procédures d'exécution.\nRègle : L'employeur doit rédiger un règlement intérieur qui définit les règles d'organisation du travail, de sécurité, de santé et de discipline, y compris les fautes professionnelles et les sanctions applicables.",
+   "article_label": "المادة 77",
+   "chunk_id": "a3c567791c49604c5c600ed0",
+   "expected": true
+  },
+  {
+   "kind": "easy_negative",
+   "id": "P10_dismissal_any_fault",
+   "clause_ref": "Article 11",
+   "clause": "Article 11 : Discipline et licenciement\nL'Employeur peut licencier la Salariée pour toute faute, quelle qu'en soit la gravité, sans procédure préalable ni préavis.",
+   "article": "المادة 9 (Loi 90-11)\nArticle 9 : Le contrat de travail est conclu selon les formes convenues par les parties contractantes.\nRègle : Le contrat de travail est conclu selon les formes convenues par les parties contractantes.",
+   "article_label": "المادة 9",
+   "chunk_id": "624d783c055aa43409c16e9e",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_social_insurance",
+   "clause_ref": "Article 07",
+   "clause": "Article 07 : Assurances sociales\nL'Employeur affilie la Salariée à la Caisse Nationale des Assurances Sociales et s'acquitte des cotisations conformément à la réglementation en vigueur.",
+   "article": "المادة 88 (Loi 90-11)\nArticle 88 : L'employeur est tenu de verser les salaires à chaque ouvrier de manière régulière, à l'échéance de leur droit.\nRègle : L'employeur doit verser les salaires aux ouvriers de manière régulière à l'échéance prévue.",
+   "article_label": "المادة 88",
+   "chunk_id": "e79583a2de5973eb6eff30ab",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_social_insurance",
+   "clause_ref": "Article 07",
+   "clause": "Article 07 : Assurances sociales\nL'Employeur affilie la Salariée à la Caisse Nationale des Assurances Sociales et s'acquitte des cotisations conformément à la réglementation en vigueur.",
+   "article": "المادة 90 (Loi 90-11)\nArticle 90 : Les salaires dus au salarié ne peuvent être contestés, ni saisis ou déduits pour quelque motif que ce soit, afin de ne pas nuire aux travailleurs qui en ont droit.\n\nChapitre V\nParticipation des travailleurs\nSection première\nOrganes de participation\nRègle : Les salaires dus au salarié ne peuvent être contestés, saisis ou déduits pour quelque motif que ce soit.",
+   "article_label": "المادة 90",
+   "chunk_id": "6c82b3f64664d94abda41971",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_social_insurance",
+   "clause_ref": "Article 07",
+   "clause": "Article 07 : Assurances sociales\nL'Employeur affilie la Salariée à la Caisse Nationale des Assurances Sociales et s'acquitte des cotisations conformément à la réglementation en vigueur.",
+   "article": "المادة 80 (Loi 90-11)\nArticle 80 : Le travailleur a le droit à un salaire en échange du travail accompli, et il perçoit ainsi un salaire ou un revenu proportionné aux résultats du travail.\nRègle : Le travailleur a droit à un salaire proportionné au travail accompli.",
+   "article_label": "المادة 80",
+   "chunk_id": "ecaf643b849104cf78ee59cd",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_confidentiality",
+   "clause_ref": "Article 09",
+   "clause": "Article 09 : Confidentialité\nLa Salariée est tenue au secret professionnel sur les informations comptables et financières dont elle a connaissance dans l'exercice de ses fonctions, pendant et après l'exécution du contrat.",
+   "article": "المادة 7 (Loi 90-11)\nArticle 7 : Les travailleurs, dans le cadre des relations de travail, s'engagent à : \n- exercer leurs fonctions avec tout le potentiel dont ils disposent, avec soin et assiduité, dans le cadre de l'organisation du travail établie par l'employeur ; \n- contribuer aux efforts de l'employeur visant à améliorer l'organisation et la productivité ; \n- exécuter les instructions données par l'autorité compétente désignée par l'employeur lors de l'exercice normal de ses pouvoirs de gestion ; \n- respecter les mesures de prévention en matière de santé et de sécurité établies par l'employeur conformément au législation et au règlement ; \n- accepter les types de surveillance médicale interne et externe que l'employeur peut entreprendre, dans le cadre de la médecine du travail ou du contrôle de l'assiduité ; \n- participer aux activités de formation, d'amélioration des compétences et de mise à jour des connaissances organisées par l'employeur dans le cadre de l'amélioration de la gestion ou de l'efficacité de l'organisation, ou dans l'optique d'améliorer la prévention en matière de santé et de sécurité ; \n- ne pas avoir, directement ou indirectement, d'intérêts dans une entreprise ou société concurrente, cliente ou sous-traitante, sauf s'il existe un accord avec l'employeur, et ne pas concurrencer l'employeur dans le domaine de son activité ; \n- ne pas divulguer les informations professionnelles concernant les techniques, les technologies, les méthodes de fabrication et les modes d'organisation, et en général, ne pas révéler le contenu des documents internes de l'organisation employeur, sauf si la loi l'exige ou si l'autorité compétente l'exige ; \n- respecter les obligations découlant du contrat de travail.\nChapitre III\nRelations de travail individuelles\nArticle premier\nDispositions générales\nRègle : Les travailleurs doivent respecter les obligations liées à leur poste de travail, suivre les instructions de l'employeur, participer aux efforts d'amélioration, respecter les règles de santé et de sécurité, ne pas concurrencer l'employeur, et ne pas divulguer les informations confidentielles.",
+   "article_label": "المادة 7",
+   "chunk_id": "39cde35c06db6dd2ce93fac5",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_confidentiality",
+   "clause_ref": "Article 09",
+   "clause": "Article 09 : Confidentialité\nLa Salariée est tenue au secret professionnel sur les informations comptables et financières dont elle a connaissance dans l'exercice de ses fonctions, pendant et après l'exécution du contrat.",
+   "article": "المادة 53 (Loi 90-11)\nArticle 53 : Le travailleur ne peut percevoir le salaire d'une période durant laquelle il n'a pas travaillé, quel que soit sa position dans l'ordre hiérarchique, sauf dans les cas expressément prévus par la loi ou le règlement, sans préjudice des mesures disciplinaires prévues par le règlement intérieur.\nRègle : Le travailleur ne peut pas être payé pour une période où il n'a pas travaillé, sauf dispositions légales ou réglementaires expressément prévues.",
+   "article_label": "المادة 53",
+   "chunk_id": "fe9d87e9d416f50f334101fe",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_confidentiality",
+   "clause_ref": "Article 09",
+   "clause": "Article 09 : Confidentialité\nLa Salariée est tenue au secret professionnel sur les informations comptables et financières dont elle a connaissance dans l'exercice de ses fonctions, pendant et après l'exécution du contrat.",
+   "article": "المادة 90 (Loi 90-11)\nArticle 90 : Les salaires dus au salarié ne peuvent être contestés, ni saisis ou déduits pour quelque motif que ce soit, afin de ne pas nuire aux travailleurs qui en ont droit.\n\nChapitre V\nParticipation des travailleurs\nSection première\nOrganes de participation\nRègle : Les salaires dus au salarié ne peuvent être contestés, saisis ou déduits pour quelque motif que ce soit.",
+   "article_label": "المادة 90",
+   "chunk_id": "6c82b3f64664d94abda41971",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_disputes",
+   "clause_ref": "Article 13",
+   "clause": "Article 13 : Litiges\nTout litige relatif à l'exécution du présent contrat est soumis à la tentative de conciliation prévue par la législation en vigueur, puis, à défaut d'accord, à la juridiction sociale compétente.",
+   "article": "المادة 128 (Loi 90-11)\nArticle 128 : Les personnes liées par une convention collective peuvent introduire toute action tendant à l'exécution des obligations contractuelles, sans préjudice des dommages-intérêts qu'elles pourraient réclamer en raison de la violation de ladite convention.\nRègle : Les parties à une convention collective peuvent demander l'exécution des obligations contractuelles et obtenir des dommages-intérêts en cas de violation.",
+   "article_label": "المادة 128",
+   "chunk_id": "42af40a734337a6969f90580",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_disputes",
+   "clause_ref": "Article 13",
+   "clause": "Article 13 : Litiges\nTout litige relatif à l'exécution du présent contrat est soumis à la tentative de conciliation prévue par la législation en vigueur, puis, à défaut d'accord, à la juridiction sociale compétente.",
+   "article": "المادة 129 (Loi 90-11)\nArticle 129 : Les organisations syndicales des travailleurs ou des employeurs, liées par une convention collective, peuvent agir devant la justice, au profit de leurs membres, toutes les actions découlant de cette cause. Elles peuvent également introduire une action au profit de leurs membres visant à obtenir l'exécution des obligations contractuelles.\nRègle : Les syndicats peuvent agir en justice au nom de leurs membres pour faire exécuter les obligations issues d'une convention collective.",
+   "article_label": "المادة 129",
+   "chunk_id": "ed04926e6bcc6e5e878088c1",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_disputes",
+   "clause_ref": "Article 13",
+   "clause": "Article 13 : Litiges\nTout litige relatif à l'exécution du présent contrat est soumis à la tentative de conciliation prévue par la législation en vigueur, puis, à défaut d'accord, à la juridiction sociale compétente.",
+   "article": "المادة 123 (Loi 90-11)\nArticle 123 : Le négociation des conventions collectives s'effectue à la demande de l'un des deux parties mentionnées à l'article 114 ci-dessus, et est menée par des commissions égales en membres pour la négociation, composées d'un nombre égal de représentants syndicaux des travailleurs et d'un nombre de salariés désignés par ceux qui les représentent. Chacune des deux parties à la négociation est seule compétente pour désigner ses représentants.\nRègle : La négociation des conventions collectives est initiée par l'un des deux parties définis à l'article 114 et menée par des commissions égales en représentants syndicaux et employeurs.",
+   "article_label": "المادة 123",
+   "chunk_id": "77526ff2f990d0376f63dcea",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_object",
+   "clause_ref": "Article 01",
+   "clause": "Article 01 : Objet et poste\nLa Salariée est recrutée pour une durée indéterminée en qualité de comptable, à compter du 01/03/2026. Elle exerce ses fonctions au siège de l'Employeur à Oran.",
+   "article": "Art. 2 (Décret 26-01)\nArt. 2. — Le présent décret sera publié au Journal officiel de la République algérienne démocratique et populaire.\n\nFait à Alger, le 18 Rajab 1447 correspondant au 7 janvier 2026.\n\nAbdelmadjid TEBBOUNE.\n\nDécret présidentiel n° 26-01 du 18 Rajab 1447 correspondant au 7 janvier 2026 fixant le salaire national minimum garanti.\n\n————\n\nLe Président de la République,\nVu la Constitution, notamment ses articles 91-7° et 141 (alinéa 1er) ;\nVu la loi n° 90- 11 du 21 avril 1990, modifiée et complétée, relative aux relations de travail, notamment ses articles 80, 81 et 87 ;\nVu l'ordonnance n° 97-03 du 2 Ramadhan 1417 correspondant au 11 janvier 1997 fixant la durée légale du travail ;\nVu l'ordonnance n° 06-03 du 19 Joumada Ethania 1427 correspondant au 15 juillet 2006, complétée, portant statut général de la fonction publique ;\nVu le décret présidentiel n° 21-137 du 24 Chaâbane 1442 correspondant au 7 avril 2021 fixant le salaire national minimum garanti ;\nVu le décret exécutif n° 15-59 du 18 Rabie Ethani 1436 correspondant au 8 février 2015, complété, fixant les éléments constitutifs du salaire national minimum garanti ;\nDécrète :\nRègle : Le décret présidentiel n° 26-01 du 7 janvier 2026 fixe le salaire national minimum garanti.",
+   "article_label": "Art. 2",
+   "chunk_id": "36b4a8da13d228df5dbccccb",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_object",
+   "clause_ref": "Article 01",
+   "clause": "Article 01 : Objet et poste\nLa Salariée est recrutée pour une durée indéterminée en qualité de comptable, à compter du 01/03/2026. Elle exerce ses fonctions au siège de l'Employeur à Oran.",
+   "article": "المادة 40 (Loi 90-11)\nArticle 40 : Le droit aux congés annuels s'appuie sur le travail accompli pendant une période annuelle de référence s'étendant du 1er juillet de l'année précédant le congé jusqu'au 30 juin de l'année du congé.\nEt la période de référence des travailleurs nouvellement embauchés commence à compter de la date de leur embauche.\nRègle : Le droit aux congés annuels est calculé sur la base du travail effectué pendant une période annuelle de référence, commençant le 1er juillet de l'année précédente et se terminant le 30 juin de l'année du congé, ou à partir de la date d'embauche pour les nouveaux employés.",
+   "article_label": "المادة 40",
+   "chunk_id": "bb36c60f213893c4bdb406ef",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_object",
+   "clause_ref": "Article 01",
+   "clause": "Article 01 : Objet et poste\nLa Salariée est recrutée pour une durée indéterminée en qualité de comptable, à compter du 01/03/2026. Elle exerce ses fonctions au siège de l'Employeur à Oran.",
+   "article": "non étiqueté (Décret 26-01)\n2 JOURNAL OFFICIEL DE LA REPUBLIQUE ALGERIENNE N° 01\n19 Rajab 1447\n8 janvier 2026\nDECRETS\nDécret présidentiel n° 25-322 du 10 Rajab 1447 correspondant au 30 décembre 2025 portant transfert de crédits, au titre du budget de\nl'Etat, mis à la disposition de la Présidence de la République.\n\nDécret présidentiel n° 25-323 du 10 Rajab 1447 correspondant au 30 décembre 2025 portant transfert de crédits, au titre du budget de\nl'Etat, mis à la disposition du ministre de la santé.\n\nDécret présidentiel n° 25-324 du 10 Rajab 1447 correspondant au 30 décembre 2025 portant transfert de crédits, au titre du budget de\nl'Etat, mis à la disposition du ministre de l'habitat, de l'urbanisme et de la ville.\n\nDécret présidentiel n° 25-325 du 10 Rajab 1447 correspondant au 30 décembre 2025 portant transfert de crédits, au titre du budget de\nl'Etat, mis à la disposition du ministre des travaux publics et des infrastructures de base.\n\nDécret présidentiel n° 26-01 du 18 Rajab 1447 correspondant au 7 janvier 2026 fixant le salaire national minimum garanti.\n\nDécret présidentiel n° 26-02 du 18 Rajab 1447 correspondant au 7 janvier 2026 portant création d'un centre culturel algérien dans\nl'Etat du Qatar.\n\nDécret présidentiel n° 26-03 du 18 Rajab 1447 correspondant au 7 janvier 2026 portant approbation du contrat d'hydrocarbures sur\nle périmètre dénommé \"Zemoul El Kbar\" conclu à Alger, le 7 juillet 2025 entre la société nationale « SONATRACH-SPA »\net la société « EniAlgeria Exploration B.V. ».\n\nDécret présidentiel n° 26-04 du 18 Rajab 1447 correspondant au 7 janvier 2026 portant approbation de l'acte modificatif n° 1 de la\nconcession amont n°15/2024 du 3 décembre 2024 pour la recherche et l'exploitation des hydrocarbures sur le périmètre dénommé\n« El Borma II », attribuée par l'agence nationale pour la valorisation des ressources en hydrocarbures « ALNAFT » à la société\nnationale « SONATRACH-SPA », le 27 juillet 2025.\n\nDECISIONS INDIVIDUELLES\nDécret présidentiel du 15 Rajab 1447 correspondant au 4 janvier 2026 mettant fin aux fonctions du Gouverneur de la Banque d'Algérie.\n\nDécret présidentiel du 15 Rajab 1447 correspondant au 4 janvier 2026 chargeant d'assurer les missions de Gouverneur de la Banque\nd'Algérie, par intérim.\nRègle : Le décret n° 26-01 fixe le salaire national minimum garanti à partir du 7 janvier 2026.",
+   "article_label": "non étiqueté",
+   "chunk_id": "4bdde832bc0cff55e0f7379c",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_entry_into_force",
+   "clause_ref": "Article 14",
+   "clause": "Article 14 : Entrée en vigueur\nLe présent contrat prend effet le 01/03/2026.\nFait à Oran, le 20/02/2026, en deux exemplaires originaux.",
+   "article": "non étiqueté (Décret 26-01)\n2 JOURNAL OFFICIEL DE LA REPUBLIQUE ALGERIENNE N° 01\n19 Rajab 1447\n8 janvier 2026\nDECRETS\nDécret présidentiel n° 25-322 du 10 Rajab 1447 correspondant au 30 décembre 2025 portant transfert de crédits, au titre du budget de\nl'Etat, mis à la disposition de la Présidence de la République.\n\nDécret présidentiel n° 25-323 du 10 Rajab 1447 correspondant au 30 décembre 2025 portant transfert de crédits, au titre du budget de\nl'Etat, mis à la disposition du ministre de la santé.\n\nDécret présidentiel n° 25-324 du 10 Rajab 1447 correspondant au 30 décembre 2025 portant transfert de crédits, au titre du budget de\nl'Etat, mis à la disposition du ministre de l'habitat, de l'urbanisme et de la ville.\n\nDécret présidentiel n° 25-325 du 10 Rajab 1447 correspondant au 30 décembre 2025 portant transfert de crédits, au titre du budget de\nl'Etat, mis à la disposition du ministre des travaux publics et des infrastructures de base.\n\nDécret présidentiel n° 26-01 du 18 Rajab 1447 correspondant au 7 janvier 2026 fixant le salaire national minimum garanti.\n\nDécret présidentiel n° 26-02 du 18 Rajab 1447 correspondant au 7 janvier 2026 portant création d'un centre culturel algérien dans\nl'Etat du Qatar.\n\nDécret présidentiel n° 26-03 du 18 Rajab 1447 correspondant au 7 janvier 2026 portant approbation du contrat d'hydrocarbures sur\nle périmètre dénommé \"Zemoul El Kbar\" conclu à Alger, le 7 juillet 2025 entre la société nationale « SONATRACH-SPA »\net la société « EniAlgeria Exploration B.V. ».\n\nDécret présidentiel n° 26-04 du 18 Rajab 1447 correspondant au 7 janvier 2026 portant approbation de l'acte modificatif n° 1 de la\nconcession amont n°15/2024 du 3 décembre 2024 pour la recherche et l'exploitation des hydrocarbures sur le périmètre dénommé\n« El Borma II », attribuée par l'agence nationale pour la valorisation des ressources en hydrocarbures « ALNAFT » à la société\nnationale « SONATRACH-SPA », le 27 juillet 2025.\n\nDECISIONS INDIVIDUELLES\nDécret présidentiel du 15 Rajab 1447 correspondant au 4 janvier 2026 mettant fin aux fonctions du Gouverneur de la Banque d'Algérie.\n\nDécret présidentiel du 15 Rajab 1447 correspondant au 4 janvier 2026 chargeant d'assurer les missions de Gouverneur de la Banque\nd'Algérie, par intérim.\nRègle : Le décret n° 26-01 fixe le salaire national minimum garanti à partir du 7 janvier 2026.",
+   "article_label": "non étiqueté",
+   "chunk_id": "4bdde832bc0cff55e0f7379c",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_entry_into_force",
+   "clause_ref": "Article 14",
+   "clause": "Article 14 : Entrée en vigueur\nLe présent contrat prend effet le 01/03/2026.\nFait à Oran, le 20/02/2026, en deux exemplaires originaux.",
+   "article": "Art. 2 (Décret 26-01)\nArt. 2. — Le présent décret sera publié au Journal officiel de la République algérienne démocratique et populaire.\n\nFait à Alger, le 18 Rajab 1447 correspondant au 7 janvier 2026.\n\nAbdelmadjid TEBBOUNE.\n\nDécret présidentiel n° 26-01 du 18 Rajab 1447 correspondant au 7 janvier 2026 fixant le salaire national minimum garanti.\n\n————\n\nLe Président de la République,\nVu la Constitution, notamment ses articles 91-7° et 141 (alinéa 1er) ;\nVu la loi n° 90- 11 du 21 avril 1990, modifiée et complétée, relative aux relations de travail, notamment ses articles 80, 81 et 87 ;\nVu l'ordonnance n° 97-03 du 2 Ramadhan 1417 correspondant au 11 janvier 1997 fixant la durée légale du travail ;\nVu l'ordonnance n° 06-03 du 19 Joumada Ethania 1427 correspondant au 15 juillet 2006, complétée, portant statut général de la fonction publique ;\nVu le décret présidentiel n° 21-137 du 24 Chaâbane 1442 correspondant au 7 avril 2021 fixant le salaire national minimum garanti ;\nVu le décret exécutif n° 15-59 du 18 Rabie Ethani 1436 correspondant au 8 février 2015, complété, fixant les éléments constitutifs du salaire national minimum garanti ;\nDécrète :\nRègle : Le décret présidentiel n° 26-01 du 7 janvier 2026 fixe le salaire national minimum garanti.",
+   "article_label": "Art. 2",
+   "chunk_id": "36b4a8da13d228df5dbccccb",
+   "expected": false
+  },
+  {
+   "kind": "hard_negative",
+   "id": "FP_entry_into_force",
+   "clause_ref": "Article 14",
+   "clause": "Article 14 : Entrée en vigueur\nLe présent contrat prend effet le 01/03/2026.\nFait à Oran, le 20/02/2026, en deux exemplaires originaux.",
+   "article": "المادة 126 (Loi 90-11)\nArticle 126 : Le parti au négociation collective ou le parti le plus pressé d'eux présente l'entente collective dès sa conclusion, à des fins de dépôt uniquement, à l'inspection du travail et au greffe du tribunal situés aux endroits suivants : - Au siège de l'entité employeur, s'il s'agit d'une convention collective d'entreprise, - Au siège de la commune si son champ d'application se limite aux limites de la commune, - Au siège de la wilaya lorsqu'elle s'étend sur la wilaya ou sur plusieurs communes de la même wilaya, - Et à la ville d'Alger concernant les conventions collectives communes entre wilayas ou entre branches, ou nationales.\nRègle : Les conventions collectives doivent être déposées dans les délais et lieux prescrits pour leur enregistrement.",
+   "article_label": "المادة 126",
+   "chunk_id": "f81b3028ee61209b93f4c186",
+   "expected": false
+  }
+ ]
+}
