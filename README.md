@@ -1,18 +1,28 @@
 # Clause DZ Local
 
-Audits an Algerian employment contract against the law it must follow, on your own machine.
-You give it a contract and the legal texts (here Law 90-11 on labour relations and the
-Journal officiel of 8 January 2026); it returns the clauses that break the law and the drafting
-defects. Each finding cites the article it relies on, and the code checks that the cited article
-exists in the index and that the quoted clause appears word for word in the contract. Contracts,
-laws, models and reports never leave the machine.
+Local auditing of Algerian employment contracts, with two analysis modes: a **generative defect
+hunter** for thorough review and a **Clef-Flash typed-decision fast path** for quick screening.
+The Clef work also evaluates a high-recall gate for selecting clause/article pairs before a
+slower verifier.
+
+You supply a contract and legal texts (here Law 90-11 on labour relations and the Journal officiel
+of 8 January 2026). The hunter generates and verifies candidate legal and drafting defects;
+Clef-Flash scores predefined legal choices instead of generating free-text answers, with Python
+rendering the fast-path report. The hunter validates article IDs and verbatim contract quotations;
+the fast path links decisions to retrieved articles and contract excerpts. The runtime uses local
+model servers; contracts and reports stay on your machine. The historical evaluation provenance
+is described below.
 
 It is a research prototype and a decision-support tool, not legal advice.
 
 ## Results
 
-Two contracts with hand-written answer keys. All configurations, the scoring rules and the
-limitations are in [EVALUATION.md](EVALUATION.md).
+The defect hunter was evaluated end to end on two contracts with hand-written answer keys;
+Clef-Flash was evaluated separately on a 74-pair clause/article decision exam. These measure
+different tasks, so their recall numbers are not a head-to-head comparison. Configurations,
+scoring rules and limitations are in [EVALUATION.md](EVALUATION.md).
+
+### Defect hunter: end-to-end contract review
 
 | Setup | Tuning contract (CDD): legal defects found with the right article | Held-out contract (CDI) | Drafting defects (CDD) | Time per contract |
 |---|---|---|---|---|
@@ -27,7 +37,73 @@ The CDD scores come from runs on the original contract, a real template that is 
 They were re-scored against the answer key of its synthetic copy (`context/cdd_directeur.txt`,
 same defects, reworded) and did not change. A fresh run on the synthetic contract is pending.
 
+### Clef-Flash: typed decision gate
+
+[Clef-Flash 9B](src/legal_rag/clef_audit.py) returns probabilities over typed choices: necessary
+violation, an unlawful application authorized by the clause, compliant, unrelated, or insufficient
+evidence. The selected exam policy sums the two violation probabilities for each language and
+takes the maximum of the English and French scores. Article-specific review guides help it
+recognize indirect conflicts.
+
+The exam contains **19 labelled violations and 55 negatives** (36 retrieval-like hard negatives
+and 19 easy unrelated pairs):
+
+| Counterfactual bilingual-max policy | Labelled violations retained | Negative pairs retained | Intended use |
+|---|---:|---:|---|
+| Score >= 0.20: high-recall gate | **19 / 19** | **8 / 55** | Keep candidates for a slower verifier |
+| Score >= 0.35: high-precision band | **16 / 19** | **0 / 55** | Prioritize review; this band still misses 3 violations |
+
+The high-recall gate keeps **27 / 74 pairs** and rejects **47 / 74 (63.5%)**. The high-precision
+band is a subset of those retained pairs. Clef-Flash ran in **BF16 on one L4, using 18.9 GB VRAM,
+at about 0.30 seconds per pair per schema** with the reference Torch kernels. Bilingual scoring
+requires both language schemas; that figure is not a complete bilingual audit time or a measured
+Q4 laptop latency.
+
+**These thresholds were chosen on the same 74-pair exam.** The measurements used clauses from
+the original, unpublished contract. The published exam now contains reworded synthetic clauses;
+it has not been re-run on them. These are development results, not held-out calibration or
+certified legal accuracy. Raw decision outputs are not shipped; see the recorded results in
+[EVALUATION.md](EVALUATION.md#typed-decision-gate-clef-flash-9b) and the scoring/routing code in
+[decision_exam.py](eval/decision_exam.py) and [decision_policy.py](eval/decision_policy.py).
+
+The repository also implements **Clef-only and Clef-plus-Python contract audits**, including the
+browser fast path. It records no end-to-end accuracy or timing results for those paths, and no
+measured hunter speedup from inserting the gate. The pair-exam results do not establish either.
+
+## Two modes
+
+| | Defect hunter | Clef fast path |
+|---|---|---|
+| Decisions and reporting | Generative clause checks, whole-contract passes, optional article sweep, verifier votes and generated explanations | Typed decisions; Python writes the report. `clef-only` uses Clef findings; `full` and the browser add Python legal/drafting checks |
+| Speed | Measured ~6 min/contract with gpt-oss-20b on an A100; ~60 min with Qwen3-8B Q4 on an M1 Pro | Seconds-scale **pair screening** (~0.30 s/pair/schema in BF16 on L4); complete contract latency is not reported |
+| Hardware | A100 for the best measured setup; a quantized model also runs on Apple silicon | L4 for the BF16 exam; local `llama.cpp` Clef-Flash Q4_K_M for the browser/CLI. The browser needs no embedding or generative chat server |
+| Recall and precision evidence | 7/9 grounded CDD defects and 9.5/10 held-out CDI defects with gpt-oss-20b; false-positive counts and other setups in EVALUATION.md | On the development exam: 19/19 positives plus 8/55 negatives at the recall gate; 16/19 plus 0/55 at the precision band. Whole-contract recall/precision is unmeasured |
+| When to use | A deeper review across clauses and applicable articles, including missing-content checks | A quick screen of retrieved pairs, or a candidate gate before stronger verification; omissions still need a separate whole-contract pass |
+
+The fast path replaces generative pair judgments and free-text report generation in its own audit
+workflow. As a gate, Clef would complement the hunter by filtering retrieved pairs before expensive
+verification. **The existing hunter command does not call that gate**; `decision_policy.py`
+implements it over saved exam scores. Clef's pair classifier does not replace the hunter's
+whole-contract review or article sweep.
+
+The runnable paths deliberately differ from the BF16 gate experiment:
+
+- [clef_audit.py](src/legal_rag/clef_audit.py) offers `clef-only` and `full`, retrieves through the
+  hunter's embedding-based law index, and calls `/v1/systemone`. Both CLI modes currently use
+  French-only decisions by default.
+- [fast_audit.py](src/legal_rag/fast_audit.py), called by the
+  [browser server](src/legal_rag/web_app.py), reuses cached law text/cards for known sources,
+  shortlists articles with lexical retrieval, and makes one French Clef decision per pair.
+  It combines those decisions with Python legal/drafting checks and template-based explanations.
+- The runnable paths use a **0.50 normal threshold and a 0.10 threshold for selected wording-routed
+  cases**, rather than the exam's bilingual 0.20/0.35 policy. Decisions can be cached in
+  `.legal-rag/clef_decisions.json`; cached response times are not fresh inference measurements.
+  Some Python checks depend on the sample contract's article layout and need evaluation on new
+  contracts.
+
 ## How it works
+
+The generative defect hunter follows these stages; the Clef alternatives are described above.
 
 1. **Ingest.** Text from PDF/DOCX/TXT, with OCR for scans (Apple Vision on macOS, otherwise
    Tesseract with Arabic and French). Laws are split into articles with stable IDs and page numbers,
@@ -59,7 +135,49 @@ The shipped `legal-rag/legal.db` is the reference index (240 chunks, matching th
 Rebuilding it from `corpus.json` currently produces fewer chunks (100 vs 240) because the OCR of
 the Arabic scan differs, so use the shipped index to reproduce the results.
 
-### On a Mac (Apple silicon)
+### Clef fast path: browser
+
+After copying the shipped index above, start the local interface:
+
+```bash
+brew install poppler tesseract tesseract-lang llama.cpp  # macOS prerequisites
+./scripts/start_legal_lens.sh
+```
+
+Open **http://127.0.0.1:8765**. The launcher starts or reuses Clef-Flash Q4_K_M on loopback port
+8082, downloading its GGUF weights through `llama-server -hf` when needed. Use
+**Essayer les 3 fichiers du dossier context** for the included public laws and synthetic CDD, or
+supply your own files. This path needs neither the Qwen chat model nor the embedding server.
+`LLAMA_SERVER=/path/to/llama-server` overrides the launcher's default Homebrew executable.
+
+### Clef fast path: CLI
+
+The CLI uses embedding retrieval. In separate terminals, start Clef and the embedding server
+(the embedding GGUF is downloaded by `scripts/download_models.sh`):
+
+```bash
+# Terminal 1: Clef typed-decision server (same model and settings as the browser launcher)
+llama-server -hf ggml-org/Clef-Flash-GGUF:Q4_K_M \
+  --host 127.0.0.1 --port 8082 --ctx-size 4096 \
+  --batch-size 2048 --ubatch-size 2048 --parallel 1 --n-gpu-layers 99 --threads 8
+
+# Terminal 2: retrieval only; no generative chat server is required
+llama-server --model models/Qwen3-Embedding-0.6B-Q8_0.gguf \
+  --host 127.0.0.1 --port 8081 --embedding --pooling last \
+  --ubatch-size 8192 --ctx-size 8192
+
+# Terminal 3: choose an audit mode; each writes JSON and Markdown
+PYTHONPATH=src python3 -m legal_rag.clef_audit clef-only context/cdd_directeur.txt \
+  --clef-url http://127.0.0.1:8082 --embedding-url http://127.0.0.1:8081 \
+  --output output/clef-only.json
+
+# Alternatively, add Python legal and drafting checks
+PYTHONPATH=src python3 -m legal_rag.clef_audit full context/cdd_directeur.txt \
+  --clef-url http://127.0.0.1:8082 --embedding-url http://127.0.0.1:8081 \
+  --output output/clef-full.json
+```
+
+### Defect hunter on a Mac (Apple silicon)
 
 ```bash
 brew install poppler tesseract tesseract-lang llama.cpp
@@ -71,12 +189,9 @@ PYTHONPATH=src python3 -m legal_rag.hunter hunt context/cdd_directeur.txt \
 ./scripts/stop_local_models.sh
 ```
 
-Expect about an hour per contract. A small browser interface is also available:
-`./scripts/start_legal_lens.sh` opens `http://127.0.0.1:8765` (loopback only). Its fast path uses
-lexical retrieval, the Clef-Flash model for one-pass decisions and Python rules; the button
-**Essayer les 3 fichiers du dossier context** runs it on the included laws and sample CDD.
+Expect about an hour per contract with this generative configuration.
 
-### On a GPU server (the configuration measured on an A100)
+### Defect hunter on a GPU server (the configuration measured on an A100)
 
 ```bash
 pip install vllm
@@ -126,7 +241,9 @@ A legal defect counts only when a finding matches it and cites an acceptable art
   (social security, data protection) are reported as not assessable.
 - **Subtle defects** (employer decisions overriding the law, open-ended availability) are found
   inconsistently and should stay in the review band.
-- **Speed.** About 6 minutes per contract on an A100 with gpt-oss-20b; about an hour on a laptop.
+- **Speed.** The hunter takes about 6 minutes per contract on an A100 with gpt-oss-20b and about
+  an hour with Qwen3-8B Q4 on an M1 Pro. Clef's ~0.30 s figure is a BF16 pair/schema measurement;
+  complete fast-audit latency and the hunter's savings from a gate remain unmeasured.
 - **Not legal advice.** Every finding needs review by a qualified person.
 
 ## Models
@@ -135,7 +252,7 @@ A legal defect counts only when a finding matches it and cites an acceptable art
 |---|---|---|
 | Qwen3-8B (GGUF Q4_K_M) | local analysis on a laptop | Apache-2.0 |
 | Qwen3-Embedding-0.6B (GGUF Q8_0) | retrieval | Apache-2.0 |
-| Clef-Flash (GGUF Q4_K_M) | fast decisions in the browser interface | Apache-2.0 |
+| Clef-Flash 9B (BF16 exam; GGUF Q4_K_M runtime) | typed decision gate evaluation, Clef-only/plus-Python CLI and browser fast path | Apache-2.0 |
 | gpt-oss-20b | best measured configuration (GPU) | Apache-2.0 |
 
 Model weights are downloaded separately and are not part of this repository; keep their licenses
@@ -144,7 +261,7 @@ and notices if you redistribute them.
 ## Repository layout
 
 ```text
-src/legal_rag/   ingestion, retrieval, defect hunter, CLI and local web server
+src/legal_rag/   ingestion, retrieval, defect hunter, Clef audits, CLI and local web server
 eval/            answer keys, the synthetic CDI, scoring and benchmark scripts
 tests/           unit tests (chunking, citation validation, store, decision exam)
 scripts/         model download/start/stop, vLLM helper, OCR benchmark
