@@ -27,6 +27,23 @@ The CDD scores come from runs on the original contract, a real template that is 
 They were re-scored against the answer key of its synthetic copy (`context/cdd_directeur.txt`,
 same defects, reworded) and did not change. A fresh run on the synthetic contract is pending.
 
+### Fast path: typed decision gate (Clef-Flash)
+
+Alongside the defect hunter, the browser interface uses `Clef-Flash` (9B), which answers
+typed questions instead of generating text. For each clause/article pair it returns a
+violation score; pairs below a threshold are dropped before any slower verification.
+
+| Policy | Labelled violations kept | Negative pairs kept | Speed |
+|---|---|---|---|
+| Counterfactual, bilingual max, score >= 0.20 (high recall) | 19 / 19 | 8 / 55 | ~0.3 s per pair (BF16, one L4) |
+| Counterfactual, bilingual max, score >= 0.35 (high precision) | 16 / 19 | 0 / 55 | same |
+
+On this 74-pair exam the high-recall gate discards 47 pairs (64%) while keeping every
+labelled violation. The thresholds were chosen on this same exam, and the exam was measured
+on clauses from the original contract, so treat them as a prototype setting, not a
+calibration. Details: [EVALUATION.md](EVALUATION.md#typed-decision-gate-clef-flash-9b),
+design: [ARCHITECTURE.md](ARCHITECTURE.md).
+
 ## How it works
 
 1. **Ingest.** Text from PDF/DOCX/TXT, with OCR for scans (Apple Vision on macOS, otherwise
